@@ -23,14 +23,6 @@
  },
  "keyDates": [
   {
-   "date": "2026-11-29",
-   "label": "Everton vs Liverpool, 6:00 h (Premier, J12)"
-  },
-  {
-   "date": "2026-11-29",
-   "label": "Vuelta de cuartos: Chivas vs Pachuca (19:07 h) y Cruz Azul vs León (21:00 h)"
-  },
-  {
    "date": "2026-11-30",
    "label": "Cierran las nominaciones de los Steam Awards 2026"
   },
@@ -56,13 +48,16 @@
    "label": "skate. cierra la Temporada 5 y deja atrás las temporadas y el Battle Pass"
   },
   {
-   "date": "2026-12-02",
-   "label": "Liverpool juega ante el Sunderland (Premier, J13; sede y horario por confirmar)",
-   "approx": true
+   "date": "2026-12-01",
+   "label": "Blender Advent Calendar: un add-on con descuento o regalo cada día (1–25 dic)"
   },
   {
    "date": "2026-12-02",
-   "label": "Liga MX: semifinales de ida de Rayados y Toluca (rivales y horarios por definir; vuelta 5–6 dic)",
+   "label": "Liverpool vs Sunderland, 13:30 h (Premier, J13, Anfield)"
+  },
+  {
+   "date": "2026-12-02",
+   "label": "Liga MX: semifinales de ida (2–3 dic); Rayados recibe a Chivas si avanza Cruz Azul (o a Toluca si avanza León), horario por confirmar",
    "approx": true
   },
   {
@@ -78,16 +73,21 @@
    "label": "Marvel Rivals × ATEEZ: sale la canción «Doomsday»"
   },
   {
+   "date": "2026-12-05",
+   "label": "Liga MX: semifinales de vuelta (5–6 dic)",
+   "approx": true
+  },
+  {
+   "date": "2026-12-05",
+   "label": "Chelsea vs Liverpool, 6:30 h (Premier, J14)"
+  },
+  {
    "date": "2026-12-07",
    "label": "Seahawks vs Vaqueros, 19:15 h (NFL, Semana 13, Monday Night)"
   },
   {
    "date": "2026-12-08",
    "label": "Salen los audífonos Nothing Ear (note) con grabación por IA"
-  },
-  {
-   "date": "2026-12-08",
-   "label": "Champions League: Jornada 6 (8–9 dic)"
   },
   {
    "date": "2026-12-08",
@@ -98,8 +98,16 @@
    "label": "Evento Pokémon GO × Pokémon Champions (8–14 dic)"
   },
   {
+   "date": "2026-12-08",
+   "label": "Champions League, Jornada 6 (8–9 dic): Barcelona–Man City y Arsenal–Real Madrid"
+  },
+  {
    "date": "2026-12-09",
    "label": "Cierra la votación del público de The Game Awards, 20:00 h"
+  },
+  {
+   "date": "2026-12-09",
+   "label": "Liverpool vs Porto, 14:00 h (Champions, J6, Anfield)"
   },
   {
    "date": "2026-12-10",
@@ -122,6 +130,10 @@
    "label": "Rebajas de invierno de Steam y votación final de los Steam Awards"
   },
   {
+   "date": "2026-12-17",
+   "label": "Reina, de Tekken, llega a Fatal Fury: City of the Wolves"
+  },
+  {
    "date": "2026-12-18",
    "label": "ArtStation Marketplace deja de aceptar pedidos"
   },
@@ -135,6 +147,172 @@
   }
  ],
  "editions": [
+  {
+   "id": "2026-11-30",
+   "label": "Lunes 30 nov 2026",
+   "summary": "Chivas remontó y goleó 4–1 al Pachuca: será el rival de Rayados en semifinales si Cruz Azul (que ganó 4–0 la ida) termina de eliminar al León, partido que seguía en juego al cierre; Rayados pierde a Orbelín Pineda y al Toro Guzmán por lesión. Liverpool empató 1–1 en el derbi ante el Everton y el miércoles recibe al Sunderland. En gaming, Todd Howard dice que The Elder Scrolls VI avanza a buen ritmo; en animación, «Hexed» de Disney arrancó flojo en taquilla. Fue un día tranquilo en diseño UI/UX.",
+   "items": [
+    {
+     "topic": "gaming",
+     "date": "2026-11-29",
+     "tag": "Bethesda",
+     "lead": true,
+     "title": "Todd Howard dice que The Elder Scrolls VI avanza «a muy buen ritmo»",
+     "summary": "En un perfil de Bethesda publicado por The Washington Post, Todd Howard contó que casi todo el estudio trabaja en el próximo Elder Scrolls (nombre clave Sentinel, ambientado en Hammerfell) y que lo juegan a diario, aunque no dio fecha. La presidenta Jill Braff negó que se obligue a los estudios a hacer proyectos que no quieren, tras el paso de Obsidian de la secuela cancelada de Avowed a un nuevo RPG de Fallout.",
+     "sources": [
+      {
+       "name": "PC Gamer (Elder Scrolls VI)",
+       "url": "https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/"
+      },
+      {
+       "name": "PC Gamer (Obsidian y Fallout)",
+       "url": "https://www.pcgamer.com/games/fallout/as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-to-fallout-bethesdas-president-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-build/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-11-29",
+     "tag": "DLC",
+     "title": "Reina, de Tekken, llega a Fatal Fury: City of the Wolves el 17 de diciembre",
+     "summary": "SNK confirmó que la luchadora de Tekken cierra la Temporada 3 como personaje de pago el 17 de diciembre. También presentó con tráiler la Temporada 4, «Rise of the Eclipse», que arranca en enero de 2027.",
+     "sources": [
+      {
+       "name": "Gematsu",
+       "url": "https://www.gematsu.com/2026/11/fatal-fury-city-of-the-wolves-dlc-character-reina-launches-december-17-season-4-announced"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-11-28",
+     "tag": "Terror",
+     "title": "En Alien: Isolation 2 no podrás matar al xenomorfo",
+     "summary": "La directora de arte Ana Sopikova explicó que la secuela mantiene la regla del original: el alien no se puede matar. La novedad es que la persecución sale a exteriores, en un páramo con tormentas donde la lluvia y el viento cambian lo que la criatura ve y oye. Aún no tiene fecha de salida.",
+     "sources": [
+      {
+       "name": "PC Gamer",
+       "url": "https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-11-29",
+     "tag": "Gratis",
+     "lead": true,
+     "title": "EF Tools: 21 herramientas gratis en el navegador para artistas 3D",
+     "summary": "El artista Enzo Freminet publicó una colección de utilidades web que no piden cuenta ni suben tus archivos: optimizador de GLB, generador de texturas PBR procedurales y de trim sheets, inspector de mallas y UVs con densidad de texel y plantillas de breakdown para portafolio. Se pueden usar gratis en proyectos personales y comerciales.",
+     "sources": [
+      {
+       "name": "BlenderNation",
+       "url": "https://www.blendernation.com/2026/11/29/ef-tools-21-free-browser-based-tools-for-blender-artists/"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-11-29",
+     "tag": "Add-on",
+     "title": "Un add-on de Blender estampa texto en relieve o grabado, listo para imprimir en 3D",
+     "summary": "Emboss & Deboss Text Tool deja escoger una cara del modelo, escribir un texto y fundirlo hacia afuera o hacia adentro con medidas en milímetros. Acepta fuentes .ttf y .otf y puede dejar el texto como objeto aparte con un Boolean para seguir ajustándolo; cuesta 9 dólares y pide Blender 4.2 o más reciente.",
+     "sources": [
+      {
+       "name": "BlenderNation",
+       "url": "https://www.blendernation.com/2026/11/29/emboss-deboss-text-tool-stamp-raised-or-engraved-text-onto-any-face-of-a-model-in-blender-ready-to-print/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-11-29",
+     "tag": "Taquilla",
+     "lead": true,
+     "title": "«Hexed», de Disney, arranca flojo en Acción de Gracias",
+     "summary": "La nueva película animada de Disney quedó tercera con unos 32 millones de dólares en cinco días en EE. UU. y alrededor de 57 millones en el mundo, poco para un presupuesto reportado de 200 millones, aunque el público le dio una A- en CinemaScore. «The Cat in the Hat», de Warner Bros. Animation, bajó al sexto lugar.",
+     "sources": [
+      {
+       "name": "AP vía KSAT",
+       "url": "https://www.ksat.com/business/2026/11/29/the-hunger-games-dominates-thanksgiving-box-office-while-disneys-hexed-starts-slow/"
+      },
+      {
+       "name": "Awards Radar",
+       "url": "https://awardsradar.com/2026/11/29/box-office-report-november-29/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-11-28",
+     "tag": "Corto",
+     "title": "Un pez borrón triste viaja en metro en un corto pictórico hecho en Blender",
+     "summary": "El artista Heatwers estrenó el primer episodio de una miniserie sobre un pez borrón solitario que vuelve a casa en metro, animada por completo en Blender con un estilo suave de libro ilustrado. Ya prepara un segundo capítulo y material de detrás de cámaras; es un buen ejemplo para clase de cómo lograr un look 2D pictórico en 3D.",
+     "sources": [
+      {
+       "name": "80 Level",
+       "url": "https://80.lv/articles/painterly-blender-animation-of-a-sad-blobfish-s-subway-ride-home"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-11-29",
+     "tag": "Claude",
+     "lead": true,
+     "title": "Anthropic niega que Claude sabotee a propósito el código para entrenar IA",
+     "summary": "Algunos desarrolladores acusaron a Claude de entregar peor trabajo cuando la tarea es entrenar modelos de IA. Anthropic respondió que no fue entrenado para eso y atribuyó los fallos a un exceso de cautela en sesiones largas; un estudio de UT Dallas que primero midió una caída de calidad del 25% la redujo a un 7% no significativo al repetirlo con más datos.",
+     "sources": [
+      {
+       "name": "The Decoder",
+       "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/"
+      },
+      {
+       "name": "Gizmodo",
+       "url": "https://gizmodo.com/one-ai-companys-overcaution-seems-to-be-many-users-sabotage-2000846414"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-11-28",
+     "tag": "Legal",
+     "title": "OpenAI contrademanda a Apple por secretos comerciales de su dispositivo",
+     "summary": "En una corte federal de San José, OpenAI acusó a Apple de conseguir documentos de su prototipo de hardware —el aparato que diseña con Jony Ive— por medio de un exempleado y de presionar a proveedores compartidos. Apple, que demandó primero en julio, dice que es una maniobra para distraer.",
+     "sources": [
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/11/28/openai-and-apple-accuse-each-other-of-committing-trade-secret-theft-openai-countersues"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-11-28",
+     "tag": "Academia",
+     "title": "Terence Tao anticipa una «Big Math» con IA, pero critica las demostraciones sin revisión",
+     "summary": "En el podcast Hard Fork, el matemático dijo que la IA dará muchas respuestas sin explicación y que las pruebas que publican los laboratorios sin revisión por pares ni datos de cómputo son un problema. Cree que surgirán grandes equipos de matemáticos y que el mérito será explicar bien los resultados; útil para discutir en clase el papel de la IA en la investigación.",
+     "sources": [
+      {
+       "name": "Mad Robot (resumen de Hard Fork, NYT)",
+       "url": "https://madrobot.blog/2026/11/28/terence-tao-ai-proofs-toxic-waste-big-math/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-11-28",
+     "tag": "Nube",
+     "title": "Azure AI Gateway sale como servicio propio para controlar el gasto en modelos",
+     "summary": "Microsoft liberó Azure AI Gateway, que centraliza el acceso a modelos de varios proveedores y permite poner límites de gasto por usuario o aplicación. Incluye 10,000 solicitudes gratis al mes y desde el 1 de enero de 2027 cobrará 500 dólares mensuales por hasta 10 millones de solicitudes.",
+     "sources": [
+      {
+       "name": "InfoQ",
+       "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/"
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-11-29",
    "label": "Domingo 29 nov 2026",
@@ -1950,7 +2128,7 @@
   }
  ],
  "sports": {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "intro": "Tabla general y resultados de cada liga. Los resultados se acumulan cada noche y las ligas siguen de una temporada a la siguiente (la Liga MX pasa del Apertura al Clausura). Las jornadas anteriores al 3 de noviembre no están cargadas.",
   "leagues": [
    {
@@ -1967,7 +2145,7 @@
       "label": "Liguilla (cuartos de final)"
      }
     ],
-    "note": "Ya hay dos semifinalistas: Rayados eliminó al América con un 2–0 en el Estadio Banorte (dos penales, de Luca Orellano al 70' y Uros Đurđević al 82') y Toluca empató 2–2 en el Jalisco ante Atlas, con gol de Helinho en el minuto 95, para avanzar 4–2 en el global. El domingo se definen los otros dos lugares: Chivas–Pachuca (19:07 h, Pachuca gana 2–1 el global) y Cruz Azul–León (21:00 h, Cruz Azul gana 4–0). En semifinales el mejor ubicado de la tabla enfrenta al peor. Las columnas con guion son datos que las fuentes no publicaron.",
+    "note": "Chivas remontó la serie ante Pachuca: ganó 4–1 en el Akron (Romo, Marín, Sepúlveda y Jesús Hernández; Rondón de penal) y avanza 5–3 en el global. Cruz Azul–León seguía en juego al cierre de esta edición; Cruz Azul llegó con un 4–0 de ventaja. Si avanza Cruz Azul, las semifinales serán Chivas (1.º) vs Monterrey (6.º) y Cruz Azul (2.º) vs Toluca (5.º); si avanzara León, Chivas–León y Toluca–Monterrey. La Liga MX publica los horarios el lunes 30. Las columnas con guion son datos que las fuentes no publicaron.",
     "standings": [
      {
       "pos": 1,
@@ -2148,6 +2326,14 @@
         "away": "Monterrey",
         "as": 2,
         "note": "Global 0–2; penales de Orellano y Đurđević"
+       },
+       {
+        "date": "2026-11-29",
+        "home": "Chivas",
+        "hs": 4,
+        "away": "Pachuca",
+        "as": 1,
+        "note": "Global 5–3; remontada con gol de Jesús Hernández al 98'"
        }
       ]
      },
@@ -2329,25 +2515,18 @@
     ],
     "next": {
      "label": "Cuartos de final · vuelta",
-     "dates": "28–29 nov",
+     "dates": "29 nov",
      "games": [
-      {
-       "date": "2026-11-29",
-       "time": "19:07",
-       "home": "Chivas",
-       "away": "Pachuca",
-       "note": "vuelta"
-      },
       {
        "date": "2026-11-29",
        "time": "21:00",
        "home": "Cruz Azul",
        "away": "León",
-       "note": "vuelta"
+       "note": "vuelta; en juego al cierre (ida 4–0)"
       }
      ]
     },
-    "extra": "Liguilla: vuelta de cuartos 28 y 29 de nov (el mejor ubicado cierra en casa). Semifinales: 2–3 y 5–6 de dic, con los cruces reordenados según la tabla general. Ya clasificaron Toluca (5.º) y Monterrey (6.º).",
+    "extra": "Semifinales: ida 2–3 de dic y vuelta 5–6 de dic; el mejor ubicado cierra en casa. Ya clasificaron Chivas (1.º), Toluca (5.º) y Monterrey (6.º). Final programada el 10 y 13 de dic; si llega Toluca se movería al 24 y 27 de dic por la Copa Intercontinental.",
     "sources": [
      {
       "name": "Noroeste (Toluca 2–0 Atlas)",
@@ -2400,6 +2579,30 @@
      {
       "name": "VAVEL (América 0–2 Monterrey)",
       "url": "https://www.vavel.com/mx/futbol-mexicano/2026/11/28/1281110-america-vs-monterrey-en-vivo-liga-mx.html"
+     },
+     {
+      "name": "SI México (Chivas 4–1 Pachuca)",
+      "url": "https://www.si.com/mx/liga-mx/chivas-golea-4-1-a-pachuca-y-avanza-a-semifinales-del-apertura-2026"
+     },
+     {
+      "name": "Publimetro (Chivas 4–1 Pachuca)",
+      "url": "https://www.publimetro.com.mx/deportes/2026/11/30/chivas-remonta-y-aplasta-a-pachuca-el-guadalajara-avanza-a-semifinales-del-apertura-2026/"
+     },
+     {
+      "name": "Sopitas (cruces de semifinales)",
+      "url": "https://www.sopitas.com/deportes/semifinales-liga-mx-cruz-azul-chivas-horarios-transmisiones/"
+     },
+     {
+      "name": "Zócalo / Reforma (bajas de Rayados)",
+      "url": "https://www.zocalo.com.mx/pierden-rayados-al-toro-y-orbelin-el-resto-de-la-liguilla"
+     },
+     {
+      "name": "Claro Sports (Cruz Azul–León en vivo)",
+      "url": "https://www.clarosports.com/futbol/liga-mx/cruz-azul-vs-leon-en-vivo-cuartos-de-final-del-apertura-2026-resultado-y-goles-del-partido-de-vuelta-hoy-29-de-noviembre/"
+     },
+     {
+      "name": "Claro Sports (posible Final navideña)",
+      "url": "https://www.clarosports.com/futbol/liga-mx/el-camino-del-toluca-para-una-final-navidena-que-cambiaria-drasticamente-el-calendario-del-apertura-2026/"
      }
     ]
    },
@@ -2408,7 +2611,7 @@
     "sport": "soccer",
     "name": "Premier League",
     "season": "2026/27",
-    "phase": "Jornada 12 de 38",
+    "phase": "Jornada 13 de 38",
     "zones": [
      {
       "from": 1,
@@ -2427,41 +2630,50 @@
      {
       "pos": 1,
       "team": "Arsenal",
-      "pj": 11,
+      "pj": 12,
       "g": 9,
-      "e": 1,
+      "e": 2,
       "p": 1,
-      "pts": 28
+      "pts": 29
      },
      {
       "pos": 2,
-      "team": "Brighton",
-      "pj": 11,
+      "team": "Manchester City",
+      "pj": 12,
       "g": 7,
-      "e": 1,
+      "e": 2,
       "p": 3,
-      "pts": 22
+      "pts": 23
      },
      {
       "pos": 3,
-      "team": "Manchester City",
-      "pj": 11,
+      "team": "Brighton",
+      "pj": 12,
       "g": 7,
       "e": 1,
-      "p": 3,
+      "p": 4,
       "pts": 22
      },
      {
       "pos": 4,
       "team": "Liverpool",
-      "pj": 11,
+      "pj": 12,
       "g": 6,
-      "e": 3,
+      "e": 4,
       "p": 2,
-      "pts": 21
+      "pts": 22
      },
      {
       "pos": 5,
+      "team": "Bournemouth",
+      "pj": 12,
+      "g": 6,
+      "e": 3,
+      "p": 3,
+      "pts": 21
+     },
+     {
+      "pos": 6,
       "team": "Brentford",
       "pj": 12,
       "g": 5,
@@ -2470,7 +2682,7 @@
       "pts": 20
      },
      {
-      "pos": 6,
+      "pos": 7,
       "team": "Leeds United",
       "pj": 12,
       "g": 5,
@@ -2479,16 +2691,34 @@
       "pts": 20
      },
      {
-      "pos": 7,
-      "team": "Bournemouth",
-      "pj": 11,
+      "pos": 8,
+      "team": "Tottenham Hotspur",
+      "pj": 12,
       "g": 5,
       "e": 3,
-      "p": 3,
+      "p": 4,
       "pts": 18
      },
      {
-      "pos": 8,
+      "pos": 9,
+      "team": "Everton",
+      "pj": 12,
+      "g": 4,
+      "e": 5,
+      "p": 3,
+      "pts": 17
+     },
+     {
+      "pos": 10,
+      "team": "Hull City",
+      "pj": 12,
+      "g": 4,
+      "e": 5,
+      "p": 3,
+      "pts": 17
+     },
+     {
+      "pos": 11,
       "team": "Chelsea",
       "pj": 12,
       "g": 5,
@@ -2497,25 +2727,16 @@
       "pts": 16
      },
      {
-      "pos": 9,
-      "team": "Everton",
-      "pj": 11,
+      "pos": 12,
+      "team": "Newcastle United",
+      "pj": 12,
       "g": 4,
       "e": 4,
-      "p": 3,
+      "p": 4,
       "pts": 16
      },
      {
-      "pos": 10,
-      "team": "Tottenham Hotspur",
-      "pj": 11,
-      "g": 4,
-      "e": 3,
-      "p": 4,
-      "pts": 15
-     },
-     {
-      "pos": 11,
+      "pos": 13,
       "team": "Aston Villa",
       "pj": 12,
       "g": 3,
@@ -2524,39 +2745,21 @@
       "pts": 15
      },
      {
-      "pos": 12,
-      "team": "Hull City",
-      "pj": 11,
-      "g": 3,
-      "e": 5,
-      "p": 3,
-      "pts": 14
-     },
-     {
-      "pos": 13,
-      "team": "Newcastle United",
-      "pj": 11,
-      "g": 3,
-      "e": 4,
-      "p": 4,
-      "pts": 13
-     },
-     {
       "pos": 14,
-      "team": "Nottingham Forest",
-      "pj": 12,
-      "g": 3,
-      "e": 3,
-      "p": 6,
-      "pts": 12
-     },
-     {
-      "pos": 15,
       "team": "Coventry City",
       "pj": 12,
       "g": 4,
       "e": 0,
       "p": 8,
+      "pts": 12
+     },
+     {
+      "pos": 15,
+      "team": "Nottingham Forest",
+      "pj": 12,
+      "g": 3,
+      "e": 3,
+      "p": 6,
       "pts": 12
      },
      {
@@ -2571,19 +2774,19 @@
      {
       "pos": 17,
       "team": "Fulham",
-      "pj": 11,
+      "pj": 12,
       "g": 2,
       "e": 5,
-      "p": 4,
+      "p": 5,
       "pts": 11
      },
      {
       "pos": 18,
       "team": "Sunderland",
-      "pj": 11,
+      "pj": 12,
       "g": 2,
       "e": 3,
-      "p": 6,
+      "p": 7,
       "pts": 9
      },
      {
@@ -2598,10 +2801,10 @@
      {
       "pos": 20,
       "team": "Crystal Palace",
-      "pj": 11,
+      "pj": 12,
       "g": 2,
       "e": 1,
-      "p": 8,
+      "p": 9,
       "pts": 7
      }
     ],
@@ -2640,6 +2843,53 @@
         "hs": 2,
         "away": "Aston Villa",
         "as": 2
+       },
+       {
+        "date": "2026-11-29",
+        "home": "Everton",
+        "hs": 1,
+        "away": "Liverpool",
+        "as": 1,
+        "note": "Szoboszlai al 5'; autogol de Frimpong"
+       },
+       {
+        "date": "2026-11-29",
+        "home": "Brighton",
+        "hs": 0,
+        "away": "Newcastle United",
+        "as": 1,
+        "note": "Penal de Harvey Barnes"
+       },
+       {
+        "date": "2026-11-29",
+        "home": "Crystal Palace",
+        "hs": 2,
+        "away": "Hull City",
+        "as": 3
+       },
+       {
+        "date": "2026-11-29",
+        "home": "Fulham",
+        "hs": 1,
+        "away": "Bournemouth",
+        "as": 2,
+        "note": "11 triunfos seguidos del Bournemouth"
+       },
+       {
+        "date": "2026-11-29",
+        "home": "Sunderland",
+        "hs": 0,
+        "away": "Tottenham Hotspur",
+        "as": 2,
+        "note": "Doblete de Maddison"
+       },
+       {
+        "date": "2026-11-29",
+        "home": "Arsenal",
+        "hs": 2,
+        "away": "Manchester City",
+        "as": 2,
+        "note": "Timber empató al 83'"
        }
       ]
      },
@@ -2797,44 +3047,68 @@
      }
     ],
     "next": {
-     "label": "Jornada 12",
-     "dates": "27–29 nov",
+     "label": "Jornada 13",
+     "dates": "1–3 dic",
      "games": [
       {
-       "date": "2026-11-29",
-       "time": "6:00",
-       "home": "Everton",
-       "away": "Liverpool"
+       "date": "2026-12-01",
+       "time": "14:00",
+       "home": "Coventry City",
+       "away": "Ipswich Town"
       },
       {
-       "date": "2026-11-29",
-       "time": "8:05",
-       "home": "Brighton",
-       "away": "Newcastle United"
+       "date": "2026-12-02",
+       "time": "13:30",
+       "home": "Chelsea",
+       "away": "Crystal Palace"
       },
       {
-       "date": "2026-11-29",
-       "time": "8:05",
-       "home": "Crystal Palace",
-       "away": "Hull City"
+       "date": "2026-12-02",
+       "time": "13:30",
+       "home": "Hull City",
+       "away": "Nottingham Forest"
       },
       {
-       "date": "2026-11-29",
-       "time": "8:05",
-       "home": "Fulham",
-       "away": "Bournemouth"
+       "date": "2026-12-02",
+       "time": "13:30",
+       "home": "Liverpool",
+       "away": "Sunderland"
       },
       {
-       "date": "2026-11-29",
-       "time": "8:05",
-       "home": "Sunderland",
-       "away": "Tottenham Hotspur"
+       "date": "2026-12-02",
+       "time": "13:30",
+       "home": "Manchester City",
+       "away": "Leeds United"
       },
       {
-       "date": "2026-11-29",
-       "time": "10:30",
-       "home": "Arsenal",
-       "away": "Manchester City"
+       "date": "2026-12-02",
+       "time": "14:15",
+       "home": "Bournemouth",
+       "away": "Brighton"
+      },
+      {
+       "date": "2026-12-02",
+       "time": "14:15",
+       "home": "Aston Villa",
+       "away": "Everton"
+      },
+      {
+       "date": "2026-12-02",
+       "time": "14:15",
+       "home": "Brentford",
+       "away": "Arsenal"
+      },
+      {
+       "date": "2026-12-02",
+       "time": "14:15",
+       "home": "Newcastle United",
+       "away": "Manchester United"
+      },
+      {
+       "date": "2026-12-03",
+       "time": "14:00",
+       "home": "Tottenham Hotspur",
+       "away": "Fulham"
       }
      ]
     },
@@ -2844,27 +3118,27 @@
       "url": ""
      },
      {
-      "name": "AP vía ABC News (Forest 3–2 Chelsea)",
-      "url": "https://abcnews.com/Sports/wireStory/gibbs-whites-double-powers-nottingham-forest-past-chelsea-138488780"
+      "name": "ESPN (Everton 1–1 Liverpool)",
+      "url": "https://www.espn.co.uk/football/report/_/gameId/401879229"
      },
      {
-      "name": "ESPN (Forest 3–2 Chelsea)",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401879225/chelsea-nottingham-forest"
+      "name": "AP (resumen del domingo)",
+      "url": "https://www.click2houston.com/sports/2026/11/29/liverpool-draws-brighton-loses-and-bournemouth-keeps-on-winning-in-premier-league/"
      },
      {
-      "name": "Blueprint (United 0–4 Brentford, Leeds 3–0 Coventry)",
-      "url": "https://blueprint.ng/premier-league-brentford-compound-manchester-united-woes-leeds-trash-coventry-city/"
+      "name": "ESPN (Arsenal 2–2 Man City)",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401878753"
      },
      {
-      "name": "Aston Villa FC (Ipswich 2–2 Villa)",
-      "url": "https://www.avfc.co.uk/news/2026/november/28/report-ipswich-v-villa/"
+      "name": "Premier League (calendario de diciembre)",
+      "url": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december/"
      },
      {
-      "name": "ESPN (Ipswich 2–2 Villa)",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401878752/aston-villa-ipswich-town"
+      "name": "Reuters vía The Star (Iraola)",
+      "url": "https://www.thestar.com.my/sport/football/2026/11/29/soccer-liverpool-left-frustrated-after-pulsating-derby-draw-with-everton"
      }
     ],
-    "note": "El sábado de la Jornada 12 dejó una goleada histórica en Old Trafford: Brentford le ganó 4–0 al Manchester United con doblete de Callum Wilson, y el United se hunde en zona de descenso con 8 puntos. Leeds despachó 3–0 al Coventry y empata en 20 puntos con Brentford; Ipswich y Aston Villa igualaron 2–2 y el Villa ya suma siete partidos sin ganar. El domingo 29 se juegan el derbi Everton–Liverpool (6:00 h) y Arsenal–Manchester City (10:30 h). Tabla calculada a partir de los resultados."
+    "note": "Jornada 12 completa. Arsenal y Manchester City empataron 2–2 (Haaland y Enzo Fernández para el City; Havertz y Timber para el Arsenal) y los Gunners siguen líderes con seis puntos de ventaja. Liverpool no pasó del 1–1 en Goodison y Bournemouth suma once triunfos seguidos en todas las competiciones tras ganar 2–1 en Fulham. Tottenham ganó 2–0 en Sunderland con doblete de Maddison, Newcastle venció 1–0 en Brighton y Hull ganó 3–2 en casa del Crystal Palace, que sigue último. La Jornada 13 se juega a mitad de semana (1–3 dic). Tabla calculada a partir de los resultados."
    },
    {
     "id": "laliga",
@@ -2890,11 +3164,11 @@
      {
       "pos": 1,
       "team": "FC Barcelona",
-      "pj": 13,
-      "g": 12,
+      "pj": 14,
+      "g": 13,
       "e": 0,
       "p": 1,
-      "pts": 36
+      "pts": 39
      },
      {
       "pos": 2,
@@ -2926,29 +3200,29 @@
      {
       "pos": 5,
       "team": "Real Sociedad",
-      "pj": 13,
+      "pj": 14,
       "g": 7,
       "e": 1,
-      "p": 5,
+      "p": 6,
       "pts": 22
      },
      {
       "pos": 6,
+      "team": "Sevilla",
+      "pj": 14,
+      "g": 6,
+      "e": 4,
+      "p": 4,
+      "pts": 22
+     },
+     {
+      "pos": 7,
       "team": "Racing Santander",
       "pj": 14,
       "g": 6,
       "e": 2,
       "p": 6,
       "pts": 20
-     },
-     {
-      "pos": 7,
-      "team": "Sevilla",
-      "pj": 13,
-      "g": 5,
-      "e": 4,
-      "p": 4,
-      "pts": 19
      },
      {
       "pos": 8,
@@ -2971,14 +3245,23 @@
      {
       "pos": 10,
       "team": "Villarreal",
-      "pj": 13,
-      "g": 4,
+      "pj": 14,
+      "g": 5,
       "e": 3,
       "p": 6,
-      "pts": 15
+      "pts": 18
      },
      {
       "pos": 11,
+      "team": "Osasuna",
+      "pj": 14,
+      "g": 4,
+      "e": 4,
+      "p": 6,
+      "pts": 16
+     },
+     {
+      "pos": 12,
       "team": "Espanyol",
       "pj": 13,
       "g": 4,
@@ -2987,25 +3270,7 @@
       "pts": 15
      },
      {
-      "pos": 12,
-      "team": "Deportivo La Coruña",
-      "pj": 13,
-      "g": 3,
-      "e": 6,
-      "p": 4,
-      "pts": 15
-     },
-     {
       "pos": 13,
-      "team": "Osasuna",
-      "pj": 13,
-      "g": 4,
-      "e": 3,
-      "p": 6,
-      "pts": 15
-     },
-     {
-      "pos": 14,
       "team": "Rayo Vallecano",
       "pj": 13,
       "g": 4,
@@ -3014,26 +3279,35 @@
       "pts": 15
      },
      {
+      "pos": 14,
+      "team": "Deportivo La Coruña",
+      "pj": 14,
+      "g": 3,
+      "e": 6,
+      "p": 5,
+      "pts": 15
+     },
+     {
       "pos": 15,
-      "team": "Celta de Vigo",
-      "pj": 13,
-      "g": 2,
-      "e": 7,
-      "p": 4,
+      "team": "Valencia",
+      "pj": 14,
+      "g": 3,
+      "e": 4,
+      "p": 7,
       "pts": 13
      },
      {
       "pos": 16,
-      "team": "Levante",
+      "team": "Celta de Vigo",
       "pj": 14,
       "g": 2,
-      "e": 6,
-      "p": 6,
-      "pts": 12
+      "e": 7,
+      "p": 5,
+      "pts": 13
      },
      {
       "pos": 17,
-      "team": "Valencia",
+      "team": "Getafe",
       "pj": 13,
       "g": 3,
       "e": 3,
@@ -3042,11 +3316,11 @@
      },
      {
       "pos": 18,
-      "team": "Getafe",
-      "pj": 13,
-      "g": 3,
-      "e": 3,
-      "p": 7,
+      "team": "Levante",
+      "pj": 14,
+      "g": 2,
+      "e": 6,
+      "p": 6,
       "pts": 12
      },
      {
@@ -3109,6 +3383,36 @@
         "away": "Alavés",
         "as": 2,
         "note": "Goles de Toni Martínez y Ángel Pérez"
+       },
+       {
+        "date": "2026-11-29",
+        "home": "Valencia",
+        "hs": 1,
+        "away": "Osasuna",
+        "as": 1
+       },
+       {
+        "date": "2026-11-29",
+        "home": "Deportivo La Coruña",
+        "hs": 1,
+        "away": "FC Barcelona",
+        "as": 5,
+        "note": "Triplete de Raphinha"
+       },
+       {
+        "date": "2026-11-29",
+        "home": "Celta de Vigo",
+        "hs": 1,
+        "away": "Villarreal",
+        "as": 2,
+        "note": "Doblete de Mikautadze"
+       },
+       {
+        "date": "2026-11-29",
+        "home": "Real Sociedad",
+        "hs": 2,
+        "away": "Sevilla",
+        "as": 4
        }
       ]
      },
@@ -3266,38 +3570,74 @@
      }
     ],
     "next": {
-     "label": "Jornada 14",
-     "dates": "27–30 nov",
+     "label": "Jornada 14 y 15",
+     "dates": "30 nov–7 dic",
      "games": [
-      {
-       "date": "2026-11-29",
-       "time": "7:00",
-       "home": "Valencia",
-       "away": "Osasuna"
-      },
-      {
-       "date": "2026-11-29",
-       "time": "9:15",
-       "home": "Deportivo La Coruña",
-       "away": "FC Barcelona"
-      },
-      {
-       "date": "2026-11-29",
-       "time": "11:30",
-       "home": "Celta de Vigo",
-       "away": "Villarreal"
-      },
-      {
-       "date": "2026-11-29",
-       "time": "14:00",
-       "home": "Real Sociedad",
-       "away": "Sevilla"
-      },
       {
        "date": "2026-11-30",
        "time": "14:00",
        "home": "Espanyol",
        "away": "Getafe"
+      },
+      {
+       "date": "2026-12-04",
+       "time": "14:00",
+       "home": "Alavés",
+       "away": "Espanyol"
+      },
+      {
+       "date": "2026-12-05",
+       "time": "7:00",
+       "home": "Racing Santander",
+       "away": "Deportivo La Coruña"
+      },
+      {
+       "date": "2026-12-05",
+       "time": "9:15",
+       "home": "Rayo Vallecano",
+       "away": "Levante"
+      },
+      {
+       "date": "2026-12-05",
+       "time": "11:30",
+       "home": "Villarreal",
+       "away": "Real Sociedad"
+      },
+      {
+       "date": "2026-12-05",
+       "time": "14:00",
+       "home": "FC Barcelona",
+       "away": "Celta de Vigo"
+      },
+      {
+       "date": "2026-12-06",
+       "time": "7:00",
+       "home": "Osasuna",
+       "away": "Elche"
+      },
+      {
+       "date": "2026-12-06",
+       "time": "9:15",
+       "home": "Athletic Club",
+       "away": "Real Madrid"
+      },
+      {
+       "date": "2026-12-06",
+       "time": "11:30",
+       "home": "Getafe",
+       "away": "Valencia"
+      },
+      {
+       "date": "2026-12-06",
+       "time": "14:00",
+       "home": "Atlético de Madrid",
+       "away": "Real Betis"
+      },
+      {
+       "date": "2026-12-07",
+       "time": "14:00",
+       "home": "Sevilla",
+       "away": "Málaga"
       }
      ]
     },
@@ -3307,23 +3647,31 @@
       "url": ""
      },
      {
-      "name": "GidStats (Levante 1–3 Racing)",
-      "url": "https://gidstats.com/es/futbol/la-liga/2026-11-27-1570468-levante-racing-santander/"
-     },
-     {
-      "name": "Tu Futbolero (Levante 1–3 Racing)",
-      "url": "https://www.tufutbolero.com/en/news/levante-1-3-racing-santander-brace-from-pablo-garcia-5d55f0"
-     },
-     {
-      "name": "Prensa Latina (Real Madrid 1–2 Alavés)",
-      "url": "https://www.prensa-latina.cu/2026/11/28/futbol-real-madrid-pierde-dinamica-ganadora-ante-alaves/"
-     },
-     {
       "name": "LaLiga (resultados J14)",
       "url": "https://www.laliga.com/laliga-easports/resultados"
+     },
+     {
+      "name": "La Estrella de Panamá (Depor 1–5 Barça)",
+      "url": "https://www.laestrella.com.pa/deportes/futbol/el-barcelona-golea-5-1-al-deportivo-la-coruna-y-amplia-su-ventaja-en-laliga-GC27703849"
+     },
+     {
+      "name": "Valencia CF (Valencia 1–1 Osasuna)",
+      "url": "https://www.valenciacf.com/cronica-empate-del-valencia-cf-ante-ca-osasuna-1-1"
+     },
+     {
+      "name": "RC Celta (Celta 1–2 Villarreal)",
+      "url": "https://rccelta.es/en/equipo/actualidad/celta-left-empty-handed-against-villarreal-1-2/"
+     },
+     {
+      "name": "VAVEL (Real Sociedad 2–4 Sevilla)",
+      "url": "https://www.vavel.com/es/futbol/2026/11/30/sevilla-fc/1281471-el-sevilla-conquista-anoeta-a-golpe-de-efectividad.html"
+     },
+     {
+      "name": "LaLiga (horarios J15)",
+      "url": "https://www.laliga.com/noticias/horarios-de-la-decimoquinta-jornada-de-laliga-ea-sports-2026-27"
      }
     ],
-    "note": "Sorpresa en el Bernabéu: el Alavés le ganó 2–1 al Real Madrid con goles de Toni Martínez y Ángel Pérez, y el Madrid queda a tres puntos del Barcelona, que juega el domingo en La Coruña. El Atlético ganó 3–2 en Elche y se acerca al segundo lugar; Athletic ganó un partidazo 4–3 en Málaga y el Rayo sorprendió 1–0 al Betis. Tabla calculada a partir de los resultados."
+    "note": "El Barcelona aprovechó la caída del Madrid: goleó 5–1 en Riazor con doblete de Lamine Yamal en los dos primeros minutos y triplete de Raphinha, y ya saca cinco puntos al Atlético y seis al Real Madrid. Sevilla ganó 4–2 en Anoeta, Villarreal venció 2–1 en Vigo y Valencia volvió a empatar en casa (1–1 ante Osasuna). La jornada cierra el lunes con Espanyol–Getafe. Tabla calculada a partir de los resultados."
    },
    {
     "id": "seriea",
@@ -3357,6 +3705,15 @@
      },
      {
       "pos": 2,
+      "team": "Roma",
+      "pj": 13,
+      "g": 10,
+      "e": 3,
+      "p": 0,
+      "pts": 33
+     },
+     {
+      "pos": 3,
       "team": "Inter",
       "pj": 13,
       "g": 10,
@@ -3365,31 +3722,22 @@
       "pts": 32
      },
      {
-      "pos": 3,
-      "team": "Roma",
-      "pj": 12,
+      "pos": 4,
+      "team": "Como",
+      "pj": 13,
       "g": 9,
-      "e": 3,
-      "p": 0,
-      "pts": 30
+      "e": 2,
+      "p": 2,
+      "pts": 29
      },
      {
-      "pos": 4,
+      "pos": 5,
       "team": "Milan",
       "pj": 12,
       "g": 8,
       "e": 3,
       "p": 1,
       "pts": 27
-     },
-     {
-      "pos": 5,
-      "team": "Como",
-      "pj": 12,
-      "g": 8,
-      "e": 2,
-      "p": 2,
-      "pts": 26
      },
      {
       "pos": 6,
@@ -3403,10 +3751,10 @@
      {
       "pos": 7,
       "team": "Juventus",
-      "pj": 12,
+      "pj": 13,
       "g": 6,
       "e": 3,
-      "p": 3,
+      "p": 4,
       "pts": 21
      },
      {
@@ -3421,11 +3769,11 @@
      {
       "pos": 9,
       "team": "Napoli",
-      "pj": 12,
+      "pj": 13,
       "g": 5,
-      "e": 3,
+      "e": 4,
       "p": 4,
-      "pts": 18
+      "pts": 19
      },
      {
       "pos": 10,
@@ -3466,10 +3814,10 @@
      {
       "pos": 14,
       "team": "Monza",
-      "pj": 12,
+      "pj": 13,
       "g": 3,
       "e": 1,
-      "p": 8,
+      "p": 9,
       "pts": 10
      },
      {
@@ -3484,14 +3832,32 @@
      {
       "pos": 16,
       "team": "Fiorentina",
-      "pj": 12,
+      "pj": 13,
       "g": 2,
       "e": 3,
-      "p": 7,
+      "p": 8,
       "pts": 9
      },
      {
       "pos": 17,
+      "team": "Sassuolo",
+      "pj": 13,
+      "g": 2,
+      "e": 3,
+      "p": 8,
+      "pts": 9
+     },
+     {
+      "pos": 18,
+      "team": "Udinese",
+      "pj": 13,
+      "g": 2,
+      "e": 3,
+      "p": 8,
+      "pts": 9
+     },
+     {
+      "pos": 19,
       "team": "Parma",
       "pj": 13,
       "g": 2,
@@ -3500,31 +3866,13 @@
       "pts": 8
      },
      {
-      "pos": 18,
-      "team": "Sassuolo",
-      "pj": 12,
-      "g": 2,
-      "e": 2,
-      "p": 8,
-      "pts": 8
-     },
-     {
-      "pos": 19,
+      "pos": 20,
       "team": "Venezia",
       "pj": 13,
       "g": 2,
       "e": 1,
       "p": 10,
       "pts": 7
-     },
-     {
-      "pos": 20,
-      "team": "Udinese",
-      "pj": 12,
-      "g": 1,
-      "e": 3,
-      "p": 8,
-      "pts": 6
      }
     ],
     "rounds": [
@@ -3562,6 +3910,36 @@
         "away": "Genoa",
         "as": 0,
         "note": "Doblete de Thuram"
+       },
+       {
+        "date": "2026-11-29",
+        "home": "Udinese",
+        "hs": 1,
+        "away": "Fiorentina",
+        "as": 0
+       },
+       {
+        "date": "2026-11-29",
+        "home": "Sassuolo",
+        "hs": 0,
+        "away": "Napoli",
+        "as": 0
+       },
+       {
+        "date": "2026-11-29",
+        "home": "Roma",
+        "hs": 4,
+        "away": "Monza",
+        "as": 0,
+        "note": "Doblete de Soulé"
+       },
+       {
+        "date": "2026-11-29",
+        "home": "Como",
+        "hs": 3,
+        "away": "Juventus",
+        "as": 0,
+        "note": "Doblete de Douvikas; Kolo Muani expulsado"
        }
       ]
      },
@@ -3719,33 +4097,9 @@
      }
     ],
     "next": {
-     "label": "Jornada 13",
-     "dates": "27–30 nov",
+     "label": "Jornada 13 y 14",
+     "dates": "30 nov–7 dic",
      "games": [
-      {
-       "date": "2026-11-29",
-       "time": "5:30",
-       "home": "Udinese",
-       "away": "Fiorentina"
-      },
-      {
-       "date": "2026-11-29",
-       "time": "8:00",
-       "home": "Sassuolo",
-       "away": "Napoli"
-      },
-      {
-       "date": "2026-11-29",
-       "time": "11:00",
-       "home": "Roma",
-       "away": "Monza"
-      },
-      {
-       "date": "2026-11-29",
-       "time": "13:45",
-       "home": "Como",
-       "away": "Juventus"
-      },
       {
        "date": "2026-11-30",
        "time": "11:30",
@@ -3757,6 +4111,66 @@
        "time": "13:45",
        "home": "Cagliari",
        "away": "Milan"
+      },
+      {
+       "date": "2026-12-04",
+       "time": "13:45",
+       "home": "Bologna",
+       "away": "Roma"
+      },
+      {
+       "date": "2026-12-05",
+       "time": "8:00",
+       "home": "Monza",
+       "away": "Como"
+      },
+      {
+       "date": "2026-12-05",
+       "time": "11:00",
+       "home": "Frosinone",
+       "away": "Inter"
+      },
+      {
+       "date": "2026-12-05",
+       "time": "13:45",
+       "home": "Napoli",
+       "away": "Lecce"
+      },
+      {
+       "date": "2026-12-06",
+       "time": "5:30",
+       "home": "Genoa",
+       "away": "Torino"
+      },
+      {
+       "date": "2026-12-06",
+       "time": "8:00",
+       "home": "Lazio",
+       "away": "Atalanta"
+      },
+      {
+       "date": "2026-12-06",
+       "time": "11:00",
+       "home": "Juventus",
+       "away": "Udinese"
+      },
+      {
+       "date": "2026-12-06",
+       "time": "13:45",
+       "home": "Milan",
+       "away": "Parma"
+      },
+      {
+       "date": "2026-12-07",
+       "time": "11:30",
+       "home": "Venezia",
+       "away": "Sassuolo"
+      },
+      {
+       "date": "2026-12-07",
+       "time": "13:45",
+       "home": "Fiorentina",
+       "away": "Cagliari"
       }
      ]
     },
@@ -3766,23 +4180,27 @@
       "url": ""
      },
      {
-      "name": "Football Italia (Venezia 0–0 Bologna)",
-      "url": "https://football-italia.net/venezia-0-0-bologna-stankovic-skorupski/"
-     },
-     {
       "name": "ANSA (resumen J13)",
       "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/11/28/serie-a-la-lazio-non-si-ferma-ma-linter-non-molla.-bene-il-frosinone_9366552e-ff93-459a-87c5-a2b5199cff8c.html"
      },
      {
-      "name": "Diretta (Torino 2–3 Lazio)",
-      "url": "https://www.diretta.it/news/calcio-serie-a-serie-a-la-lazio-espugna-l-olimpico-di-torino-finisce-2-3-per-i-biancocelesti/8j0m8T87/"
+      "name": "Football Italia (Roma 4–0 Monza)",
+      "url": "https://football-italia.net/serie-a-roma-4-0-monza-sensational-soule/"
      },
      {
-      "name": "Sky TG24 (Frosinone 3–0 Parma)",
-      "url": "https://tg24.sky.it/sport/2026/11/28/serie-a-partite-oggi-risultati-gol-highlights-video"
+      "name": "LaPresse (Como 3–0 Juventus)",
+      "url": "https://www.lapresse.it/calcio/2026/11/29/serie-a-crollo-juventus-il-como-vince-3-0/"
+     },
+     {
+      "name": "Sportitalia (Udinese–Fiorentina y Sassuolo–Napoli)",
+      "url": "https://www.sportitalia.it/2026/11/29/serie-a-la-fiorentina-crolla-a-udine-pari-tra-sassuolo-e-napoli/"
+     },
+     {
+      "name": "Diretta Calciomercato (calendario)",
+      "url": "https://www.direttacalciomercato.com/serie-a-ufficiali-date-e-orari-dalla-13a-alla-19a-giornata-tutti-gli-anticipi-e-posticipi/"
      }
     ],
-    "note": "La Lazio no afloja: ganó 3–2 en Turín, suma 11 victorias en 13 partidos y sigue líder con 35 puntos. El Inter goleó 4–0 al Genoa con doblete de Marcus Thuram y se pone segundo por ahora, y el Frosinone aplastó 3–0 al Parma con triplete de Bobcek. El domingo juegan Roma, Napoli y Juventus. Tabla calculada a partir de los resultados."
+    "note": "La Roma goleó 4–0 al Monza con doblete de Soulé y sube al segundo lugar, a dos puntos de la Lazio. El Como humilló 3–0 a la Juventus, que jugó casi todo el partido con diez por la expulsión temprana de Kolo Muani, y se mete en zona de Champions. Napoli no pasó del 0–0 en Sassuolo y Udinese ganó 1–0 a la Fiorentina. El lunes juegan Lecce–Atalanta y Cagliari–Milan. Tabla calculada a partir de los resultados."
    },
    {
     "id": "champions",
@@ -4424,37 +4842,115 @@
      "games": [
       {
        "date": "2026-12-08",
-       "time": "",
+       "time": "11:45",
+       "home": "Viking FK",
+       "away": "Feyenoord"
+      },
+      {
+       "date": "2026-12-08",
+       "time": "11:45",
        "home": "Villarreal",
        "away": "Sabah Masazir"
       },
       {
        "date": "2026-12-08",
-       "time": "",
+       "time": "14:00",
+       "home": "AEK Athens",
+       "away": "Galatasaray"
+      },
+      {
+       "date": "2026-12-08",
+       "time": "14:00",
+       "home": "Roma",
+       "away": "Sporting de Lisboa"
+      },
+      {
+       "date": "2026-12-08",
+       "time": "14:00",
+       "home": "Aston Villa",
+       "away": "PSG"
+      },
+      {
+       "date": "2026-12-08",
+       "time": "14:00",
        "home": "FC Barcelona",
        "away": "Manchester City"
       },
       {
-       "date": "2026-12-09",
-       "time": "",
-       "home": "Arsenal",
-       "away": "Real Madrid"
+       "date": "2026-12-08",
+       "time": "14:00",
+       "home": "Bayern Múnich",
+       "away": "Slavia Prague"
+      },
+      {
+       "date": "2026-12-08",
+       "time": "14:00",
+       "home": "Manchester United",
+       "away": "RB Leipzig"
+      },
+      {
+       "date": "2026-12-08",
+       "time": "14:00",
+       "home": "Napoli",
+       "away": "Brujas"
       },
       {
        "date": "2026-12-09",
-       "time": "",
+       "time": "11:45",
        "home": "Real Betis",
        "away": "Como"
       },
       {
        "date": "2026-12-09",
-       "time": "",
+       "time": "11:45",
+       "home": "Slovan Bratislava",
+       "away": "Shakhtar Donetsk"
+      },
+      {
+       "date": "2026-12-09",
+       "time": "14:00",
+       "home": "Arsenal",
+       "away": "Real Madrid"
+      },
+      {
+       "date": "2026-12-09",
+       "time": "14:00",
+       "home": "Dortmund",
+       "away": "Inter"
+      },
+      {
+       "date": "2026-12-09",
+       "time": "14:00",
+       "home": "LASK Linz",
+       "away": "Fenerbahçe"
+      },
+      {
+       "date": "2026-12-09",
+       "time": "14:00",
+       "home": "Liverpool",
+       "away": "FC Porto"
+      },
+      {
+       "date": "2026-12-09",
+       "time": "14:00",
+       "home": "Lens",
+       "away": "Bodø/Glimt"
+      },
+      {
+       "date": "2026-12-09",
+       "time": "14:00",
        "home": "PSV Eindhoven",
        "away": "Atlético de Madrid"
+      },
+      {
+       "date": "2026-12-09",
+       "time": "14:00",
+       "home": "VfB Stuttgart",
+       "away": "Lille"
       }
      ]
     },
-    "note": "Jornada 5 completa: Liverpool ganó 3–0 en Brujas, la Roma le cortó la racha al PSG con un 2–2 y Lille venció 2–1 al Bayern. Sporting y Manchester United empataron 2–2 con dos goles de Luis Suárez y dos de Bruno Fernandes. La Jornada 6 es el 8 y 9 de diciembre; solo se muestran los cruces ya publicados y sus horarios están por confirmar. Tabla calculada a partir de los resultados.",
+    "note": "Jornada 5 completa: Liverpool ganó 3–0 en Brujas, la Roma le cortó la racha al PSG con un 2–2 y Lille venció 2–1 al Bayern. La Jornada 6 es el 8 y 9 de diciembre, con Barcelona–Manchester City, Arsenal–Real Madrid y Liverpool–Porto en Anfield (miércoles 9, 14:00 h). Tabla calculada a partir de los resultados.",
     "sources": [
      {
       "name": "Datos: Sportradar",
@@ -4475,6 +4971,10 @@
      {
       "name": "365Scores (tabla tras J5)",
       "url": "https://www.365scores.com/es/news/champions-league-resultados-fecha-5/"
+     },
+     {
+      "name": "UEFA (calendario de la fase liga)",
+      "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-a/"
      }
     ]
    },
@@ -4489,20 +4989,20 @@
       "conf": "NFC",
       "div": "NFC East",
       "team": "New York Giants",
-      "w": 6,
+      "w": 7,
       "l": 3,
       "t": 1,
-      "pct": 0.65,
+      "pct": 0.682,
       "seed": 3
      },
      {
       "conf": "NFC",
       "div": "NFC East",
       "team": "Washington Commanders",
-      "w": 4,
+      "w": 5,
       "l": 5,
       "t": 1,
-      "pct": 0.45,
+      "pct": 0.5,
       "seed": 10
      },
      {
@@ -4549,10 +5049,10 @@
       "conf": "NFC",
       "div": "NFC North",
       "team": "Minnesota Vikings",
-      "w": 7,
+      "w": 8,
       "l": 3,
       "t": 0,
-      "pct": 0.7,
+      "pct": 0.727,
       "seed": 6
      },
      {
@@ -4563,7 +5063,7 @@
       "l": 5,
       "t": 0,
       "pct": 0.545,
-      "seed": 9
+      "seed": 8
      },
      {
       "conf": "NFC",
@@ -4590,9 +5090,9 @@
       "div": "NFC South",
       "team": "Atlanta Falcons",
       "w": 3,
-      "l": 7,
+      "l": 8,
       "t": 0,
-      "pct": 0.3,
+      "pct": 0.273,
       "seed": 14
      },
      {
@@ -4600,19 +5100,19 @@
       "div": "NFC South",
       "team": "New Orleans Saints",
       "w": 3,
-      "l": 7,
+      "l": 8,
       "t": 0,
-      "pct": 0.3,
+      "pct": 0.273,
       "seed": 15
      },
      {
       "conf": "NFC",
       "div": "NFC West",
       "team": "San Francisco 49ers",
-      "w": 9,
+      "w": 10,
       "l": 1,
       "t": 0,
-      "pct": 0.9,
+      "pct": 0.909,
       "seed": 1
      },
      {
@@ -4630,19 +5130,19 @@
       "div": "NFC West",
       "team": "Seattle Seahawks",
       "w": 6,
-      "l": 4,
+      "l": 5,
       "t": 0,
-      "pct": 0.6,
-      "seed": 8
+      "pct": 0.545,
+      "seed": 9
      },
      {
       "conf": "NFC",
       "div": "NFC West",
       "team": "Arizona Cardinals",
       "w": 3,
-      "l": 8,
+      "l": 9,
       "t": 0,
-      "pct": 0.273,
+      "pct": 0.25,
       "seed": 16
      },
      {
@@ -4659,41 +5159,41 @@
       "conf": "AFC",
       "div": "AFC East",
       "team": "New England Patriots",
-      "w": 5,
+      "w": 6,
       "l": 5,
       "t": 0,
-      "pct": 0.5,
+      "pct": 0.545,
       "seed": 8
      },
      {
       "conf": "AFC",
       "div": "AFC East",
       "team": "New York Jets",
-      "w": 3,
+      "w": 4,
       "l": 8,
       "t": 0,
-      "pct": 0.273,
-      "seed": 12
+      "pct": 0.333,
+      "seed": 11
      },
      {
       "conf": "AFC",
       "div": "AFC East",
       "team": "Miami Dolphins",
       "w": 1,
-      "l": 9,
+      "l": 10,
       "t": 0,
-      "pct": 0.1,
-      "seed": 15
+      "pct": 0.091,
+      "seed": 14
      },
      {
       "conf": "AFC",
       "div": "AFC North",
       "team": "Cincinnati Bengals",
-      "w": 7,
+      "w": 8,
       "l": 3,
       "t": 0,
-      "pct": 0.7,
-      "seed": 3
+      "pct": 0.727,
+      "seed": 2
      },
      {
       "conf": "AFC",
@@ -4720,29 +5220,29 @@
       "div": "AFC North",
       "team": "Baltimore Ravens",
       "w": 4,
-      "l": 7,
+      "l": 8,
       "t": 0,
-      "pct": 0.364,
-      "seed": 11
+      "pct": 0.333,
+      "seed": 12
      },
      {
       "conf": "AFC",
       "div": "AFC South",
       "team": "Jacksonville Jaguars",
-      "w": 7,
+      "w": 8,
       "l": 3,
       "t": 0,
-      "pct": 0.7,
-      "seed": 4
+      "pct": 0.727,
+      "seed": 3
      },
      {
       "conf": "AFC",
       "div": "AFC South",
       "team": "Houston Texans",
-      "w": 4,
+      "w": 5,
       "l": 6,
       "t": 0,
-      "pct": 0.4,
+      "pct": 0.455,
       "seed": 9
      },
      {
@@ -4750,9 +5250,9 @@
       "div": "AFC South",
       "team": "Indianapolis Colts",
       "w": 3,
-      "l": 8,
+      "l": 9,
       "t": 0,
-      "pct": 0.273,
+      "pct": 0.25,
       "seed": 13
      },
      {
@@ -4760,10 +5260,10 @@
       "div": "AFC South",
       "team": "Tennessee Titans",
       "w": 1,
-      "l": 9,
+      "l": 10,
       "t": 0,
-      "pct": 0.1,
-      "seed": 16
+      "pct": 0.091,
+      "seed": 15
      },
      {
       "conf": "AFC",
@@ -4773,7 +5273,7 @@
       "l": 3,
       "t": 0,
       "pct": 0.727,
-      "seed": 2
+      "seed": 4
      },
      {
       "conf": "AFC",
@@ -4800,10 +5300,10 @@
       "div": "AFC West",
       "team": "Los Angeles Chargers",
       "w": 1,
-      "l": 9,
+      "l": 10,
       "t": 0,
-      "pct": 0.1,
-      "seed": 14
+      "pct": 0.091,
+      "seed": 16
      }
     ],
     "rounds": [
@@ -4850,6 +5350,78 @@
         "away": "Denver Broncos",
         "as": 5,
         "note": "Black Friday"
+       },
+       {
+        "date": "2026-11-29",
+        "home": "Indianapolis Colts",
+        "hs": 30,
+        "away": "New York Giants",
+        "as": 34,
+        "note": "Regreso de despeje de 67 yardas de Xavier Gipson"
+       },
+       {
+        "date": "2026-11-29",
+        "home": "Minnesota Vikings",
+        "hs": 28,
+        "away": "Atlanta Falcons",
+        "as": 14,
+        "note": ""
+       },
+       {
+        "date": "2026-11-29",
+        "home": "Jacksonville Jaguars",
+        "hs": 37,
+        "away": "Tennessee Titans",
+        "as": 20,
+        "note": ""
+       },
+       {
+        "date": "2026-11-29",
+        "home": "Houston Texans",
+        "hs": 26,
+        "away": "Baltimore Ravens",
+        "as": 23,
+        "note": "Tiempo extra"
+       },
+       {
+        "date": "2026-11-29",
+        "home": "Cincinnati Bengals",
+        "hs": 19,
+        "away": "New Orleans Saints",
+        "as": 9,
+        "note": ""
+       },
+       {
+        "date": "2026-11-29",
+        "home": "Miami Dolphins",
+        "hs": 12,
+        "away": "New York Jets",
+        "as": 23,
+        "note": ""
+       },
+       {
+        "date": "2026-11-29",
+        "home": "Los Angeles Chargers",
+        "hs": 10,
+        "away": "New England Patriots",
+        "as": 35,
+        "note": ""
+       },
+       {
+        "date": "2026-11-29",
+        "home": "San Francisco 49ers",
+        "hs": 20,
+        "away": "Seattle Seahawks",
+        "as": 17,
+        "note": "Remontada de 17 puntos seguidos"
+       },
+       {
+        "date": "2026-11-29",
+        "home": "Arizona Cardinals",
+        "hs": 17,
+        "away": "Washington Commanders",
+        "as": 27,
+        "note": ""
        }
       ]
      },
@@ -5138,81 +5710,25 @@
     ],
     "next": {
      "label": "Semana 12",
-     "dates": "25–29 nov",
+     "dates": "29–30 nov",
      "games": [
-      {
-       "date": "2026-11-29",
-       "time": "12:00",
-       "home": "Indianapolis Colts",
-       "away": "New York Giants",
-       "note": ""
-      },
-      {
-       "date": "2026-11-29",
-       "time": "12:00",
-       "home": "Minnesota Vikings",
-       "away": "Atlanta Falcons",
-       "note": ""
-      },
-      {
-       "date": "2026-11-29",
-       "time": "12:00",
-       "home": "Jacksonville Jaguars",
-       "away": "Tennessee Titans",
-       "note": ""
-      },
-      {
-       "date": "2026-11-29",
-       "time": "12:00",
-       "home": "Houston Texans",
-       "away": "Baltimore Ravens",
-       "note": ""
-      },
-      {
-       "date": "2026-11-29",
-       "time": "12:00",
-       "home": "Cincinnati Bengals",
-       "away": "New Orleans Saints",
-       "note": ""
-      },
-      {
-       "date": "2026-11-29",
-       "time": "12:00",
-       "home": "Miami Dolphins",
-       "away": "New York Jets",
-       "note": ""
-      },
-      {
-       "date": "2026-11-29",
-       "time": "15:05",
-       "home": "Los Angeles Chargers",
-       "away": "New England Patriots",
-       "note": ""
-      },
-      {
-       "date": "2026-11-29",
-       "time": "15:25",
-       "home": "San Francisco 49ers",
-       "away": "Seattle Seahawks",
-       "note": ""
-      },
-      {
-       "date": "2026-11-29",
-       "time": "15:25",
-       "home": "Arizona Cardinals",
-       "away": "Washington Commanders",
-       "note": ""
-      },
       {
        "date": "2026-11-29",
        "time": "19:20",
        "home": "Cleveland Browns",
        "away": "Las Vegas Raiders",
-       "note": "SNF"
+       "note": "SNF; en juego al cierre"
+      },
+      {
+       "date": "2026-11-30",
+       "time": "19:15",
+       "home": "Tampa Bay Buccaneers",
+       "away": "Carolina Panthers",
+       "note": "MNF"
       }
      ]
     },
-    "note": "Acción de Gracias de locura: Chicago remontó y ganó 39–35 en Detroit con un touchdown de Rome Odunze a 3 segundos del final para quedarse con el liderato de la NFC Norte; los Eagles le remontaron 21 puntos a Dallas y ganaron 39–38 con gol de campo de 59 yardas de Jake Elliott; y Buffalo venció 13–10 a Kansas City con gol de campo de 57 yardas de Tyler Bass al terminar el juego. En Black Friday, Pittsburgh aplastó 27–5 a Denver: dos entregas de balón de Bo Nix terminaron en touchdown defensivo (T.J. Watt y Jalen Ramsey) y se cortó la racha de seis triunfos de los Broncos. Semana 9 incompleta. Las siembras vienen de la fuente anterior, ajustadas a mano: 1–4 líderes de división, 5–7 comodines.",
+    "note": "Domingo de la Semana 12: los 49ers remontaron con 17 puntos seguidos para ganar 20–17 a Seattle y llegan a 10–1; los Giants vencieron 34–30 en Indianápolis con un regreso de despeje de 67 yardas de Xavier Gipson, y Houston le ganó 26–23 en tiempo extra a Baltimore. Patriots (35–10 a los Chargers), Vikings, Jaguars, Bengals, Jets y Commanders también ganaron. Browns–Raiders seguía en juego al cierre y la semana termina el lunes con Panthers en Tampa Bay. Las siembras son una estimación por porcentaje: 1–4 líderes de división, 5–7 comodines.",
     "sources": [
      {
       "name": "Datos: Sportradar",
@@ -5223,36 +5739,28 @@
       "url": "https://africa.espn.com/nfl/table/_/season/2026"
      },
      {
-      "name": "VAVEL (Packers 13–26 Rams)",
-      "url": "https://www.vavel.com/en-us/nfl/2026/11/25/1280600-packers-vs-rams-live-score-nfl.html"
+      "name": "NFL.com (lo que aprendimos el domingo)",
+      "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games"
      },
      {
-      "name": "NFL.com (tripleheader de Acción de Gracias)",
-      "url": "https://www.nfl.com/news/thanksgiving-tripleheader-what-we-learned-from-bears-lions-eagles-cowboys-chiefs-bills"
+      "name": "Giants (Giants 34–30 Colts)",
+      "url": "https://www.giants.com/news/instant-analysis-giants-defeat-colts-34-30-notes-stats-nfl-week-12"
      },
      {
-      "name": "CBS Texas (Eagles 39–38 Cowboys)",
-      "url": "https://www.cbsnews.com/texas/news/cowboys-blow-21-point-lead-eagles-thanksgiving-november-2026/"
+      "name": "NFL.com (calendario Semana 12)",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-12"
      },
      {
-      "name": "Philadelphia Eagles (crónica)",
-      "url": "https://www.philadelphiaeagles.com/news/game-recap-eagles-at-cowboys-thanksgiving-2026-nfl-week-12-saquon-barkley-devonta-smith-joe-milton-dak-prescott"
+      "name": "Buccaneers (Panthers–Bucs, MNF)",
+      "url": "https://www.buccaneers.com/news/how-to-watch-buccaneers-vs-panthers-week-12-2026"
      },
      {
-      "name": "NBC Sports (Bills 13–10 Chiefs)",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyler-bass-hits-walk-off-57-yard-field-goal-bills-beat-chiefs-13-10"
+      "name": "Dallas Cowboys (lesiones)",
+      "url": "https://www.dallascowboys.com/news/updates-november-2026"
      },
      {
-      "name": "ESPN (Bills–Chiefs)",
-      "url": "https://www.espn.com/nfl/story/_/id/50582828/2026-nfl-buffalo-bills-kansas-city-chiefs-thanksgiving"
-     },
-     {
-      "name": "Denver Gazette (Steelers 27–5 Broncos)",
-      "url": "https://www.denvergazette.com/2026/11/27/steelers-rout-broncos-27-5-as-2-bo-nix-turnovers-result-in-touchdowns/"
-     },
-     {
-      "name": "ESPN (Steelers 27–5 Broncos)",
-      "url": "https://www.espn.com/nfl/recap?gameId=401873083"
+      "name": "SI (Cowboys en Seattle)",
+      "url": "https://www.si.com/nfl/cowboys/onsi/do-dallas-cowboys-play-today-start-time-tv-schedule-nfl-week-13-seahawks"
      }
     ]
    }
@@ -5266,7 +5774,7 @@
      "ligamx"
     ],
     "color": "oklch(72% 0.13 252)",
-    "note": "¡Rayados está en semifinales! Sin Andrada, Chávez ni Cuypers, le ganó 2–0 al América en el Estadio Banorte con dos penales provocados por Edwin Cerrillo: Luca Orellano anotó al 70' y Uros Đurđević al 82'. La mala noticia es Orbelin Pineda, que salió lesionado al 19'. Su rival saldrá de los partidos del domingo (Chivas–Pachuca y Cruz Azul–León) y las semifinales se juegan del 2 al 6 de diciembre."
+    "note": "Rayados ya espera rival en semifinales: si Cruz Azul termina de eliminar al León, enfrentará al líder Chivas, con la ida en el Estadio BBVA y la vuelta en el Akron (2–6 dic; horarios el lunes). La mala noticia es que Orbelín Pineda y el Toro Guzmán tendrían desgarres y se perderían el resto de la Liguilla, y Andrada sigue fuera por una artroscopia; Cuypers, Rossi y Aguirre están en duda."
    },
    {
     "team": "Liverpool",
@@ -5277,7 +5785,7 @@
      "champions"
     ],
     "color": "oklch(65% 0.19 25)",
-    "note": "Ganó 3–0 en Brujas en la Champions y llega con tres victorias seguidas al derbi en casa del Everton, el domingo 29 a las 6:00 h. Andoni Iraola confirmó que Cody Gakpo no juega (lesión muscular, unas dos o tres semanas) y que Ryan Gravenberch (talón) y Víctor Muñoz (golpe en la rodilla) son duda; Van Dijk y Mac Allister podrían volver al once. El miércoles 2 de diciembre juega contra el Sunderland."
+    "note": "Empató 1–1 en el derbi ante el Everton: Szoboszlai anotó al 5' y un autogol de Frimpong al 25' igualó; Isak falló varias ocasiones claras y Iraola admitió que «no es un buen punto». Sigue cuarto con 22 puntos. El miércoles 2 recibe al Sunderland (13:30 h) y el sábado 5 visita al Chelsea (6:30 h); Gakpo, Ekitike y Bradley siguen fuera y Gravenberch es duda."
    },
    {
     "team": "Dallas Cowboys",
@@ -5287,7 +5795,7 @@
      "nfl"
     ],
     "color": "oklch(80% 0.05 245)",
-    "note": "Se les escapó un partido que ganaban por 21: los Eagles remontaron con un despeje bloqueado devuelto para touchdown y un gol de campo de 59 yardas de Jake Elliott a 2 segundos del final, 39–38. Dak Prescott lanzó dos pases de anotación y corrió para otra, y Javonte Williams sumó tres touchdowns, pero Brandon Aubrey falló un gol de campo de 40 yardas y la decisión de ir por cuarta oportunidad con 55 segundos dejó a Brian Schottenheimer en la mira. Con 5–7 tienen once días antes de visitar a Seattle el lunes 7 de diciembre por la noche; Quinnen Williams terminó tocado de la espalda."
+    "note": "Tras perder 39–38 con los Eagles en Acción de Gracias, los Vaqueros (5–7) tienen semana larga antes de visitar a Seattle el lunes 7 de diciembre a las 19:15 h. Jake Ferguson estará fuera varias semanas por lesión de rodilla y tobillo, Tyler Goodson y DaRon Bland fueron a la reserva de lesionados, y Schottenheimer cree que Quinnen Williams estará bien de la espalda."
    }
   ]
  }

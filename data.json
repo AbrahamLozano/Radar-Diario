@@ -23,14 +23,6 @@
  },
  "keyDates": [
   {
-   "date": "2026-11-30",
-   "label": "Cierran las nominaciones de los Steam Awards 2026"
-  },
-  {
-   "date": "2026-11-30",
-   "label": "AWS re:Invent 2026 en Las Vegas (30 nov–3 dic)"
-  },
-  {
    "date": "2026-12-01",
    "label": "SIGGRAPH Asia 2026 en Kuala Lumpur (1–4 dic)"
   },
@@ -52,13 +44,16 @@
    "label": "Blender Advent Calendar: un add-on con descuento o regalo cada día (1–25 dic)"
   },
   {
+   "date": "2026-12-01",
+   "label": "AWS re:Invent: keynote de Matt Garman, con Sam Altman como invitado"
+  },
+  {
    "date": "2026-12-02",
    "label": "Liverpool vs Sunderland, 13:30 h (Premier, J13, Anfield)"
   },
   {
    "date": "2026-12-02",
-   "label": "Liga MX: semifinales de ida (2–3 dic); Rayados recibe a Chivas si avanza Cruz Azul (o a Toluca si avanza León), horario por confirmar",
-   "approx": true
+   "label": "Toluca vs Cruz Azul, 20:00 h (Liga MX, semifinal ida)"
   },
   {
    "date": "2026-12-03",
@@ -69,17 +64,24 @@
    "label": "Strange Antiquities, gratis en la Epic Games Store"
   },
   {
+   "date": "2026-12-03",
+   "label": "Rayados vs Chivas, 21:00 h (Liga MX, semifinal ida, Estadio BBVA)"
+  },
+  {
    "date": "2026-12-04",
    "label": "Marvel Rivals × ATEEZ: sale la canción «Doomsday»"
   },
   {
    "date": "2026-12-05",
-   "label": "Liga MX: semifinales de vuelta (5–6 dic)",
-   "approx": true
+   "label": "Chelsea vs Liverpool, 6:30 h (Premier, J14)"
   },
   {
    "date": "2026-12-05",
-   "label": "Chelsea vs Liverpool, 6:30 h (Premier, J14)"
+   "label": "Cruz Azul vs Toluca, 21:00 h (Liga MX, semifinal vuelta)"
+  },
+  {
+   "date": "2026-12-06",
+   "label": "Chivas vs Rayados, 20:07 h (Liga MX, semifinal vuelta, Estadio Akron)"
   },
   {
    "date": "2026-12-07",
@@ -102,6 +104,10 @@
    "label": "Champions League, Jornada 6 (8–9 dic): Barcelona–Man City y Arsenal–Real Madrid"
   },
   {
+   "date": "2026-12-08",
+   "label": "Arc Raiders estrena Ceasefire, su modo permanente sin PvP"
+  },
+  {
    "date": "2026-12-09",
    "label": "Cierra la votación del público de The Game Awards, 20:00 h"
   },
@@ -114,8 +120,17 @@
    "label": "The Game Awards 2026, Peacock Theater, Los Ángeles"
   },
   {
+   "date": "2026-12-10",
+   "label": "Final de ida de la Liga MX (se mueve al 24 y 27 dic si llega Toluca)",
+   "approx": true
+  },
+  {
    "date": "2026-12-11",
    "label": "Hollow Knight: Silksong recibe la expansión gratis Sea of Sorrow"
+  },
+  {
+   "date": "2026-12-14",
+   "label": "Nuevo episodio de «Tacubaya» en el YouTube de Cartoon Network Latinoamérica"
   },
   {
    "date": "2026-12-15",
@@ -144,9 +159,212 @@
   {
    "date": "2027-02-05",
    "label": "Estreno de Ice Age: Boiling Point"
+  },
+  {
+   "date": "2027-02-19",
+   "label": "Estreno de CoComelon: The Movie"
   }
  ],
  "editions": [
+  {
+   "id": "2026-12-01",
+   "label": "Martes 1 dic 2026",
+   "summary": "Ya hay horarios: Rayados recibe a Chivas el jueves 3 a las 21:00 h en el BBVA en la ida de semifinales, pero llega sin Orbelín, el Toro Guzmán, Andrada, Cuypers ni Aguirre; Cruz Azul empató 2–2 con León y enfrentará a Toluca. En gaming, Valve canceló el Steam Next Fest de febrero por la avalancha de juegos y el disco de GTA VI llegó al n.º 1 del Billboard 200. En animación, Cartoon Network estrenó el piloto de «Tacubaya», ambientado en el Metro de la CDMX; en IA, Amazon presentó su propia suite de oficina con agentes en re:Invent y Anthropic retrasó su próximo modelo.",
+   "items": [
+    {
+     "topic": "gaming",
+     "date": "2026-11-30",
+     "tag": "Steam",
+     "lead": true,
+     "title": "Valve cancela el Steam Next Fest de febrero de 2027 por la avalancha de juegos",
+     "summary": "Valve suspendió la edición de febrero (22 de febrero al 1 de marzo) del festival de demos porque el aumento de lanzamientos y de nuevos socios en Steam saturó su fila de revisión, al grado de retrasar estrenos. No habrá fecha de reemplazo: la empresa contratará más personal y alista cambios, como recomendaciones personalizadas desde el primer día y algo de azar para dar visibilidad a juegos nuevos, con la meta de tenerlos listos para el Next Fest de junio. Según GameDiscoverCo, en noviembre llegaron a Steam 2.7 veces más juegos que hace un año, en parte por títulos hechos con IA.",
+     "sources": [
+      {
+       "name": "Kotaku",
+       "url": "https://kotaku.com/valve-is-so-overwhelmed-right-now-its-canceling-the-february-2027-steam-next-fest-2001001983"
+      },
+      {
+       "name": "Steamworks (aviso oficial)",
+       "url": "https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/feb_2027"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-11-30",
+     "tag": "GTA VI",
+     "title": "El disco de GTA VI es la primera banda sonora de videojuego en llegar al número 1 del Billboard 200",
+     "summary": "«Grand Theft Auto VI: The Album» debutó en el primer lugar de la lista de álbumes de Estados Unidos con 165,000 unidades equivalentes en su primera semana, de las cuales 57,000 fueron vinilos repartidos en 11 variantes. Es la mejor semana registrada para una banda sonora de videojuego en ventas, unidades y streams (casi 81 millones de reproducciones). El álbum reúne a artistas como Lana Del Rey, Dua Lipa, Travis Scott y SZA.",
+     "sources": [
+      {
+       "name": "Music Business Worldwide",
+       "url": "https://www.musicbusinessworldwide.com/gta-vi-album-becomes-the-first-video-game-soundtrack-to-top-the-billboard-200-with-57000-vinyl-sales-in-week-one/"
+      },
+      {
+       "name": "GamesRadar+",
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-soundtrack-becomes-first-video-game-album-to-ever-top-billboard-200-adding-to-rockstars-growing-record-collection/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-11-30",
+     "tag": "Arc Raiders",
+     "title": "Arc Raiders tendrá modo sin combate entre jugadores de forma permanente desde el 8 de diciembre",
+     "summary": "Embark Studios anunció Ceasefire, una condición de mapa que estará activa en al menos un escenario de forma rotativa y elimina el PvP para quienes solo quieren enfrentar a las máquinas. El botín será algo mejor que en la prueba de octubre, aunque menor que en las zonas normales, y los enemigos ARC serán más resistentes. El estudio dijo que ajustará el modo según la respuesta de los jugadores.",
+     "sources": [
+      {
+       "name": "Shacknews",
+       "url": "https://www.shacknews.com/article/151511/arc-raiders-ceasefire-pve-release-date"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-11-30",
+     "tag": "Blender",
+     "lead": true,
+     "title": "Un add-on gratuito lleva los MetaHuman de Epic a Blender con rig facial en vivo",
+     "summary": "«MetaHuman for Blender» es un proyecto independiente y de código abierto (GPL) que arma cabeza, cuerpo, texturas, LOD y rig a partir de personajes exportados desde Unreal Engine 5.6 o superior. Incluye el tablero facial de MetaHuman para animar en vivo, editores de expresiones y de poses correctivas, exportación de pelo como groom y envío de vuelta a Unreal. Funciona desde Blender 4.2 y no está afiliado a Epic ni a la Blender Foundation; los MetaHuman siguen bajo la licencia de Epic.",
+     "sources": [
+      {
+       "name": "BlenderNation",
+       "url": "https://www.blendernation.com/2026/11/30/metahuman-for-blender-a-free-add-on-with-a-live-metahuman-face-and-body-rig/"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-11-30",
+     "tag": "Godot",
+     "title": "Así funciona la nieve que se deforma con cada paso en Frost Kin, hecho en Godot",
+     "summary": "El desarrollador solitario de Studio Flugmaschine explicó cómo resolvió la nieve en terrenos enormes con Godot 4.3: en lugar de deformar un terreno de muchos polígonos, coloca una malla densa solo alrededor del jugador y guarda las huellas en una textura que se rellena con el tiempo y más rápido durante tormentas. El artículo detalla trucos de rendimiento, como repartir el trabajo entre cuadros y limitar los pasos de física.",
+     "sources": [
+      {
+       "name": "80 Level",
+       "url": "https://80.lv/articles/creating-snow-deformation-system-for-large-terrains-in-godot"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-11-30",
+     "tag": "Cartoon Network",
+     "lead": true,
+     "mx": true,
+     "title": "Tacubaya, el corto de Cartoon Network ambientado en el Metro de la CDMX, ya está en YouTube",
+     "summary": "Cartoon Network Latinoamérica publicó el piloto de «Tacubaya», creado por la mexicana Karen Acosta, sobre una nieta y su abuela que custodian el paso de seres mágicos entre líneas del Metro. El proyecto ganó el concurso Pitch Me The Future de Pixelatl en 2024, que financió el piloto, y el canal ya programó un nuevo episodio para el 14 de diciembre.",
+     "sources": [
+      {
+       "name": "TierraGamer",
+       "url": "https://tierragamer.com/noticias/geek/cartoon-network-le-rinde-un-tributo-al-metro-de-la-ciudad-de-mexico-con-una-grata-animacion"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-11-30",
+     "tag": "México",
+     "mx": true,
+     "title": "2026, año récord para la animación mexicana con siete películas en cines",
+     "summary": "Excélsior hace el recuento de un año inédito: siete largometrajes animados mexicanos llegaron a salas, encabezados por «La venganza del charro negro», que recaudó 285.4 millones de pesos. La lista incluye «BEM, un lémur en fuga», «Un reino para todos nosotros», «Mi amigo el Sol», «Gungo y los juegos cavernícolas» y la coproducción «La marca del jaguar».",
+     "sources": [
+      {
+       "name": "Excélsior",
+       "url": "https://www.excelsior.com.mx/espectaculos/top-7-ano-historico-para-animaicon-mexicana"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-11-30",
+     "tag": "Estrenos 2027",
+     "title": "Las 27 películas animadas a seguir en 2027, según Animation Magazine",
+     "summary": "La revista armó su lista de estrenos para el próximo año, que arranca con «Ice Age: Boiling Point» el 5 de febrero y «CoComelon: The Movie» el 19 de febrero. A mitad de año destacan «Spider-Man: Beyond the Spider-Verse» (18 de junio) y «Shrek 5» (30 de junio), seguidas de «The Bluey Movie» y una nueva película de Los Simpson en septiembre.",
+     "sources": [
+      {
+       "name": "Animation Magazine",
+       "url": "https://www.animationmagazine.net/2026/11/coming-attractions-27-animated-movies-to-track-in-27/"
+      }
+     ]
+    },
+    {
+     "topic": "ux",
+     "date": "2026-11-30",
+     "tag": "Figma Weave",
+     "lead": true,
+     "title": "Figma Weave retira ChatGPT Image 1.5 antes de que OpenAI lo apague",
+     "summary": "Figma Weave, el lienzo de flujos de IA de Figma, dejó de ofrecer el modelo ChatGPT Image 1.5 porque OpenAI lo retira el 1 de diciembre. Como reemplazo sugiere GPT Image 2.6, disponible solo en planes de pago, así que conviene revisar los flujos y plantillas que dependían del modelo anterior. Días antes, Weave también abrió su catálogo de herramientas para consultarlo sin iniciar sesión.",
+     "sources": [
+      {
+       "name": "Figma Weave (registro de cambios)",
+       "url": "https://weave.figma.com/change-log"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-11-30",
+     "tag": "AWS",
+     "lead": true,
+     "title": "Amazon lanza Quick Docs, Sheets y Slides, su propia suite de oficina con agentes de IA",
+     "summary": "En el arranque de re:Invent, AWS presentó tres apps para su espacio de trabajo Quick: documentos, hojas de cálculo y presentaciones pensadas desde el inicio para trabajar con agentes. Los agentes pueden editar, comentar y proponer cambios con control de versiones, y cada uno tiene su propio cursor visible en el archivo. Quick Docs entra en vista previa en diciembre y Sheets y Slides en enero de 2027; Quick cuesta desde 20 dólares por usuario al mes.",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+      },
+      {
+       "name": "Fox News (blog en vivo de IA)",
+       "url": "https://foxnews.com/live-news/ai-news-amazon-nvidida-microsoft-google-11-30-26"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-11-30",
+     "tag": "Anthropic",
+     "title": "Anthropic retrasa su próximo modelo y Amodei pide leyes para frenar la carrera de la IA",
+     "summary": "Dario Amodei anunció en un ensayo que Anthropic pospone al menos seis semanas, hasta enero, el preentrenamiento de su siguiente modelo para reforzar la seguridad y el trabajo de alineación, y que movió a más de 100 ingenieros a esas áreas. También propuso que la ley obligue a esperar entre 60 y 90 días antes de usar un modelo de frontera para crear uno más capaz; la empresa aplicará por su cuenta una pausa de dos semanas. Críticos señalan contradicciones con el historial de cabildeo de la compañía.",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-11-30",
+     "tag": "Mistral",
+     "title": "Mistral abre en vista previa sus agentes administrados y un SDK para crearlos",
+     "summary": "Mistral habilitó en vista previa pública Managed Agents y su Agents SDK para Python, pensados para agentes que trabajan durante horas, guardan el historial de cada sesión y se recuperan si algo falla. Se pueden ejecutar en la propia computadora, en servidores propios o en la nube de Mistral. Ojo: por defecto las herramientas se ejecutan sin pedir aprobación, así que hay que configurar permisos.",
+     "sources": [
+      {
+       "name": "AI Weekly",
+       "url": "https://aiweekly.co/alerts/mistral-opens-managed-agents-and-agents-sdk-to-public-preview"
+      },
+      {
+       "name": "Mistral (documentación)",
+       "url": "https://docs.mistral.ai/studio/agents"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-11-30",
+     "tag": "OpenAI",
+     "title": "OpenAI apaga Agent Builder, su plataforma de evaluaciones y la API de prompts",
+     "summary": "Este 30 de noviembre dejaron de funcionar Agent Builder, el panel y la API de Evals y la API de prompts reutilizables de OpenAI, tal como se había anunciado. Quien tenía agentes ahí debe pasarse al Agents SDK o a los agentes de ChatGPT Workspace, y las integraciones de ChatKit que apuntaban a flujos de Agent Builder también se rompen.",
+     "sources": [
+      {
+       "name": "Comunidad de desarrolladores de OpenAI",
+       "url": "https://community.openai.com/t/nov-30-shutdown-checklist-agent-builder-evals-prompt-objects-evals-go-read-only-oct-31/1411075"
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-11-30",
    "label": "Lunes 30 nov 2026",
@@ -2128,7 +2346,7 @@
   }
  ],
  "sports": {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "intro": "Tabla general y resultados de cada liga. Los resultados se acumulan cada noche y las ligas siguen de una temporada a la siguiente (la Liga MX pasa del Apertura al Clausura). Las jornadas anteriores al 3 de noviembre no están cargadas.",
   "leagues": [
    {
@@ -2136,7 +2354,7 @@
     "sport": "soccer",
     "name": "Liga MX",
     "season": "Apertura 2026",
-    "phase": "Liguilla · Cuartos de final",
+    "phase": "Liguilla · Semifinales",
     "zones": [
      {
       "from": 1,
@@ -2145,7 +2363,7 @@
       "label": "Liguilla (cuartos de final)"
      }
     ],
-    "note": "Chivas remontó la serie ante Pachuca: ganó 4–1 en el Akron (Romo, Marín, Sepúlveda y Jesús Hernández; Rondón de penal) y avanza 5–3 en el global. Cruz Azul–León seguía en juego al cierre de esta edición; Cruz Azul llegó con un 4–0 de ventaja. Si avanza Cruz Azul, las semifinales serán Chivas (1.º) vs Monterrey (6.º) y Cruz Azul (2.º) vs Toluca (5.º); si avanzara León, Chivas–León y Toluca–Monterrey. La Liga MX publica los horarios el lunes 30. Las columnas con guion son datos que las fuentes no publicaron.",
+    "note": "Cruz Azul empató 2–2 con León en el Estadio Banorte (Cambindo anotó dos veces para La Fiera; Gabriel Fernández y Piovi igualaron) y avanzó 6–2 en el global. Semifinales: Toluca (5.º) vs Cruz Azul (2.º) y Monterrey (6.º) vs Chivas (1.º); el mejor ubicado cierra en casa. Las columnas con guion son datos que las fuentes no publicaron.",
     "standings": [
      {
       "pos": 1,
@@ -2334,6 +2552,14 @@
         "away": "Pachuca",
         "as": 1,
         "note": "Global 5–3; remontada con gol de Jesús Hernández al 98'"
+       },
+       {
+        "date": "2026-11-29",
+        "home": "Cruz Azul",
+        "hs": 2,
+        "away": "León",
+        "as": 2,
+        "note": "Global 6–2; Cambindo hizo dos para León, Gabriel Fernández y Piovi empataron"
        }
       ]
      },
@@ -2514,43 +2740,56 @@
      }
     ],
     "next": {
-     "label": "Cuartos de final · vuelta",
-     "dates": "29 nov",
+     "label": "Semifinales",
+     "dates": "2–6 dic",
      "games": [
       {
-       "date": "2026-11-29",
+       "date": "2026-12-02",
+       "time": "20:00",
+       "home": "Toluca",
+       "away": "Cruz Azul",
+       "note": "ida, Estadio Nemesio Díez"
+      },
+      {
+       "date": "2026-12-03",
+       "time": "21:00",
+       "home": "Monterrey",
+       "away": "Chivas",
+       "note": "ida, Estadio BBVA"
+      },
+      {
+       "date": "2026-12-05",
        "time": "21:00",
        "home": "Cruz Azul",
-       "away": "León",
-       "note": "vuelta; en juego al cierre (ida 4–0)"
+       "away": "Toluca",
+       "note": "vuelta, Estadio Banorte"
+      },
+      {
+       "date": "2026-12-06",
+       "time": "20:07",
+       "home": "Chivas",
+       "away": "Monterrey",
+       "note": "vuelta, Estadio Akron"
       }
      ]
     },
-    "extra": "Semifinales: ida 2–3 de dic y vuelta 5–6 de dic; el mejor ubicado cierra en casa. Ya clasificaron Chivas (1.º), Toluca (5.º) y Monterrey (6.º). Final programada el 10 y 13 de dic; si llega Toluca se movería al 24 y 27 de dic por la Copa Intercontinental.",
+    "extra": "Semifinales: ida el 2 y 3 de dic, vuelta el 5 y 6 de dic. Final programada para el jueves 10 y domingo 13 de dic; si llega Toluca se movería al 24 y 27 de dic porque jugará la Copa Intercontinental en Catar (9–16 dic).",
     "sources": [
      {
-      "name": "Noroeste (Toluca 2–0 Atlas)",
-      "url": "https://www.noroeste.com.mx/deportes/futbol/toluca-pega-2-0-al-atlas-en-la-ida-de-cuartos-de-final-con-doblete-de-helinho-y-noche-emotiva-para-antonio-mohamed-DB27629857"
+      "name": "Claro Sports (horarios de semifinales y fechas de final)",
+      "url": "https://www.clarosports.com/futbol/liga-mx/liga-mx-confirma-fechas-y-horarios-de-las-semifinales-del-apertura-2026/"
      },
      {
-      "name": "Infobae (Monterrey 0–0 América)",
-      "url": "https://www.infobae.com/mexico/deportes/2026/11/24/monterrey-vs-america-en-vivo-donde-y-a-que-hora-ver-la-ida-de-los-cuartos-de-final-del-apertura-2026/"
+      "name": "La Razón (horarios de semifinales)",
+      "url": "https://www.razon.com.mx/deportes/2026/11/30/oficial-liga-mx-revela-fechas-y-horarios-de-las-semifinales-del-torneo-apertura-2026/"
      },
      {
-      "name": "TV Azteca (horarios de cuartos)",
-      "url": "https://www.tvazteca.com/aztecadeportes/oficial-fechas-y-horarios-de-los-cuartos-de-final-del-apertura-2026-de-la-liga-bbva-mx/"
+      "name": "La Razón (Cruz Azul 2–2 León)",
+      "url": "https://www.razon.com.mx/deportes/2026/11/29/cruz-azul-empata-a-dos-con-el-leon-en-el-partido-de-vuelta-y-clasifica-a-las-semifinales-del-apertura-2026/"
      },
      {
-      "name": "Unánimo Deportes (tabla y cruces)",
-      "url": "https://unanimodeportes.com/deportes/futbol/liga-mx/liga-mx-liguilla/"
-     },
-     {
-      "name": "Claro Sports (Pachuca 2–1 Chivas)",
-      "url": "https://www.clarosports.com/futbol/liga-mx/idrissi-sentencia-a-chivas-pachuca-remonta-con-un-golazo-al-92-y-toma-ventaja-en-la-ida-de-cuartos-de-final/"
-     },
-     {
-      "name": "VAVEL (Pachuca 2–1 Chivas)",
-      "url": "https://www.vavel.com/mx/futbol-mexicano/2026/11/26/1280745-pachuca-vs-chivas-en-vivo-liga-mx.html"
+      "name": "La Razón (bajas de Monterrey)",
+      "url": "https://www.razon.com.mx/deportes/2026/11/30/las-cinco-bajas-confirmadas-del-monterrey-para-la-ida-de-semifinales-ante-chivas/"
      },
      {
       "name": "SDP Noticias (León 0–4 Cruz Azul)",
@@ -2559,10 +2798,6 @@
      {
       "name": "365Scores (León 0–4 Cruz Azul)",
       "url": "https://www.365scores.com/es/news/cruz-azul-record-goleada-liguilla-ida/"
-     },
-     {
-      "name": "Excélsior vía Beloud (bajas de Rayados)",
-      "url": "https://www.beloud.com/news/149659194"
      },
      {
       "name": "Informador (Atlas 2–2 Toluca)",
@@ -2587,18 +2822,6 @@
      {
       "name": "Publimetro (Chivas 4–1 Pachuca)",
       "url": "https://www.publimetro.com.mx/deportes/2026/11/30/chivas-remonta-y-aplasta-a-pachuca-el-guadalajara-avanza-a-semifinales-del-apertura-2026/"
-     },
-     {
-      "name": "Sopitas (cruces de semifinales)",
-      "url": "https://www.sopitas.com/deportes/semifinales-liga-mx-cruz-azul-chivas-horarios-transmisiones/"
-     },
-     {
-      "name": "Zócalo / Reforma (bajas de Rayados)",
-      "url": "https://www.zocalo.com.mx/pierden-rayados-al-toro-y-orbelin-el-resto-de-la-liguilla"
-     },
-     {
-      "name": "Claro Sports (Cruz Azul–León en vivo)",
-      "url": "https://www.clarosports.com/futbol/liga-mx/cruz-azul-vs-leon-en-vivo-cuartos-de-final-del-apertura-2026-resultado-y-goles-del-partido-de-vuelta-hoy-29-de-noviembre/"
      },
      {
       "name": "Claro Sports (posible Final navideña)",
@@ -3145,7 +3368,7 @@
     "sport": "soccer",
     "name": "LaLiga",
     "season": "2026/27",
-    "phase": "Jornada 14 de 38",
+    "phase": "Jornada 15 de 38",
     "zones": [
      {
       "from": 1,
@@ -3253,7 +3476,7 @@
      },
      {
       "pos": 11,
-      "team": "Osasuna",
+      "team": "Espanyol",
       "pj": 14,
       "g": 4,
       "e": 4,
@@ -3262,12 +3485,12 @@
      },
      {
       "pos": 12,
-      "team": "Espanyol",
-      "pj": 13,
+      "team": "Osasuna",
+      "pj": 14,
       "g": 4,
-      "e": 3,
+      "e": 4,
       "p": 6,
-      "pts": 15
+      "pts": 16
      },
      {
       "pos": 13,
@@ -3308,11 +3531,11 @@
      {
       "pos": 17,
       "team": "Getafe",
-      "pj": 13,
+      "pj": 14,
       "g": 3,
-      "e": 3,
+      "e": 4,
       "p": 7,
-      "pts": 12
+      "pts": 13
      },
      {
       "pos": 18,
@@ -3413,6 +3636,14 @@
         "hs": 2,
         "away": "Sevilla",
         "as": 4
+       },
+       {
+        "date": "2026-11-30",
+        "home": "Espanyol",
+        "hs": 0,
+        "away": "Getafe",
+        "as": 0,
+        "note": "Fortuño y Soria, figuras en las porterías"
        }
       ]
      },
@@ -3570,15 +3801,9 @@
      }
     ],
     "next": {
-     "label": "Jornada 14 y 15",
-     "dates": "30 nov–7 dic",
+     "label": "Jornada 15",
+     "dates": "4–7 dic",
      "games": [
-      {
-       "date": "2026-11-30",
-       "time": "14:00",
-       "home": "Espanyol",
-       "away": "Getafe"
-      },
       {
        "date": "2026-12-04",
        "time": "14:00",
@@ -3647,38 +3872,30 @@
       "url": ""
      },
      {
-      "name": "LaLiga (resultados J14)",
-      "url": "https://www.laliga.com/laliga-easports/resultados"
-     },
-     {
       "name": "La Estrella de Panamá (Depor 1–5 Barça)",
       "url": "https://www.laestrella.com.pa/deportes/futbol/el-barcelona-golea-5-1-al-deportivo-la-coruna-y-amplia-su-ventaja-en-laliga-GC27703849"
      },
      {
-      "name": "Valencia CF (Valencia 1–1 Osasuna)",
-      "url": "https://www.valenciacf.com/cronica-empate-del-valencia-cf-ante-ca-osasuna-1-1"
-     },
-     {
-      "name": "RC Celta (Celta 1–2 Villarreal)",
-      "url": "https://rccelta.es/en/equipo/actualidad/celta-left-empty-handed-against-villarreal-1-2/"
-     },
-     {
-      "name": "VAVEL (Real Sociedad 2–4 Sevilla)",
-      "url": "https://www.vavel.com/es/futbol/2026/11/30/sevilla-fc/1281471-el-sevilla-conquista-anoeta-a-golpe-de-efectividad.html"
-     },
-     {
       "name": "LaLiga (horarios J15)",
       "url": "https://www.laliga.com/noticias/horarios-de-la-decimoquinta-jornada-de-laliga-ea-sports-2026-27"
+     },
+     {
+      "name": "Fomoera (Espanyol 0–0 Getafe y posiciones)",
+      "url": "https://fomoera.com/espanyol-getafe-empate-posiciones-laliga/"
+     },
+     {
+      "name": "La Grada (crónica y clasificación J14)",
+      "url": "https://lagrada.org/laliga-26-27-jornada-14-resultados-clasificacion-cronica-resumen-partidos-espanyol-getafe-lunes/"
      }
     ],
-    "note": "El Barcelona aprovechó la caída del Madrid: goleó 5–1 en Riazor con doblete de Lamine Yamal en los dos primeros minutos y triplete de Raphinha, y ya saca cinco puntos al Atlético y seis al Real Madrid. Sevilla ganó 4–2 en Anoeta, Villarreal venció 2–1 en Vigo y Valencia volvió a empatar en casa (1–1 ante Osasuna). La jornada cierra el lunes con Espanyol–Getafe. Tabla calculada a partir de los resultados."
+    "note": "Jornada 14 completa: Espanyol y Getafe empataron 0–0 el lunes, con los porteros como figuras; el Espanyol sube al 11.º y el Getafe sigue 17.º. El Barcelona, que goleó 5–1 en Riazor, saca cinco puntos al Atlético y seis al Real Madrid, que cayó 2–1 ante el Alavés. Athletic y Rayo tienen un partido pendiente."
    },
    {
     "id": "seriea",
     "sport": "soccer",
     "name": "Serie A",
     "season": "2026/27",
-    "phase": "Jornada 13 de 38",
+    "phase": "Jornada 14 de 38",
     "zones": [
      {
       "from": 1,
@@ -3723,21 +3940,21 @@
      },
      {
       "pos": 4,
+      "team": "Milan",
+      "pj": 13,
+      "g": 9,
+      "e": 3,
+      "p": 1,
+      "pts": 30
+     },
+     {
+      "pos": 5,
       "team": "Como",
       "pj": 13,
       "g": 9,
       "e": 2,
       "p": 2,
       "pts": 29
-     },
-     {
-      "pos": 5,
-      "team": "Milan",
-      "pj": 12,
-      "g": 8,
-      "e": 3,
-      "p": 1,
-      "pts": 27
      },
      {
       "pos": 6,
@@ -3777,6 +3994,15 @@
      },
      {
       "pos": 10,
+      "team": "Atalanta",
+      "pj": 13,
+      "g": 5,
+      "e": 3,
+      "p": 5,
+      "pts": 18
+     },
+     {
+      "pos": 11,
       "team": "Genoa",
       "pj": 13,
       "g": 5,
@@ -3785,22 +4011,13 @@
       "pts": 16
      },
      {
-      "pos": 11,
+      "pos": 12,
       "team": "Cagliari",
-      "pj": 12,
+      "pj": 13,
       "g": 5,
       "e": 1,
-      "p": 6,
+      "p": 7,
       "pts": 16
-     },
-     {
-      "pos": 12,
-      "team": "Atalanta",
-      "pj": 12,
-      "g": 4,
-      "e": 3,
-      "p": 5,
-      "pts": 15
      },
      {
       "pos": 13,
@@ -3823,10 +4040,10 @@
      {
       "pos": 15,
       "team": "Lecce",
-      "pj": 12,
+      "pj": 13,
       "g": 3,
       "e": 1,
-      "p": 8,
+      "p": 9,
       "pts": 10
      },
      {
@@ -3940,6 +4157,22 @@
         "away": "Juventus",
         "as": 0,
         "note": "Doblete de Douvikas; Kolo Muani expulsado"
+       },
+       {
+        "date": "2026-11-30",
+        "home": "Lecce",
+        "hs": 1,
+        "away": "Atalanta",
+        "as": 2,
+        "note": "Elmas y Krstovic en dos minutos; Kessié falló un penal"
+       },
+       {
+        "date": "2026-11-30",
+        "home": "Cagliari",
+        "hs": 0,
+        "away": "Milan",
+        "as": 1,
+        "note": "Gol de vaselina de Rabiot"
        }
       ]
      },
@@ -4097,21 +4330,9 @@
      }
     ],
     "next": {
-     "label": "Jornada 13 y 14",
-     "dates": "30 nov–7 dic",
+     "label": "Jornada 14",
+     "dates": "4–7 dic",
      "games": [
-      {
-       "date": "2026-11-30",
-       "time": "11:30",
-       "home": "Lecce",
-       "away": "Atalanta"
-      },
-      {
-       "date": "2026-11-30",
-       "time": "13:45",
-       "home": "Cagliari",
-       "away": "Milan"
-      },
       {
        "date": "2026-12-04",
        "time": "13:45",
@@ -4180,27 +4401,27 @@
       "url": ""
      },
      {
-      "name": "ANSA (resumen J13)",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/11/28/serie-a-la-lazio-non-si-ferma-ma-linter-non-molla.-bene-il-frosinone_9366552e-ff93-459a-87c5-a2b5199cff8c.html"
-     },
-     {
-      "name": "Football Italia (Roma 4–0 Monza)",
-      "url": "https://football-italia.net/serie-a-roma-4-0-monza-sensational-soule/"
-     },
-     {
       "name": "LaPresse (Como 3–0 Juventus)",
       "url": "https://www.lapresse.it/calcio/2026/11/29/serie-a-crollo-juventus-il-como-vince-3-0/"
      },
      {
-      "name": "Sportitalia (Udinese–Fiorentina y Sassuolo–Napoli)",
-      "url": "https://www.sportitalia.it/2026/11/29/serie-a-la-fiorentina-crolla-a-udine-pari-tra-sassuolo-e-napoli/"
-     },
-     {
       "name": "Diretta Calciomercato (calendario)",
       "url": "https://www.direttacalciomercato.com/serie-a-ufficiali-date-e-orari-dalla-13a-alla-19a-giornata-tutti-gli-anticipi-e-posticipi/"
+     },
+     {
+      "name": "LaPresse (Lecce 1–2 Atalanta)",
+      "url": "https://www.lapresse.it/calcio/2026/11/30/serie-a-latalanta-rischia-ma-vince-a-lecce-1-2-al-via-del-mare/"
+     },
+     {
+      "name": "DAZN (Cagliari 0–1 Milan)",
+      "url": "https://www.dazn.com/it-IT/news/calcio/highlights-cagliari-milan-0-1-il-pallonetto-di-rabiot-manda-al-quarto-posto-amorim-rivedi-i-gol-su-dazn/12m5iascb9m3w1vbqtsy1toq3r"
+     },
+     {
+      "name": "Pianeta Milan (Cagliari 0–1 Milan)",
+      "url": "https://www.pianetamilan.it/cronaca-live/cagliari-milan-di-serie-a-in-diretta-live-news/"
      }
     ],
-    "note": "La Roma goleó 4–0 al Monza con doblete de Soulé y sube al segundo lugar, a dos puntos de la Lazio. El Como humilló 3–0 a la Juventus, que jugó casi todo el partido con diez por la expulsión temprana de Kolo Muani, y se mete en zona de Champions. Napoli no pasó del 0–0 en Sassuolo y Udinese ganó 1–0 a la Fiorentina. El lunes juegan Lecce–Atalanta y Cagliari–Milan. Tabla calculada a partir de los resultados."
+    "note": "Jornada 13 completa: el Milan ganó 1–0 en Cagliari con una vaselina de Rabiot y sube al cuarto lugar, y la Atalanta resistió 2–1 en Lecce, donde Kessié falló un penal. Arriba siguen Lazio (35), Roma (33) e Inter (32); el Como, quinto, se quedó a un punto de la zona de Champions tras golear 3–0 a la Juventus."
    },
    {
     "id": "champions",
@@ -4983,7 +5204,7 @@
     "sport": "nfl",
     "name": "NFL",
     "season": "Temporada 2026",
-    "phase": "Semana 12 de 18",
+    "phase": "Semana 13 de 18",
     "standings": [
      {
       "conf": "NFC",
@@ -5210,9 +5431,9 @@
       "div": "AFC North",
       "team": "Cleveland Browns",
       "w": 6,
-      "l": 4,
+      "l": 5,
       "t": 0,
-      "pct": 0.6,
+      "pct": 0.545,
       "seed": 7
      },
      {
@@ -5289,10 +5510,10 @@
       "conf": "AFC",
       "div": "AFC West",
       "team": "Las Vegas Raiders",
-      "w": 4,
+      "w": 5,
       "l": 7,
       "t": 0,
-      "pct": 0.364,
+      "pct": 0.417,
       "seed": 10
      },
      {
@@ -5422,6 +5643,14 @@
         "away": "Washington Commanders",
         "as": 27,
         "note": ""
+       },
+       {
+        "date": "2026-11-29",
+        "home": "Cleveland Browns",
+        "hs": 13,
+        "away": "Las Vegas Raiders",
+        "as": 16,
+        "note": "SNF; gol de campo de la victoria de Matt Gay; Watson salió lesionado"
        }
       ]
      },
@@ -5709,26 +5938,117 @@
      }
     ],
     "next": {
-     "label": "Semana 12",
-     "dates": "29–30 nov",
+     "label": "Semana 12 (cierre) y Semana 13",
+     "dates": "30 nov–7 dic",
      "games": [
-      {
-       "date": "2026-11-29",
-       "time": "19:20",
-       "home": "Cleveland Browns",
-       "away": "Las Vegas Raiders",
-       "note": "SNF; en juego al cierre"
-      },
       {
        "date": "2026-11-30",
        "time": "19:15",
        "home": "Tampa Bay Buccaneers",
        "away": "Carolina Panthers",
-       "note": "MNF"
+       "note": "MNF; en juego al cierre (Panthers 31–14 al final del 3.er cuarto)"
+      },
+      {
+       "date": "2026-12-03",
+       "time": "19:15",
+       "home": "Los Angeles Rams",
+       "away": "Kansas City Chiefs",
+       "note": "TNF, Prime Video"
+      },
+      {
+       "date": "2026-12-06",
+       "time": "12:00",
+       "home": "Atlanta Falcons",
+       "away": "Detroit Lions",
+       "note": "CBS"
+      },
+      {
+       "date": "2026-12-06",
+       "time": "12:00",
+       "home": "Chicago Bears",
+       "away": "Jacksonville Jaguars",
+       "note": "FOX"
+      },
+      {
+       "date": "2026-12-06",
+       "time": "12:00",
+       "home": "Cleveland Browns",
+       "away": "Cincinnati Bengals",
+       "note": "CBS"
+      },
+      {
+       "date": "2026-12-06",
+       "time": "12:00",
+       "home": "New Orleans Saints",
+       "away": "Green Bay Packers",
+       "note": "FOX"
+      },
+      {
+       "date": "2026-12-06",
+       "time": "12:00",
+       "home": "New York Giants",
+       "away": "San Francisco 49ers",
+       "note": "FOX"
+      },
+      {
+       "date": "2026-12-06",
+       "time": "12:00",
+       "home": "Tampa Bay Buccaneers",
+       "away": "Los Angeles Chargers",
+       "note": "CBS"
+      },
+      {
+       "date": "2026-12-06",
+       "time": "12:00",
+       "home": "Tennessee Titans",
+       "away": "Washington Commanders",
+       "note": "CBS"
+      },
+      {
+       "date": "2026-12-06",
+       "time": "15:05",
+       "home": "Arizona Cardinals",
+       "away": "Philadelphia Eagles",
+       "note": "FOX"
+      },
+      {
+       "date": "2026-12-06",
+       "time": "15:05",
+       "home": "Denver Broncos",
+       "away": "Miami Dolphins",
+       "note": "FOX"
+      },
+      {
+       "date": "2026-12-06",
+       "time": "15:25",
+       "home": "Minnesota Vikings",
+       "away": "Carolina Panthers",
+       "note": "CBS"
+      },
+      {
+       "date": "2026-12-06",
+       "time": "15:25",
+       "home": "New England Patriots",
+       "away": "Buffalo Bills",
+       "note": "CBS"
+      },
+      {
+       "date": "2026-12-06",
+       "time": "19:20",
+       "home": "Pittsburgh Steelers",
+       "away": "Houston Texans",
+       "note": "SNF, NBC"
+      },
+      {
+       "date": "2026-12-07",
+       "time": "19:15",
+       "home": "Seattle Seahawks",
+       "away": "Dallas Cowboys",
+       "note": "MNF, ESPN. Descansan: Ravens, Colts, Raiders y Jets"
       }
      ]
     },
-    "note": "Domingo de la Semana 12: los 49ers remontaron con 17 puntos seguidos para ganar 20–17 a Seattle y llegan a 10–1; los Giants vencieron 34–30 en Indianápolis con un regreso de despeje de 67 yardas de Xavier Gipson, y Houston le ganó 26–23 en tiempo extra a Baltimore. Patriots (35–10 a los Chargers), Vikings, Jaguars, Bengals, Jets y Commanders también ganaron. Browns–Raiders seguía en juego al cierre y la semana termina el lunes con Panthers en Tampa Bay. Las siembras son una estimación por porcentaje: 1–4 líderes de división, 5–7 comodines.",
+    "note": "Los Raiders ganaron 16–13 en Cleveland el domingo por la noche con un gol de campo de Matt Gay; los Browns (6–5) perdieron además a Deshaun Watson por lesión en el último cuarto. El lunes, Carolina dominaba en Tampa Bay (31–14 al final del tercer cuarto) en el cierre de la Semana 12. La Semana 13 arranca el jueves 3 con Chiefs en Rams; descansan Ravens, Colts, Raiders y Jets. Las siembras son una estimación por porcentaje: 1–4 líderes de división, 5–7 comodines.",
     "sources": [
      {
       "name": "Datos: Sportradar",
@@ -5739,28 +6059,32 @@
       "url": "https://africa.espn.com/nfl/table/_/season/2026"
      },
      {
-      "name": "NFL.com (lo que aprendimos el domingo)",
-      "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games"
+      "name": "ESPN (Raiders 16–13 Browns)",
+      "url": "https://www.espn.com/nfl/game/_/gameId/401873086/raiders-browns"
      },
      {
-      "name": "Giants (Giants 34–30 Colts)",
-      "url": "https://www.giants.com/news/instant-analysis-giants-defeat-colts-34-30-notes-stats-nfl-week-12"
+      "name": "The Sportscast (Raiders 16–13 Browns)",
+      "url": "https://thesportscast.net/2026/11/30/did-the-raiders-win-last-night-week-12-2026/"
      },
      {
-      "name": "NFL.com (calendario Semana 12)",
-      "url": "https://www.nfl.com/schedules/2026/by-week/week-12"
+      "name": "NBC Sports / PFT (Panthers 17–7 al medio tiempo)",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-panthers-run-past-bucs-in-first-half-lead-17-7-at-halftime"
      },
      {
-      "name": "Buccaneers (Panthers–Bucs, MNF)",
-      "url": "https://www.buccaneers.com/news/how-to-watch-buccaneers-vs-panthers-week-12-2026"
+      "name": "Yahoo Sports (TD de Coker, 31–14)",
+      "url": "https://sports.yahoo.com/nfl/articles/watch-wr-jalen-coker-adds-033250884.html"
      },
      {
-      "name": "Dallas Cowboys (lesiones)",
-      "url": "https://www.dallascowboys.com/news/updates-november-2026"
+      "name": "NFL.com (calendario semana 13)",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-13"
      },
      {
-      "name": "SI (Cowboys en Seattle)",
-      "url": "https://www.si.com/nfl/cowboys/onsi/do-dallas-cowboys-play-today-start-time-tv-schedule-nfl-week-13-seahawks"
+      "name": "DallasCowboys.com (T.J. Bass)",
+      "url": "https://www.dallascowboys.com/news/tj-bass-to-miss-time-cowboys-ol-options-explained"
+     },
+     {
+      "name": "Dallas Sports Journal (Malachi Lawrence)",
+      "url": "https://dallassportsjournal.com/cowboys-malachi-lawrence-practice-window-opens/"
      }
     ]
    }
@@ -5774,7 +6098,7 @@
      "ligamx"
     ],
     "color": "oklch(72% 0.13 252)",
-    "note": "Rayados ya espera rival en semifinales: si Cruz Azul termina de eliminar al León, enfrentará al líder Chivas, con la ida en el Estadio BBVA y la vuelta en el Akron (2–6 dic; horarios el lunes). La mala noticia es que Orbelín Pineda y el Toro Guzmán tendrían desgarres y se perderían el resto de la Liguilla, y Andrada sigue fuera por una artroscopia; Cuypers, Rossi y Aguirre están en duda."
+    "note": "Ya tiene rival y horario: Rayados recibe a Chivas, líder del torneo, el jueves 3 a las 21:00 h en el BBVA, y la vuelta es el domingo 6 a las 20:07 h en el Akron. Llega muy mermado: no estarán Orbelín Pineda, el Toro Guzmán (desgarre), Andrada (menisco, fuera de la Liguilla), Cuypers ni Aguirre; Pineda y Cuypers podrían volver para la vuelta."
    },
    {
     "team": "Liverpool",
@@ -5795,7 +6119,7 @@
      "nfl"
     ],
     "color": "oklch(80% 0.05 245)",
-    "note": "Tras perder 39–38 con los Eagles en Acción de Gracias, los Vaqueros (5–7) tienen semana larga antes de visitar a Seattle el lunes 7 de diciembre a las 19:15 h. Jake Ferguson estará fuera varias semanas por lesión de rodilla y tobillo, Tyler Goodson y DaRon Bland fueron a la reserva de lesionados, y Schottenheimer cree que Quinnen Williams estará bien de la espalda."
+    "note": "Semana libre antes de visitar a Seattle el lunes 7 a las 19:15 h, y después descansan en la Semana 14. La línea ofensiva pierde al guardia T.J. Bass por una lesión de rodilla que podría requerir cirugía; el novato Drew Shelton suena para suplirlo y Tyler Booker difícilmente jugará. La buena: se abrió la ventana de práctica de Malachi Lawrence y Schottenheimer cree que podría estar en Seattle."
    }
   ]
  }

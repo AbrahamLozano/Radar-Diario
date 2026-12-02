@@ -33,19 +33,7 @@
   },
   {
    "date": "2026-12-01",
-   "label": "Juegos de PS Plus de diciembre disponibles (hasta el 4 ene)"
-  },
-  {
-   "date": "2026-12-01",
-   "label": "skate. cierra la Temporada 5 y deja atrás las temporadas y el Battle Pass"
-  },
-  {
-   "date": "2026-12-01",
    "label": "Blender Advent Calendar: un add-on con descuento o regalo cada día (1–25 dic)"
-  },
-  {
-   "date": "2026-12-01",
-   "label": "AWS re:Invent: keynote de Matt Garman, con Sam Altman como invitado"
   },
   {
    "date": "2026-12-02",
@@ -54,6 +42,10 @@
   {
    "date": "2026-12-02",
    "label": "Toluca vs Cruz Azul, 20:00 h (Liga MX, semifinal ida)"
+  },
+  {
+   "date": "2026-12-02",
+   "label": "AWS re:Invent: keynote de datos e IA con Swami Sivasubramanian"
   },
   {
    "date": "2026-12-03",
@@ -68,8 +60,20 @@
    "label": "Rayados vs Chivas, 21:00 h (Liga MX, semifinal ida, Estadio BBVA)"
   },
   {
+   "date": "2026-12-03",
+   "label": "Sale Dragon Quest Monsters: The Withered World"
+  },
+  {
+   "date": "2026-12-03",
+   "label": "Festival del Nuevo Cine Latinoamericano de La Habana (3–13 dic)"
+  },
+  {
    "date": "2026-12-04",
    "label": "Marvel Rivals × ATEEZ: sale la canción «Doomsday»"
+  },
+  {
+   "date": "2026-12-04",
+   "label": "Nominaciones de los Critics Choice Awards"
   },
   {
    "date": "2026-12-05",
@@ -86,6 +90,10 @@
   {
    "date": "2026-12-07",
    "label": "Seahawks vs Vaqueros, 19:15 h (NFL, Semana 13, Monday Night)"
+  },
+  {
+   "date": "2026-12-07",
+   "label": "Nominaciones de los Globos de Oro"
   },
   {
    "date": "2026-12-08",
@@ -106,6 +114,10 @@
   {
    "date": "2026-12-08",
    "label": "Arc Raiders estrena Ceasefire, su modo permanente sin PvP"
+  },
+  {
+   "date": "2026-12-08",
+   "label": "NeurIPS 2026 en Sídney, Atlanta y París (8–11 dic)"
   },
   {
    "date": "2026-12-09",
@@ -137,6 +149,10 @@
    "label": "Academia: listas preliminares (shortlists) del Oscar"
   },
   {
+   "date": "2026-12-15",
+   "label": "Último día para los assets gratis de Fab de la primera quincena"
+  },
+  {
    "date": "2026-12-16",
    "label": "Entran en vigor los términos de Etsy sobre entrenamiento de IA"
   },
@@ -157,15 +173,251 @@
    "label": "Estreno de Avengers: Doomsday en cines"
   },
   {
+   "date": "2026-12-18",
+   "label": "Estreno de «Ray Gunn», de Brad Bird, en Netflix"
+  },
+  {
+   "date": "2027-02-04",
+   "label": "Sale Metro 2039"
+  },
+  {
    "date": "2027-02-05",
    "label": "Estreno de Ice Age: Boiling Point"
   },
   {
    "date": "2027-02-19",
    "label": "Estreno de CoComelon: The Movie"
+  },
+  {
+   "date": "2027-03-04",
+   "label": "Sale Kirby and the World Beyond (Switch 2)"
   }
  ],
  "editions": [
+  {
+   "id": "2026-12-02",
+   "label": "Miércoles 2 dic 2026",
+   "summary": "Día de previa: hoy Liverpool recibe al Sunderland (13:30 h) sin Gakpo ni Gravenberch, y arrancan las semifinales con Toluca–Cruz Azul (20:00 h); Rayados juega mañana ante Chivas con hasta ocho bajas posibles. En gaming, Kirby and the World Beyond ya tiene fecha (4 de marzo) y The Game Awards abrió la votación del público. Amazon lanzó Ergo, su primer modelo abierto, en re:Invent, y Adobe estrena director general. Coventry le ganó 2–0 al Ipswich y Carolina aplastó 38–20 a Tampa Bay.",
+   "items": [
+    {
+     "topic": "gaming",
+     "date": "2026-12-01",
+     "tag": "Lanzamiento",
+     "lead": true,
+     "title": "Kirby and the World Beyond llega el 4 de marzo de 2027 y trae Joy-Con rosas",
+     "summary": "Nintendo puso fecha a la nueva aventura 3D de Kirby, de exploración libre y exclusiva de Switch 2: saldrá el 4 de marzo de 2027 y ya está en preventa. Ese mismo día llegarán unos Joy-Con 2 rosas inspirados en el personaje. El tráiler nuevo presenta a Thelecia, su compañera de viaje, y habilidades de copia potenciadas con Star Energy.",
+     "sources": [
+      {
+       "name": "Game Informer",
+       "url": "https://gameinformer.com/2026/12/01/kirby-and-the-world-beyond-launches-in-march-alongside-adorable-new-pink-joy-con-for"
+      },
+      {
+       "name": "Kotaku",
+       "url": "https://kotaku.com/kirby-and-the-world-beyond-gets-its-2027-release-date-2001002063"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-01",
+     "tag": "TGA",
+     "title": "The Game Awards abre la votación del Players' Voice con 30 candidatos",
+     "summary": "El único premio de The Game Awards que decide por completo el público arrancó con 30 juegos, entre ellos GTA VI, Resident Evil Requiem, Crimson Desert, 007 First Light, Pokémon Pokopia y Arc Raiders. Habrá varias rondas eliminatorias y el ganador se anunciará en la gala del 10 de diciembre en Los Ángeles.",
+     "sources": [
+      {
+       "name": "80 Level",
+       "url": "https://80.lv/articles/the-game-awards-invites-players-to-choose-their-game-of-the-year"
+      },
+      {
+       "name": "KitGuru",
+       "url": "https://www.kitguru.net/gaming/mustafa-mahmoud/the-game-awards-players-voice-nominees-officially-announced/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-01",
+     "tag": "Desarrollo",
+     "title": "Metro 2039 ya es gold y mantiene su estreno del 4 de febrero",
+     "summary": "4A Games confirmó que Metro 2039 está terminado en todas sus plataformas, con dos meses de margen antes de su salida el 4 de febrero de 2027, algo poco común en lanzamientos grandes. En PS5, PS5 Pro y Xbox Series X tendrá un modo de rendimiento a 60 FPS con trazado de rayos.",
+     "sources": [
+      {
+       "name": "Playfront",
+       "url": "https://playfront.de/en/metro-2039-ist-gold-zwei-monate-puffer-bis-zum-tunnel-start/"
+      },
+      {
+       "name": "UNN",
+       "url": "https://unn.ua/en/news/metro-2039-has-gone-gold-the-shooter-will-be-released-on-time"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-01",
+     "tag": "Polémica",
+     "title": "El estudio de MindsEye habría demandado a un youtuber por casi 200 millones de dólares",
+     "summary": "El creador de contenido Cyber Boi asegura que Build a Rocket Boy lo demandó por unos 150 millones de libras, acusándolo de filtrar información confidencial como parte de una supuesta campaña para sabotear el juego. El estudio no ha confirmado nada y no se han mostrado pruebas del sabotaje; MindsEye ya cargaba con una recepción muy negativa.",
+     "sources": [
+      {
+       "name": "PC Gamer",
+       "url": "https://www.pcgamer.com/games/action/mindseye-studio-reportedly-sues-youtuber-for-nearly-usd200-million-over-sabotage-allegations/"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-01",
+     "tag": "Assets gratis",
+     "lead": true,
+     "title": "Fab regala un taller de juguetes, visión para NPC y túneles de metro hasta el 15 de diciembre",
+     "summary": "La tienda de Epic abrió su tanda gratuita de la primera quincena de diciembre con el entorno Toy Maker's Workshop, el sistema NPC Eyes Sight System PRO (los NPC ven según luz y sombra) y el kit Modular Subway Tunnels, que sirve para Unreal, Unity y FBX. El regalo semanal de Unity Publisher se pausa por Black Friday y vuelve el 10 de diciembre.",
+     "sources": [
+      {
+       "name": "GameFromScratch",
+       "url": "https://gamefromscratch.com/december-free-gamedev-assets-round-up/"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-11-30",
+     "tag": "Add-on Blender",
+     "title": "Makeflow CAD trae modelado sólido tipo CAD gratis a Blender 5.2",
+     "summary": "Esta extensión en beta gratuita usa el núcleo OpenCASCADE para modelar sólidos B-Rep dentro de Blender, sin los artefactos de los booleanos poligonales. Trabaja en milímetros, tiene push-pull, chaflanes, roscas reales y agujeros ISO, y exporta a STEP: ideal para piezas de impresión 3D. Por ahora solo funciona en Windows de 64 bits.",
+     "sources": [
+      {
+       "name": "BlenderNation",
+       "url": "https://www.blendernation.com/2026/11/30/makeflow-cad-v1-19-3-free-opencascade-b-rep-solid-modeling-beta-for-blender-5-2/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-11-30",
+     "tag": "Industria",
+     "lead": true,
+     "title": "Ejecutivos europeos debaten qué le da el cine a la animación que YouTube no puede",
+     "summary": "En Cartoon Business, en Bruselas, directivos de France Télévisions, Studio 100, Mediawan y la BBC compartieron cómo se adaptan a los nuevos hábitos de los niños: atraer a los papás, construir franquicias con eventos y productos todo el año y seguir apostando por largometrajes en salas, mientras usan YouTube para llegar a los más pequeños. La idea que repitieron es que el cine crea «momentos» que lo digital no logra.",
+     "sources": [
+      {
+       "name": "Cartoon Brew",
+       "url": "https://www.cartoonbrew.com/events/european-animation-execs-theaters-youtube-269814.html"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-11-30",
+     "tag": "Del Toro",
+     "mx": true,
+     "title": "Guillermo del Toro recomienda «Le Corset», la cinta animada de Louis Clichy",
+     "summary": "El director tapatío elogió en redes esta coproducción franco-belga, que ya había destacado en Cannes y Annecy, y la comparó con «La tortuga roja». No es la primera vez que impulsa animación poco vista: antes respaldó «Robot Dreams», «Flow» y la mexicana «Soy Frankelda».",
+     "sources": [
+      {
+       "name": "Radix Animación",
+       "url": "https://radixanimacion.com/noticias/guillermo-del-toro-le-corset/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-01",
+     "tag": "Latinoamérica",
+     "mx": true,
+     "title": "Un libro sobre la música en la animación cubana se presentará en el Festival de La Habana",
+     "summary": "El compositor José Loyola Fernández publica con Ediciones ICAIC «Sonido, imagen y fantasía», que une un método para componer música de cine con la historia de la animación cubana e incluye entrevistas con Juan Padrón y otros creadores. Se presentará en el 47 Festival del Nuevo Cine Latinoamericano, del 3 al 13 de diciembre.",
+     "sources": [
+      {
+       "name": "Radix Animación",
+       "url": "https://radixanimacion.com/noticias/icaic-libro-musica-animacion-cuba/"
+      }
+     ]
+    },
+    {
+     "topic": "ux",
+     "date": "2026-12-01",
+     "tag": "Adobe",
+     "lead": true,
+     "title": "Anil Chakravarthy toma hoy el mando de Adobe con Canva y Figma pisándole los talones",
+     "summary": "Chakravarthy releva a Shantanu Narayen, que dirigió Adobe 18 años y pasa a presidir el consejo. Llega con inversionistas inquietos por el gasto en IA y la competencia de Canva y Figma: la acción cae cerca de 26% en el año, aunque los ingresos recurrentes de Firefly crecieron 40% en el último trimestre.",
+     "sources": [
+      {
+       "name": "Business Today",
+       "url": "https://businesstoday.in/technology/news/story/adobe-gets-a-new-ceo-the-challenges-and-burdens-anil-chakravarthy-must-carry-to-drive-growth-570523-2026-12-01"
+      },
+      {
+       "name": "Adobe (anuncio de septiembre)",
+       "url": "https://news.adobe.com/news/2026/09/adobe-announces-anil-chakravarthy-to-become-president-and-ceo"
+      }
+     ]
+    },
+    {
+     "topic": "ux",
+     "date": "2026-12-01",
+     "tag": "Herramientas",
+     "title": "remove.bg deja de existir como sitio propio y se integra a Canva",
+     "summary": "Desde hoy el popular quitafondos redirige a la herramienta equivalente de Canva, que compró a su creadora Kaleido en 2021; los créditos sin usar vencen y los planes anuales reciben reembolso proporcional. Si lo usabas en clase o en tu flujo de trabajo, toca migrar a Canva o buscar otra alternativa.",
+     "sources": [
+      {
+       "name": "Wisevoter",
+       "url": "https://wisevoter.com/world/2026/12/01/canva-shuts-down-removebg-cuts-jobs"
+      },
+      {
+       "name": "AlternativeTo",
+       "url": "https://alternativeto.net/news/2026/9/end-of-an-era-remove-bg-shuts-down-standalone-service-and-moves-to-the-canva-ecosystem/"
+      }
+     ]
+    },
+    {
+     "topic": "ux",
+     "date": "2026-12-01",
+     "tag": "Evento",
+     "title": "SmashingConf dedica una jornada en línea a la IA en el diseño",
+     "summary": "Smashing Magazine organizó una conferencia online de media jornada sobre sistemas de diseño preparados para IA, IA dentro de Figma y patrones de UX para agentes, con ponentes como Brad Frost y Vitaly Friedman. Quien compre el pase recibe después las grabaciones.",
+     "sources": [
+      {
+       "name": "Smashing Magazine",
+       "url": "https://www.smashingmagazine.com/2026/11/online-smashingconf-ai-2027/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-01",
+     "tag": "Modelos abiertos",
+     "lead": true,
+     "title": "Amazon lanza Ergo, su primer modelo de IA de pesos abiertos",
+     "summary": "En la keynote de re:Invent, Amazon presentó Ergo, un modelo de 1.1 billones de parámetros pensado para agentes, programación y tareas largas. Se puede descargar, ajustar y redistribuir con una licencia propia, y también está en Bedrock y en el editor Kiro. Amazon lo vende como alternativa estadounidense a los modelos abiertos chinos; la prensa lo ve fuerte en código, aunque por debajo de los mejores modelos cerrados.",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+      },
+      {
+       "name": "PYMNTS",
+       "url": "https://www.pymnts.com/news/artificial-intelligence/2026/amazon-releases-open-weight-ergo-model-for-autonomous-business-tasks/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-01",
+     "tag": "re:Invent",
+     "title": "Sam Altman sube al escenario de AWS: GPT-6 Cyber llega a Amazon Bedrock",
+     "summary": "Altman acompañó a Matt Garman para anunciar que el modelo de ciberseguridad de OpenAI ya está en Bedrock para clientes aprobados y que la próxima versión llegará ahí el día de su lanzamiento. Las dos empresas pondrán ingenieros conjuntos con los clientes y darán hasta 25 millones de dólares en créditos. En la misma keynote, AWS anunció la compra de DuckDB, que seguirá siendo de código abierto.",
+     "sources": [
+      {
+       "name": "GeekWire",
+       "url": "https://www.geekwire.com/2026/sam-altman-makes-aws-cameo-as-amazon-and-openai-expand-cybersecurity-partnership/"
+      },
+      {
+       "name": "ITPro (en vivo)",
+       "url": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote"
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-01",
    "label": "Martes 1 dic 2026",
@@ -2346,7 +2598,7 @@
   }
  ],
  "sports": {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "intro": "Tabla general y resultados de cada liga. Los resultados se acumulan cada noche y las ligas siguen de una temporada a la siguiente (la Liga MX pasa del Apertura al Clausura). Las jornadas anteriores al 3 de noviembre no están cargadas.",
   "leagues": [
    {
@@ -2363,7 +2615,7 @@
       "label": "Liguilla (cuartos de final)"
      }
     ],
-    "note": "Cruz Azul empató 2–2 con León en el Estadio Banorte (Cambindo anotó dos veces para La Fiera; Gabriel Fernández y Piovi igualaron) y avanzó 6–2 en el global. Semifinales: Toluca (5.º) vs Cruz Azul (2.º) y Monterrey (6.º) vs Chivas (1.º); el mejor ubicado cierra en casa. Las columnas con guion son datos que las fuentes no publicaron.",
+    "note": "Semifinales: Toluca (5.º) vs Cruz Azul (2.º) y Monterrey (6.º) vs Chivas (1.º); el mejor ubicado cierra en casa. Toluca jugará la ida con todo, pero según La Razón hasta 12 de sus jugadores viajarían el jueves a Catar para la Copa Intercontinental y se perderían la vuelta; en Cruz Azul, Amaury García es baja para la ida. Chivas llega con el plantel completo. Las columnas con guion son datos que las fuentes no publicaron.",
     "standings": [
      {
       "pos": 1,
@@ -2784,6 +3036,22 @@
       "url": "https://www.razon.com.mx/deportes/2026/11/30/oficial-liga-mx-revela-fechas-y-horarios-de-las-semifinales-del-torneo-apertura-2026/"
      },
      {
+      "name": "Excélsior (bajas de Rayados)",
+      "url": "https://www.excelsior.com.mx/deportes/rayados-es-hospital-tendra-5-bajas-para-ida-semifinales-chivas"
+     },
+     {
+      "name": "La Razón (Toluca y la Intercontinental)",
+      "url": "https://www.razon.com.mx/deportes/2026/12/01/filtran-los-12-jugadores-del-toluca-que-serian-baja-para-las-semifinales-ante-cruz-azul-por-la-copa-intercontinental/"
+     },
+     {
+      "name": "Nación Fútbol (Chivas completo)",
+      "url": "https://www.nacionfutbol.com.mx/liga-mx/chivas/chivas-llega-completo-a-semifinales-y-milito-elogia-las-virtudes-de-rayados-20261130.html"
+     },
+     {
+      "name": "Claro Sports (Amaury García)",
+      "url": "https://www.clarosports.com/futbol/liga-mx/amaury-garcia-la-baja-que-preocupa-en-cruz-azul-rumbo-a-las-semifinales/"
+     },
+     {
       "name": "La Razón (Cruz Azul 2–2 León)",
       "url": "https://www.razon.com.mx/deportes/2026/11/29/cruz-azul-empata-a-dos-con-el-leon-en-el-partido-de-vuelta-y-clasifica-a-las-semifinales-del-apertura-2026/"
      },
@@ -2970,11 +3238,11 @@
      {
       "pos": 14,
       "team": "Coventry City",
-      "pj": 12,
-      "g": 4,
+      "pj": 13,
+      "g": 5,
       "e": 0,
       "p": 8,
-      "pts": 12
+      "pts": 15
      },
      {
       "pos": 15,
@@ -2988,10 +3256,10 @@
      {
       "pos": 16,
       "team": "Ipswich Town",
-      "pj": 12,
+      "pj": 13,
       "g": 3,
       "e": 3,
-      "p": 6,
+      "p": 7,
       "pts": 12
      },
      {
@@ -3032,6 +3300,20 @@
      }
     ],
     "rounds": [
+     {
+      "label": "Jornada 13",
+      "dates": "1–3 dic",
+      "games": [
+       {
+        "date": "2026-12-01",
+        "home": "Coventry City",
+        "hs": 2,
+        "away": "Ipswich Town",
+        "as": 0,
+        "note": "Doblete de Brandon Thomas-Asante"
+       }
+      ]
+     },
      {
       "label": "Jornada 12",
       "dates": "27–29 nov",
@@ -3271,14 +3553,8 @@
     ],
     "next": {
      "label": "Jornada 13",
-     "dates": "1–3 dic",
+     "dates": "2–3 dic",
      "games": [
-      {
-       "date": "2026-12-01",
-       "time": "14:00",
-       "home": "Coventry City",
-       "away": "Ipswich Town"
-      },
       {
        "date": "2026-12-02",
        "time": "13:30",
@@ -3341,27 +3617,23 @@
       "url": ""
      },
      {
-      "name": "ESPN (Everton 1–1 Liverpool)",
-      "url": "https://www.espn.co.uk/football/report/_/gameId/401879229"
+      "name": "Sky Sports (Coventry 2–0 Ipswich)",
+      "url": "https://www.skysports.com/football/news/13618329/coventry-2-0-ipswich-brandon-thomas-asante-scores-twice-to-move-sky-blues-six-points-clear-of-relegation-zone"
      },
      {
-      "name": "AP (resumen del domingo)",
-      "url": "https://www.click2houston.com/sports/2026/11/29/liverpool-draws-brighton-loses-and-bournemouth-keeps-on-winning-in-premier-league/"
+      "name": "Yahoo Sports (previa Liverpool–Sunderland)",
+      "url": "https://sports.yahoo.com/soccer/articles/liverpool-vs-sunderland-premier-league-220214254.html"
      },
      {
-      "name": "ESPN (Arsenal 2–2 Man City)",
-      "url": "https://www.espn.com/soccer/report/_/gameId/401878753"
+      "name": "ECHO vía BritBrief (bajas de Liverpool)",
+      "url": "https://britbrief.co.uk/sports/football/iraola-gakpo-and-gravenberch-out-for-sunderland.html"
      },
      {
       "name": "Premier League (calendario de diciembre)",
       "url": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december/"
-     },
-     {
-      "name": "Reuters vía The Star (Iraola)",
-      "url": "https://www.thestar.com.my/sport/football/2026/11/29/soccer-liverpool-left-frustrated-after-pulsating-derby-draw-with-everton"
      }
     ],
-    "note": "Jornada 12 completa. Arsenal y Manchester City empataron 2–2 (Haaland y Enzo Fernández para el City; Havertz y Timber para el Arsenal) y los Gunners siguen líderes con seis puntos de ventaja. Liverpool no pasó del 1–1 en Goodison y Bournemouth suma once triunfos seguidos en todas las competiciones tras ganar 2–1 en Fulham. Tottenham ganó 2–0 en Sunderland con doblete de Maddison, Newcastle venció 1–0 en Brighton y Hull ganó 3–2 en casa del Crystal Palace, que sigue último. La Jornada 13 se juega a mitad de semana (1–3 dic). Tabla calculada a partir de los resultados."
+    "note": "Arrancó la Jornada 13: Coventry venció 2–0 al Ipswich con un doblete de Brandon Thomas-Asante, sus primeros goles en la Premier, y se aleja a seis puntos del descenso. El miércoles se juega casi toda la jornada, con Liverpool–Sunderland, Manchester City–Leeds y Brentford–Arsenal. Tabla calculada a partir de los resultados."
    },
    {
     "id": "laliga",
@@ -5290,10 +5562,10 @@
       "conf": "NFC",
       "div": "NFC South",
       "team": "Carolina Panthers",
-      "w": 5,
+      "w": 6,
       "l": 5,
       "t": 0,
-      "pct": 0.5,
+      "pct": 0.545,
       "seed": 4
      },
      {
@@ -5301,9 +5573,9 @@
       "div": "NFC South",
       "team": "Tampa Bay Buccaneers",
       "w": 3,
-      "l": 7,
+      "l": 8,
       "t": 0,
-      "pct": 0.3,
+      "pct": 0.273,
       "seed": 13
      },
      {
@@ -5530,7 +5802,7 @@
     "rounds": [
      {
       "label": "Semana 12",
-      "dates": "25–29 nov",
+      "dates": "25–30 nov",
       "games": [
        {
         "date": "2026-11-25",
@@ -5651,6 +5923,14 @@
         "away": "Las Vegas Raiders",
         "as": 16,
         "note": "SNF; gol de campo de la victoria de Matt Gay; Watson salió lesionado"
+       },
+       {
+        "date": "2026-11-30",
+        "home": "Tampa Bay Buccaneers",
+        "hs": 20,
+        "away": "Carolina Panthers",
+        "as": 38,
+        "note": "MNF; Chuba Hubbard, 198 yardas y 3 TD"
        }
       ]
      },
@@ -5938,16 +6218,9 @@
      }
     ],
     "next": {
-     "label": "Semana 12 (cierre) y Semana 13",
-     "dates": "30 nov–7 dic",
+     "label": "Semana 13",
+     "dates": "3–7 dic",
      "games": [
-      {
-       "date": "2026-11-30",
-       "time": "19:15",
-       "home": "Tampa Bay Buccaneers",
-       "away": "Carolina Panthers",
-       "note": "MNF; en juego al cierre (Panthers 31–14 al final del 3.er cuarto)"
-      },
       {
        "date": "2026-12-03",
        "time": "19:15",
@@ -6048,7 +6321,7 @@
       }
      ]
     },
-    "note": "Los Raiders ganaron 16–13 en Cleveland el domingo por la noche con un gol de campo de Matt Gay; los Browns (6–5) perdieron además a Deshaun Watson por lesión en el último cuarto. El lunes, Carolina dominaba en Tampa Bay (31–14 al final del tercer cuarto) en el cierre de la Semana 12. La Semana 13 arranca el jueves 3 con Chiefs en Rams; descansan Ravens, Colts, Raiders y Jets. Las siembras son una estimación por porcentaje: 1–4 líderes de división, 5–7 comodines.",
+    "note": "Semana 12 completa: Carolina aplastó 38–20 a Tampa Bay el lunes con 198 yardas y 3 touchdowns de Chuba Hubbard y 162 yardas de Jalen Coker; los Panthers (6–5) sacan tres juegos de ventaja en la NFC Sur y no ganaban en Tampa desde 2017. La Semana 13 arranca el jueves 3 con Chiefs en Rams; descansan Ravens, Colts, Raiders y Jets. Las siembras son una estimación por porcentaje: 1–4 líderes de división, 5–7 comodines.",
     "sources": [
      {
       "name": "Datos: Sportradar",
@@ -6067,14 +6340,6 @@
       "url": "https://thesportscast.net/2026/11/30/did-the-raiders-win-last-night-week-12-2026/"
      },
      {
-      "name": "NBC Sports / PFT (Panthers 17–7 al medio tiempo)",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-panthers-run-past-bucs-in-first-half-lead-17-7-at-halftime"
-     },
-     {
-      "name": "Yahoo Sports (TD de Coker, 31–14)",
-      "url": "https://sports.yahoo.com/nfl/articles/watch-wr-jalen-coker-adds-033250884.html"
-     },
-     {
       "name": "NFL.com (calendario semana 13)",
       "url": "https://www.nfl.com/schedules/2026/by-week/week-13"
      },
@@ -6085,6 +6350,14 @@
      {
       "name": "Dallas Sports Journal (Malachi Lawrence)",
       "url": "https://dallassportsjournal.com/cowboys-malachi-lawrence-practice-window-opens/"
+     },
+     {
+      "name": "Sky Sports (Panthers 38–20 Bucs)",
+      "url": "https://www.skysports.com/nfl/news/13618605/nfl-carolina-panthers-beat-tampa-bay-buccaneers-after-career-best-day-for-chuba-hubbard-and-jalen-coker"
+     },
+     {
+      "name": "Heavy (lesiones de Dallas)",
+      "url": "https://heavy.com/sports/nfl/dallas-cowboys/new-injury-update-could-be-catastrophic-in-week-13/"
      }
     ]
    }
@@ -6098,7 +6371,7 @@
      "ligamx"
     ],
     "color": "oklch(72% 0.13 252)",
-    "note": "Ya tiene rival y horario: Rayados recibe a Chivas, líder del torneo, el jueves 3 a las 21:00 h en el BBVA, y la vuelta es el domingo 6 a las 20:07 h en el Akron. Llega muy mermado: no estarán Orbelín Pineda, el Toro Guzmán (desgarre), Andrada (menisco, fuera de la Liguilla), Cuypers ni Aguirre; Pineda y Cuypers podrían volver para la vuelta."
+    "note": "Recibe a Chivas, líder del torneo, el jueves 3 a las 21:00 h en el BBVA; la vuelta es el domingo 6 a las 20:07 h en el Akron. Almeyda tendrá al menos cinco bajas (Andrada, el Toro Guzmán, Orbelín Pineda, Cuypers y Aguirre) y Orellano, Ocampos y Rossi están en duda, así que podrían ser hasta ocho. Pineda, Rossi y Cuypers apuntan a volver para la vuelta."
    },
    {
     "team": "Liverpool",
@@ -6109,7 +6382,7 @@
      "champions"
     ],
     "color": "oklch(65% 0.19 25)",
-    "note": "Empató 1–1 en el derbi ante el Everton: Szoboszlai anotó al 5' y un autogol de Frimpong al 25' igualó; Isak falló varias ocasiones claras y Iraola admitió que «no es un buen punto». Sigue cuarto con 22 puntos. El miércoles 2 recibe al Sunderland (13:30 h) y el sábado 5 visita al Chelsea (6:30 h); Gakpo, Ekitike y Bradley siguen fuera y Gravenberch es duda."
+    "note": "Hoy miércoles recibe al Sunderland (13:30 h, Anfield) sin Gakpo, que aún se recupera de la pantorrilla, ni Gravenberch, con un dolor en el talón que no mejora; Ekitike sigue fuera y Bradley ya entrena con el grupo pero todavía no está disponible. Iraola advirtió que, con seis partidos en 18 días, necesitará rotar a más de 13 o 14 jugadores. El sábado 5 visita al Chelsea (6:30 h)."
    },
    {
     "team": "Dallas Cowboys",
@@ -6119,7 +6392,7 @@
      "nfl"
     ],
     "color": "oklch(80% 0.05 245)",
-    "note": "Semana libre antes de visitar a Seattle el lunes 7 a las 19:15 h, y después descansan en la Semana 14. La línea ofensiva pierde al guardia T.J. Bass por una lesión de rodilla que podría requerir cirugía; el novato Drew Shelton suena para suplirlo y Tyler Booker difícilmente jugará. La buena: se abrió la ventana de práctica de Malachi Lawrence y Schottenheimer cree que podría estar en Seattle."
+    "note": "Semana libre antes de visitar a Seattle el lunes 7 a las 19:15 h. Schottenheimer confirmó que el guardia T.J. Bass se perderá tiempo por la rodilla y Tyler Booker sigue en duda por el tobillo, así que el novato Drew Shelton podría ser titular. Buena señal: Malachi Lawrence ya practica y el coach cree que puede jugar en Seattle."
    }
   ]
  }

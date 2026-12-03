@@ -36,18 +36,6 @@
    "label": "Blender Advent Calendar: un add-on con descuento o regalo cada día (1–25 dic)"
   },
   {
-   "date": "2026-12-02",
-   "label": "Liverpool vs Sunderland, 13:30 h (Premier, J13, Anfield)"
-  },
-  {
-   "date": "2026-12-02",
-   "label": "Toluca vs Cruz Azul, 20:00 h (Liga MX, semifinal ida)"
-  },
-  {
-   "date": "2026-12-02",
-   "label": "AWS re:Invent: keynote de datos e IA con Swami Sivasubramanian"
-  },
-  {
    "date": "2026-12-03",
    "label": "Sale Warhammer 40,000: Dawn of War IV"
   },
@@ -66,6 +54,14 @@
   {
    "date": "2026-12-03",
    "label": "Festival del Nuevo Cine Latinoamericano de La Habana (3–13 dic)"
+  },
+  {
+   "date": "2026-12-03",
+   "label": "Tráiler de presentación de Marvel's Iron Man (Motive/EA), 10:00 h"
+  },
+  {
+   "date": "2026-12-03",
+   "label": "Tottenham vs Fulham, 14:00 h (Premier, cierre de la J13)"
   },
   {
    "date": "2026-12-04",
@@ -137,6 +133,10 @@
    "approx": true
   },
   {
+   "date": "2026-12-10",
+   "label": "Salen los lentes Google Intelligent Eyewear (desde 395 dólares)"
+  },
+  {
    "date": "2026-12-11",
    "label": "Hollow Knight: Silksong recibe la expansión gratis Sea of Sorrow"
   },
@@ -181,6 +181,10 @@
    "label": "Sale Metro 2039"
   },
   {
+   "date": "2027-02-04",
+   "label": "Estreno de «The One Piece» (WIT Studio) en Netflix"
+  },
+  {
    "date": "2027-02-05",
    "label": "Estreno de Ice Age: Boiling Point"
   },
@@ -189,11 +193,142 @@
    "label": "Estreno de CoComelon: The Movie"
   },
   {
+   "date": "2027-03-02",
+   "label": "State of Decay 3 entra en acceso anticipado en PC"
+  },
+  {
    "date": "2027-03-04",
    "label": "Sale Kirby and the World Beyond (Switch 2)"
   }
  ],
  "editions": [
+  {
+   "id": "2026-12-03",
+   "label": "Jueves 3 dic 2026",
+   "summary": "Liverpool se salvó en el descuento: Barcola le dio el 2–1 ante el Sunderland al 95' y los Reds suben al tercer lugar; hoy Rayados recibe a Chivas (21:00 h) en la ida de semifinales, y en Toluca–Cruz Azul los Diablos ganaban 2–0 al medio tiempo. En gaming, State of Decay 3 ya tiene fecha de acceso anticipado y TIME eligió a GTA VI como juego del año. Google presentó Gemini 4 Live y «Wildwood» ganó en el National Board of Review. Día tranquilo en diseño UI/UX.",
+   "items": [
+    {
+     "topic": "gaming",
+     "date": "2026-12-02",
+     "tag": "Fecha",
+     "lead": true,
+     "title": "State of Decay 3 entra en acceso anticipado el 2 de marzo de 2027, ya sin Xbox",
+     "summary": "Seis años después de su anuncio, el juego de zombis de Undead Labs tendrá acceso anticipado en PC (Steam y Microsoft Store) el 2 de marzo. Tras la separación del estudio de Xbox, ahora lo publica Secret Mode; las versiones de PS5 y Xbox Series llegarán con el lanzamiento completo.",
+     "sources": [
+      {
+       "name": "Gematsu",
+       "url": "https://www.gematsu.com/2026/12/state-of-decay-3-launches-in-early-access-for-pc-on-march-2-2027"
+      },
+      {
+       "name": "Pure Xbox",
+       "url": "https://www.purexbox.com/news/2026/12/state-of-decay-3-gets-early-access-release-date-and-new-publisher-following-xbox-split"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-01",
+     "tag": "Listas GOTY",
+     "title": "TIME elige a GTA VI como el mejor juego de 2026",
+     "summary": "La revista coronó a Grand Theft Auto VI, seguido de 007 First Light y Cairn. En su top 10 también aparecen The Blood of Dawnwalker, Control Resonant, Castlevania: Belmont's Curse, Marvel Tokon, Resident Evil Requiem, Marvel's Wolverine y Lego Batman: Legacy of the Dark Knight.",
+     "sources": [
+      {
+       "name": "TIME",
+       "url": "https://time.com/article/2026/12/01/the-10-best-video-games-of-2026/"
+      },
+      {
+       "name": "My Nintendo News",
+       "url": "https://mynintendonews.com/2026/12/02/time-magazines-top-10-games-of-2026/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-02",
+     "tag": "Tráiler",
+     "title": "El juego de Iron Man de Motive estrena su primer tráiler hoy jueves",
+     "summary": "EA y Motive mostrarán el tráiler de presentación de Marvel's Iron Man este jueves 3 a las 10:00 h (centro de México), tras un adelanto de Tony Stark poniéndose la armadura. Es un juego para un jugador hecho en Unreal Engine 5 y todavía no tiene fecha de salida.",
+     "sources": [
+      {
+       "name": "Game Informer",
+       "url": "https://gameinformer.com/2026/12/02/reveal-trailer-for-motives-iron-man-game-debuts-tomorrow"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-01",
+     "tag": "Blender",
+     "lead": true,
+     "title": "Flo-Dynamics: un add-on de Blender con nueve simuladores físicos en GPU",
+     "summary": "El supervisor de VFX Theodor Flo-Groneboom lanzó un add-on nodal que reúne partículas, tela, cuerpos blandos, líquidos, arena y nieve, destrucción y humo o fuego, y exporta a USD u OpenVDB. Funciona con Blender 5.2 en Windows y Linux, pide una tarjeta NVIDIA RTX 30 o superior y cuesta 99 dólares la licencia individual.",
+     "sources": [
+      {
+       "name": "CG Channel",
+       "url": "https://www.cgchannel.com/2026/12/check-out-neat-new-blender-multiphysics-add-on-flo-dynamics/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-02",
+     "tag": "Premios",
+     "lead": true,
+     "title": "«Wildwood», de LAIKA, gana el premio a mejor película animada del National Board of Review",
+     "summary": "La cinta en stop-motion dirigida por Travis Knight se suma a la carrera de premios con este primer reconocimiento de la temporada. El NBR eligió Project Hail Mary como mejor película del año; la gala será el 12 de enero.",
+     "sources": [
+      {
+       "name": "Animation Magazine",
+       "url": "https://www.animationmagazine.net/2026/12/national-board-of-review-names-wildwood-2026s-best-animated-feature/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-02",
+     "tag": "Anime",
+     "title": "«The One Piece», el nuevo anime de WIT Studio, llega a Netflix el 4 de febrero",
+     "summary": "Netflix publicó el tráiler principal de esta nueva adaptación, dirigida por Masashi Koizuka, cuya primera temporada cubre unos 50 capítulos del manga en siete episodios que se estrenan juntos. Llega con el nuevo apartado de anime de la plataforma, que además empezó a publicar listas mensuales de lo más visto.",
+     "sources": [
+      {
+       "name": "Animation Magazine",
+       "url": "https://www.animationmagazine.net/2026/12/the-one-piece-sets-sail-for-netflixs-new-anime-hub-with-date-trailer-reveal/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-02",
+     "tag": "Voz y traducción",
+     "lead": true,
+     "title": "Google lanza Gemini 4 Live y un traductor de voz más rápido antes de sus lentes inteligentes",
+     "summary": "Gemini 4 Live empieza a responder en unos 0.4 segundos, y un nuevo modelo de traducción hablada, que llegará a Google Translate y Meet, arranca en menos de 2 segundos. Ambos preparan el terreno para los lentes Intelligent Eyewear, con bocinas y sin pantalla, que salen el 10 de diciembre desde 395 dólares.",
+     "sources": [
+      {
+       "name": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/technology/article/google-rolls-out-faster-voice-and-translation-models-ahead-of-smart-glasses-launch-190719860.html"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-02",
+     "tag": "Agentes",
+     "title": "AWS presenta Context y Greenlight para que los agentes entiendan los datos y respeten reglas",
+     "summary": "En la keynote de datos e IA de re:Invent, Swami Sivasubramanian mostró AWS Context, que traduce el significado de los datos de una empresa a un grafo que los agentes consultan por MCP, y Greenlight, en vista previa, que convierte reglas escritas en lenguaje natural en candados verificables que bloquean acciones prohibidas.",
+     "sources": [
+      {
+       "name": "DEV Community (AWS Builders)",
+       "url": "https://dev.to/aws-builders/aws-reinvent-2026-day-3-what-aws-context-and-greenlight-mean-for-business-3i4a"
+      },
+      {
+       "name": "SiliconANGLE",
+       "url": "https://siliconangle.com/2026/12/02/proof-beats-promises-five-takeaways-from-matt-garmans-aws-reinvent-keynote/"
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-02",
    "label": "Miércoles 2 dic 2026",
@@ -2598,7 +2733,7 @@
   }
  ],
  "sports": {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "intro": "Tabla general y resultados de cada liga. Los resultados se acumulan cada noche y las ligas siguen de una temporada a la siguiente (la Liga MX pasa del Apertura al Clausura). Las jornadas anteriores al 3 de noviembre no están cargadas.",
   "leagues": [
    {
@@ -2615,7 +2750,7 @@
       "label": "Liguilla (cuartos de final)"
      }
     ],
-    "note": "Semifinales: Toluca (5.º) vs Cruz Azul (2.º) y Monterrey (6.º) vs Chivas (1.º); el mejor ubicado cierra en casa. Toluca jugará la ida con todo, pero según La Razón hasta 12 de sus jugadores viajarían el jueves a Catar para la Copa Intercontinental y se perderían la vuelta; en Cruz Azul, Amaury García es baja para la ida. Chivas llega con el plantel completo. Las columnas con guion son datos que las fuentes no publicaron.",
+    "note": "Semifinales: Toluca (5.º) vs Cruz Azul (2.º) y Monterrey (6.º) vs Chivas (1.º); el mejor ubicado cierra en casa. En la ida en el Nemesio Díez, Toluca ganaba 2–0 al medio tiempo con goles de Paulinho (9') y Nicolás Castro (45'); el marcador final se cargará en la próxima actualización. Chivas viaja a Monterrey sin Bryan González, que no se recuperó de una lesión. Las columnas con guion son datos que las fuentes no publicaron.",
     "standings": [
      {
       "pos": 1,
@@ -2993,15 +3128,8 @@
     ],
     "next": {
      "label": "Semifinales",
-     "dates": "2–6 dic",
+     "dates": "3–6 dic",
      "games": [
-      {
-       "date": "2026-12-02",
-       "time": "20:00",
-       "home": "Toluca",
-       "away": "Cruz Azul",
-       "note": "ida, Estadio Nemesio Díez"
-      },
       {
        "date": "2026-12-03",
        "time": "21:00",
@@ -3052,48 +3180,24 @@
       "url": "https://www.clarosports.com/futbol/liga-mx/amaury-garcia-la-baja-que-preocupa-en-cruz-azul-rumbo-a-las-semifinales/"
      },
      {
-      "name": "La Razón (Cruz Azul 2–2 León)",
-      "url": "https://www.razon.com.mx/deportes/2026/11/29/cruz-azul-empata-a-dos-con-el-leon-en-el-partido-de-vuelta-y-clasifica-a-las-semifinales-del-apertura-2026/"
-     },
-     {
       "name": "La Razón (bajas de Monterrey)",
       "url": "https://www.razon.com.mx/deportes/2026/11/30/las-cinco-bajas-confirmadas-del-monterrey-para-la-ida-de-semifinales-ante-chivas/"
      },
      {
-      "name": "SDP Noticias (León 0–4 Cruz Azul)",
-      "url": "https://www.sdpnoticias.com/deportes/cruz-azul-golea-a-leon-y-acaricia-las-semifinales-de-la-liga-mx/"
-     },
-     {
-      "name": "365Scores (León 0–4 Cruz Azul)",
-      "url": "https://www.365scores.com/es/news/cruz-azul-record-goleada-liguilla-ida/"
-     },
-     {
-      "name": "Informador (Atlas 2–2 Toluca)",
-      "url": "https://www.informador.mx/deportes/toluca-elimina-al-atlas-y-avanza-a-semifinales-del-apertura-2026-20261128-0089.html"
-     },
-     {
-      "name": "Claro Sports (Atlas 2–2 Toluca)",
-      "url": "https://www.clarosports.com/futbol/liga-mx/toluca-elimina-al-atlas-evita-el-adios-de-mohamed-y-avanza-a-semifinales/"
-     },
-     {
-      "name": "SDP Noticias (América 0–2 Monterrey)",
-      "url": "https://www.sdpnoticias.com/deportes/america-se-despide-de-la-liguilla-tras-caer-ante-rayados-de-monterrey/"
-     },
-     {
-      "name": "VAVEL (América 0–2 Monterrey)",
-      "url": "https://www.vavel.com/mx/futbol-mexicano/2026/11/28/1281110-america-vs-monterrey-en-vivo-liga-mx.html"
-     },
-     {
-      "name": "SI México (Chivas 4–1 Pachuca)",
-      "url": "https://www.si.com/mx/liga-mx/chivas-golea-4-1-a-pachuca-y-avanza-a-semifinales-del-apertura-2026"
-     },
-     {
-      "name": "Publimetro (Chivas 4–1 Pachuca)",
-      "url": "https://www.publimetro.com.mx/deportes/2026/11/30/chivas-remonta-y-aplasta-a-pachuca-el-guadalajara-avanza-a-semifinales-del-apertura-2026/"
-     },
-     {
       "name": "Claro Sports (posible Final navideña)",
       "url": "https://www.clarosports.com/futbol/liga-mx/el-camino-del-toluca-para-una-final-navidena-que-cambiaria-drasticamente-el-calendario-del-apertura-2026/"
+     },
+     {
+      "name": "ESPN (Toluca–Cruz Azul, en vivo)",
+      "url": "https://www.espn.com.mx/futbol/estadisticas-equipos/_/juegoId/401931984/liga/mex.1"
+     },
+     {
+      "name": "ADN40 (Toluca–Cruz Azul, minuto a minuto)",
+      "url": "https://www.adn40.mx/deportes/2026-12-02/toluca-vs-cruz-azul-en-vivo-partido-de-ida-de-las-semifinales-del-apertura-2026/"
+     },
+     {
+      "name": "Bolavip (baja de Chivas)",
+      "url": "https://bolavip.com/mx/chivas/chivas-sufre-una-dura-baja-para-la-semifinal-de-ida-ante-rayados"
      }
     ]
    },
@@ -3121,68 +3225,95 @@
      {
       "pos": 1,
       "team": "Arsenal",
-      "pj": 12,
+      "pj": 13,
       "g": 9,
-      "e": 2,
+      "e": 3,
       "p": 1,
-      "pts": 29
+      "pts": 30
      },
      {
       "pos": 2,
       "team": "Manchester City",
-      "pj": 12,
-      "g": 7,
+      "pj": 13,
+      "g": 8,
       "e": 2,
       "p": 3,
-      "pts": 23
+      "pts": 26
      },
      {
       "pos": 3,
-      "team": "Brighton",
-      "pj": 12,
+      "team": "Liverpool",
+      "pj": 13,
       "g": 7,
-      "e": 1,
-      "p": 4,
-      "pts": 22
+      "e": 4,
+      "p": 2,
+      "pts": 25
      },
      {
       "pos": 4,
-      "team": "Liverpool",
-      "pj": 12,
-      "g": 6,
-      "e": 4,
-      "p": 2,
-      "pts": 22
+      "team": "Brighton",
+      "pj": 13,
+      "g": 7,
+      "e": 2,
+      "p": 4,
+      "pts": 23
      },
      {
       "pos": 5,
       "team": "Bournemouth",
-      "pj": 12,
+      "pj": 13,
       "g": 6,
-      "e": 3,
+      "e": 4,
       "p": 3,
-      "pts": 21
+      "pts": 22
      },
      {
       "pos": 6,
       "team": "Brentford",
-      "pj": 12,
+      "pj": 13,
       "g": 5,
-      "e": 5,
+      "e": 6,
       "p": 2,
-      "pts": 20
+      "pts": 21
      },
      {
       "pos": 7,
       "team": "Leeds United",
-      "pj": 12,
+      "pj": 13,
       "g": 5,
       "e": 5,
-      "p": 2,
+      "p": 3,
       "pts": 20
      },
      {
       "pos": 8,
+      "team": "Chelsea",
+      "pj": 13,
+      "g": 6,
+      "e": 1,
+      "p": 6,
+      "pts": 19
+     },
+     {
+      "pos": 9,
+      "team": "Newcastle United",
+      "pj": 13,
+      "g": 5,
+      "e": 4,
+      "p": 4,
+      "pts": 19
+     },
+     {
+      "pos": 10,
+      "team": "Hull City",
+      "pj": 13,
+      "g": 4,
+      "e": 6,
+      "p": 3,
+      "pts": 18
+     },
+     {
+      "pos": 11,
       "team": "Tottenham Hotspur",
       "pj": 12,
       "g": 5,
@@ -3191,49 +3322,22 @@
       "pts": 18
      },
      {
-      "pos": 9,
-      "team": "Everton",
-      "pj": 12,
-      "g": 4,
-      "e": 5,
-      "p": 3,
-      "pts": 17
-     },
-     {
-      "pos": 10,
-      "team": "Hull City",
-      "pj": 12,
-      "g": 4,
-      "e": 5,
-      "p": 3,
-      "pts": 17
-     },
-     {
-      "pos": 11,
-      "team": "Chelsea",
-      "pj": 12,
-      "g": 5,
-      "e": 1,
-      "p": 6,
-      "pts": 16
-     },
-     {
       "pos": 12,
-      "team": "Newcastle United",
-      "pj": 12,
+      "team": "Aston Villa",
+      "pj": 13,
       "g": 4,
-      "e": 4,
-      "p": 4,
-      "pts": 16
+      "e": 6,
+      "p": 3,
+      "pts": 18
      },
      {
       "pos": 13,
-      "team": "Aston Villa",
-      "pj": 12,
-      "g": 3,
-      "e": 6,
-      "p": 3,
-      "pts": 15
+      "team": "Everton",
+      "pj": 13,
+      "g": 4,
+      "e": 5,
+      "p": 4,
+      "pts": 17
      },
      {
       "pos": 14,
@@ -3247,11 +3351,11 @@
      {
       "pos": 15,
       "team": "Nottingham Forest",
-      "pj": 12,
+      "pj": 13,
       "g": 3,
-      "e": 3,
+      "e": 4,
       "p": 6,
-      "pts": 12
+      "pts": 13
      },
      {
       "pos": 16,
@@ -3274,28 +3378,28 @@
      {
       "pos": 18,
       "team": "Sunderland",
-      "pj": 12,
+      "pj": 13,
       "g": 2,
       "e": 3,
-      "p": 7,
+      "p": 8,
       "pts": 9
      },
      {
       "pos": 19,
       "team": "Manchester United",
-      "pj": 12,
+      "pj": 13,
       "g": 1,
       "e": 5,
-      "p": 6,
+      "p": 7,
       "pts": 8
      },
      {
       "pos": 20,
       "team": "Crystal Palace",
-      "pj": 12,
+      "pj": 13,
       "g": 2,
       "e": 1,
-      "p": 9,
+      "p": 10,
       "pts": 7
      }
     ],
@@ -3311,6 +3415,68 @@
         "away": "Ipswich Town",
         "as": 0,
         "note": "Doblete de Brandon Thomas-Asante"
+       },
+       {
+        "date": "2026-12-02",
+        "home": "Chelsea",
+        "hs": 2,
+        "away": "Crystal Palace",
+        "as": 1,
+        "note": "Colwill y Estêvão remontaron en el descuento"
+       },
+       {
+        "date": "2026-12-02",
+        "home": "Hull City",
+        "hs": 1,
+        "away": "Nottingham Forest",
+        "as": 1,
+        "note": "Yates para Forest; penal de McBurnie"
+       },
+       {
+        "date": "2026-12-02",
+        "home": "Liverpool",
+        "hs": 2,
+        "away": "Sunderland",
+        "as": 1,
+        "note": "Wirtz al 9', Isidor al 33', Barcola al 95'"
+       },
+       {
+        "date": "2026-12-02",
+        "home": "Manchester City",
+        "hs": 2,
+        "away": "Leeds United",
+        "as": 0,
+        "note": "Gol de Haaland; City corta su mala racha"
+       },
+       {
+        "date": "2026-12-02",
+        "home": "Bournemouth",
+        "hs": 0,
+        "away": "Brighton",
+        "as": 0,
+        "note": "Se acaba la racha de 11 triunfos del Bournemouth"
+       },
+       {
+        "date": "2026-12-02",
+        "home": "Aston Villa",
+        "hs": 2,
+        "away": "Everton",
+        "as": 1
+       },
+       {
+        "date": "2026-12-02",
+        "home": "Brentford",
+        "hs": 1,
+        "away": "Arsenal",
+        "as": 1
+       },
+       {
+        "date": "2026-12-02",
+        "home": "Newcastle United",
+        "hs": 2,
+        "away": "Manchester United",
+        "as": 1,
+        "note": "Gol de Harvey Barnes"
        }
       ]
      },
@@ -3552,62 +3718,20 @@
      }
     ],
     "next": {
-     "label": "Jornada 13",
-     "dates": "2–3 dic",
+     "label": "Cierre J13 y Jornada 14",
+     "dates": "3–5 dic",
      "games": [
-      {
-       "date": "2026-12-02",
-       "time": "13:30",
-       "home": "Chelsea",
-       "away": "Crystal Palace"
-      },
-      {
-       "date": "2026-12-02",
-       "time": "13:30",
-       "home": "Hull City",
-       "away": "Nottingham Forest"
-      },
-      {
-       "date": "2026-12-02",
-       "time": "13:30",
-       "home": "Liverpool",
-       "away": "Sunderland"
-      },
-      {
-       "date": "2026-12-02",
-       "time": "13:30",
-       "home": "Manchester City",
-       "away": "Leeds United"
-      },
-      {
-       "date": "2026-12-02",
-       "time": "14:15",
-       "home": "Bournemouth",
-       "away": "Brighton"
-      },
-      {
-       "date": "2026-12-02",
-       "time": "14:15",
-       "home": "Aston Villa",
-       "away": "Everton"
-      },
-      {
-       "date": "2026-12-02",
-       "time": "14:15",
-       "home": "Brentford",
-       "away": "Arsenal"
-      },
-      {
-       "date": "2026-12-02",
-       "time": "14:15",
-       "home": "Newcastle United",
-       "away": "Manchester United"
-      },
       {
        "date": "2026-12-03",
        "time": "14:00",
        "home": "Tottenham Hotspur",
        "away": "Fulham"
+      },
+      {
+       "date": "2026-12-05",
+       "time": "6:30",
+       "home": "Chelsea",
+       "away": "Liverpool"
       }
      ]
     },
@@ -3617,23 +3741,43 @@
       "url": ""
      },
      {
-      "name": "Sky Sports (Coventry 2–0 Ipswich)",
+      "name": "Sky Sports (Liverpool 2–1 Sunderland y tabla)",
+      "url": "https://www.skysports.com/football/liverpool-vs-sunderland/7310998058801813232"
+     },
+     {
+      "name": "ESPN (Brentford 1–1 Arsenal)",
+      "url": "https://www.espn.co.uk/football/match/_/gameId/401878750"
+     },
+     {
+      "name": "ESPN (Man City 2–0 Leeds)",
+      "url": "https://www.espn.co.uk/football/match/_/gameId/401879218"
+     },
+     {
+      "name": "Al Jazeera (Newcastle 2–1 Man United)",
+      "url": "https://www.aljazeera.com/sports/2026/12/2/newcastle-beat-manchester-united-2-1-as-premier-league-relegation-woe-grows"
+     },
+     {
+      "name": "Sky Sports (Chelsea 2–1 Crystal Palace)",
+      "url": "https://www.skysports.com/football/chelsea-vs-crystal-palace/report/559567"
+     },
+     {
+      "name": "Aston Villa (Villa 2–1 Everton)",
+      "url": "https://www.avfc.co.uk/news/2026/december/02/report-aston-villa-everton/"
+     },
+     {
+      "name": "ESPN (Bournemouth 0–0 Brighton)",
+      "url": "https://www.espn.co.uk/football/match/_/gameId/401879223"
+     },
+     {
+      "name": "beIN Sports (Hull 1–1 Forest)",
+      "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/hull-city-1-1-nottingham-forest-mcburnies-penalty-preserves-unbeaten-home-record-2026-12-02"
+     },
+     {
+      "name": "Coventry 2–0 Ipswich (Sky Sports)",
       "url": "https://www.skysports.com/football/news/13618329/coventry-2-0-ipswich-brandon-thomas-asante-scores-twice-to-move-sky-blues-six-points-clear-of-relegation-zone"
-     },
-     {
-      "name": "Yahoo Sports (previa Liverpool–Sunderland)",
-      "url": "https://sports.yahoo.com/soccer/articles/liverpool-vs-sunderland-premier-league-220214254.html"
-     },
-     {
-      "name": "ECHO vía BritBrief (bajas de Liverpool)",
-      "url": "https://britbrief.co.uk/sports/football/iraola-gakpo-and-gravenberch-out-for-sunderland.html"
-     },
-     {
-      "name": "Premier League (calendario de diciembre)",
-      "url": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december/"
      }
     ],
-    "note": "Arrancó la Jornada 13: Coventry venció 2–0 al Ipswich con un doblete de Brandon Thomas-Asante, sus primeros goles en la Premier, y se aleja a seis puntos del descenso. El miércoles se juega casi toda la jornada, con Liverpool–Sunderland, Manchester City–Leeds y Brentford–Arsenal. Tabla calculada a partir de los resultados."
+    "note": "Jornada 13 casi completa: Liverpool venció 2–1 al Sunderland con un gol de Bradley Barcola al 95', el primero suyo en la Premier, y sube al tercer lugar. El líder Arsenal no pasó del 1–1 en Brentford y el City, que le ganó 2–0 al Leeds, queda a cuatro puntos; Chelsea remontó con dos goles en el descuento y el Bournemouth cortó su racha de 11 triunfos con un 0–0 ante el Brighton. Falta Tottenham–Fulham (jueves 3). Tabla calculada a partir de los resultados."
    },
    {
     "id": "laliga",
@@ -6344,10 +6488,6 @@
       "url": "https://www.nfl.com/schedules/2026/by-week/week-13"
      },
      {
-      "name": "DallasCowboys.com (T.J. Bass)",
-      "url": "https://www.dallascowboys.com/news/tj-bass-to-miss-time-cowboys-ol-options-explained"
-     },
-     {
       "name": "Dallas Sports Journal (Malachi Lawrence)",
       "url": "https://dallassportsjournal.com/cowboys-malachi-lawrence-practice-window-opens/"
      },
@@ -6358,6 +6498,18 @@
      {
       "name": "Heavy (lesiones de Dallas)",
       "url": "https://heavy.com/sports/nfl/dallas-cowboys/new-injury-update-could-be-catastrophic-in-week-13/"
+     },
+     {
+      "name": "The Big Lead (T.J. Bass, cirugía)",
+      "url": "https://www.thebiglead.com/cowboys-season-ending-injury-bass-mnf-seahawks-nfl-week-13/"
+     },
+     {
+      "name": "DallasCowboys.com (Von Miller y novedades)",
+      "url": "https://www.dallascowboys.com/news/updates-december-2026"
+     },
+     {
+      "name": "Yahoo Sports (Quinnen Williams)",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-receive-concerning-injury-quinnen-045631953.html"
      }
     ]
    }
@@ -6371,7 +6523,7 @@
      "ligamx"
     ],
     "color": "oklch(72% 0.13 252)",
-    "note": "Recibe a Chivas, líder del torneo, el jueves 3 a las 21:00 h en el BBVA; la vuelta es el domingo 6 a las 20:07 h en el Akron. Almeyda tendrá al menos cinco bajas (Andrada, el Toro Guzmán, Orbelín Pineda, Cuypers y Aguirre) y Orellano, Ocampos y Rossi están en duda, así que podrían ser hasta ocho. Pineda, Rossi y Cuypers apuntan a volver para la vuelta."
+    "note": "Hoy jueves recibe a Chivas, líder del torneo, a las 21:00 h en el BBVA; la vuelta es el domingo 6 a las 20:07 h en el Akron. Almeyda tiene al menos cinco bajas (Andrada, el Toro Guzmán, Orbelín Pineda, Cuypers y Aguirre) y dudas con Orellano, Ocampos y Rossi. Chivas tampoco llega completo: Bryan González se perderá la ida por lesión."
    },
    {
     "team": "Liverpool",
@@ -6382,7 +6534,7 @@
      "champions"
     ],
     "color": "oklch(65% 0.19 25)",
-    "note": "Hoy miércoles recibe al Sunderland (13:30 h, Anfield) sin Gakpo, que aún se recupera de la pantorrilla, ni Gravenberch, con un dolor en el talón que no mejora; Ekitike sigue fuera y Bradley ya entrena con el grupo pero todavía no está disponible. Iraola advirtió que, con seis partidos en 18 días, necesitará rotar a más de 13 o 14 jugadores. El sábado 5 visita al Chelsea (6:30 h)."
+    "note": "Sufrió para vencer 2–1 al Sunderland en Anfield: Wirtz abrió al 9', un error de Alisson permitió el empate de Isidor y Barcola, que entró de cambio, firmó el triunfo al 95' tras un disparo desviado de Mac Allister. Con 25 puntos sube al tercer lugar, a cinco del Arsenal. El sábado 5 visita al Chelsea (6:30 h)."
    },
    {
     "team": "Dallas Cowboys",
@@ -6392,7 +6544,7 @@
      "nfl"
     ],
     "color": "oklch(80% 0.05 245)",
-    "note": "Semana libre antes de visitar a Seattle el lunes 7 a las 19:15 h. Schottenheimer confirmó que el guardia T.J. Bass se perderá tiempo por la rodilla y Tyler Booker sigue en duda por el tobillo, así que el novato Drew Shelton podría ser titular. Buena señal: Malachi Lawrence ya practica y el coach cree que puede jugar en Seattle."
+    "note": "Semana libre antes de visitar a Seattle el lunes 7 a las 19:15 h. Malas noticias en la línea: según ESPN, el guardia T.J. Bass será operado de la rodilla izquierda este jueves y se perdería el resto de la temporada regular, y Quinnen Williams (9 capturas) faltó a la práctica por espasmos en la espalda. Dallas además dio de baja a Von Miller; Malachi Lawrence podría volver ante los Seahawks."
    }
   ]
  }

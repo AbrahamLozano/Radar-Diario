@@ -37,31 +37,11 @@
   },
   {
    "date": "2026-12-03",
-   "label": "Sale Warhammer 40,000: Dawn of War IV"
-  },
-  {
-   "date": "2026-12-03",
-   "label": "Strange Antiquities, gratis en la Epic Games Store"
-  },
-  {
-   "date": "2026-12-03",
-   "label": "Rayados vs Chivas, 21:00 h (Liga MX, semifinal ida, Estadio BBVA)"
-  },
-  {
-   "date": "2026-12-03",
-   "label": "Sale Dragon Quest Monsters: The Withered World"
+   "label": "ANIMASIVO: nueve cortos mexicanos de animación en sedes de la CDMX (3–18 dic)"
   },
   {
    "date": "2026-12-03",
    "label": "Festival del Nuevo Cine Latinoamericano de La Habana (3–13 dic)"
-  },
-  {
-   "date": "2026-12-03",
-   "label": "Tráiler de presentación de Marvel's Iron Man (Motive/EA), 10:00 h"
-  },
-  {
-   "date": "2026-12-03",
-   "label": "Tottenham vs Fulham, 14:00 h (Premier, cierre de la J13)"
   },
   {
    "date": "2026-12-04",
@@ -77,11 +57,11 @@
   },
   {
    "date": "2026-12-05",
-   "label": "Cruz Azul vs Toluca, 21:00 h (Liga MX, semifinal vuelta)"
+   "label": "Cruz Azul vs Toluca, 21:00 h (Liga MX, semifinal vuelta; Toluca gana 2–1 el global)"
   },
   {
    "date": "2026-12-06",
-   "label": "Chivas vs Rayados, 20:07 h (Liga MX, semifinal vuelta, Estadio Akron)"
+   "label": "Chivas vs Rayados, 20:07 h (Liga MX, semifinal vuelta, Estadio Akron; ida 0–0)"
   },
   {
    "date": "2026-12-07",
@@ -116,6 +96,10 @@
    "label": "NeurIPS 2026 en Sídney, Atlanta y París (8–11 dic)"
   },
   {
+   "date": "2026-12-08",
+   "label": "World VFX Day: 15 horas gratis en YouTube desde Dublín"
+  },
+  {
    "date": "2026-12-09",
    "label": "Cierra la votación del público de The Game Awards, 20:00 h"
   },
@@ -124,17 +108,21 @@
    "label": "Liverpool vs Porto, 14:00 h (Champions, J6, Anfield)"
   },
   {
+   "date": "2026-12-09",
+   "label": "Toluca vs Palmeiras, Copa Intercontinental en Doha"
+  },
+  {
    "date": "2026-12-10",
    "label": "The Game Awards 2026, Peacock Theater, Los Ángeles"
   },
   {
    "date": "2026-12-10",
-   "label": "Final de ida de la Liga MX (se mueve al 24 y 27 dic si llega Toluca)",
-   "approx": true
+   "label": "Salen los lentes Google Intelligent Eyewear (desde 395 dólares)"
   },
   {
    "date": "2026-12-10",
-   "label": "Salen los lentes Google Intelligent Eyewear (desde 395 dólares)"
+   "label": "Final de ida de la Liga MX (se movería al 23–27 dic si llega Toluca)",
+   "approx": true
   },
   {
    "date": "2026-12-11",
@@ -177,6 +165,19 @@
    "label": "Estreno de «Ray Gunn», de Brad Bird, en Netflix"
   },
   {
+   "date": "2027-01-20",
+   "label": "Iron Man Direct: gameplay completo de Marvel's Iron Man"
+  },
+  {
+   "date": "2027-01-20",
+   "label": "Nominaciones a los Annie Awards",
+   "approx": true
+  },
+  {
+   "date": "2027-02-01",
+   "label": "Sube el precio de Rider y los IDE de JetBrains"
+  },
+  {
    "date": "2027-02-04",
    "label": "Sale Metro 2039"
   },
@@ -202,6 +203,229 @@
   }
  ],
  "editions": [
+  {
+   "id": "2026-12-04",
+   "label": "Viernes 4 dic 2026",
+   "summary": "Toluca le pegó 2–1 al campeón Cruz Azul en la ida de semifinales y el Tottenham empató 1–1 con el Fulham. Rayados y Chivas empataron 0–0 en el BBVA, así que Monterrey está obligado a ganar el domingo en el Akron; los Chiefs vencieron 17–10 a los Rams. En gaming, Activision compró Methodical Games para hacer el próximo Halo y Marvel's Iron Man mostró su primer tráiler rumbo a 2027. Skydance prepara recortes de hasta 8,000 empleos en Warner Bros., Unity abrió la beta de Spark y los «dots» de ChatGPT llegan a todo el mundo.",
+   "items": [
+    {
+     "topic": "gaming",
+     "date": "2026-12-03",
+     "tag": "Estudios",
+     "lead": true,
+     "title": "Activision compra Methodical Games y le encarga el próximo Halo",
+     "summary": "Activision adquirió Methodical Games, un estudio de Raleigh (Carolina del Norte) que será el equipo dedicado a la saga y desarrollará la siguiente entrega de Halo. Lo dirige Frank Gigliotti, con pasado en Infinity Ward, Respawn y Epic, y su equipo reúne veteranos de Halo, Gears of War, Titanfall y Destiny. No hay plataformas ni fecha; llega después de que Microsoft pasara la franquicia a Activision.",
+     "sources": [
+      {
+       "name": "Gematsu",
+       "url": "https://www.gematsu.com/2026/12/activision-acquires-methodical-games-to-develop-next-halo-game"
+      },
+      {
+       "name": "Wccftech",
+       "url": "https://wccftech.com/next-halo-developer-methodical-games-activision/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-03",
+     "tag": "Tráiler",
+     "title": "Marvel's Iron Man se deja ver: Chicago abierto, Obadiah Stane y llegada en 2027",
+     "summary": "El primer tráiler del juego de Motive muestra a Tony Stark volando sobre un Chicago de mundo abierto, ajustando su armadura y peleando con repulsores, misiles y el unirrayo, con Rhodey y Obadiah Stane en escena. Saldrá en 2027 para PC, PS5 y Xbox Series sin fecha exacta; el gameplay completo se verá en un «Iron Man Direct» el 20 de enero.",
+     "sources": [
+      {
+       "name": "Game Rant",
+       "url": "https://gamerant.com/marvel-iron-man-release-date-confirmed-trailer/"
+      },
+      {
+       "name": "Gamereactor",
+       "url": "https://www.gamereactor.eu/marvels-iron-man-reveal-trailer-2027-iron-man-direct/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-03",
+     "tag": "The Game Awards",
+     "title": "Keighley insinúa The Witcher en The Game Awards; Guilty Gear y NAKWON confirman anuncios",
+     "summary": "Geoff Keighley pidió a los fans de The Witcher estar atentos a la gala del 10 de diciembre y la cuenta de la saga le contestó con un GIF, aunque CD Projekt Red no ha confirmado nada de The Witcher 4. Lo que sí es seguro: Guilty Gear -Strive- presentará ahí a su siguiente personaje invitado y NAKWON: Last Paradise estrenará tráiler con fechas de nuevas pruebas.",
+     "sources": [
+      {
+       "name": "Gaming Route",
+       "url": "https://gamingroute.com/witcher-4-game-awards-2026-tease/"
+      },
+      {
+       "name": "NeoTeo",
+       "url": "https://www.neoteo.com/en/the-game-awards-2026-nakwon-and-guilty-gear-announcements"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-02",
+     "tag": "Unity · IA",
+     "lead": true,
+     "title": "Unity Spark, la herramienta para crear juegos con prompts, entra en beta cerrada",
+     "summary": "Unity abrió por invitación la beta de Spark, que genera juegos en el navegador a partir de instrucciones en texto, sin programar, y se conecta con la Asset Store para usar personajes, escenarios, efectos y sonidos. Los juegos se publican en Google Playground o Unity Play; fuera de EE. UU. se pide acceso desde la web de Spark con un Unity ID.",
+     "sources": [
+      {
+       "name": "MobileGamer.biz",
+       "url": "https://mobilegamer.biz/unity-spark-the-firms-ai-game-making-tool-is-now-in-closed-beta/"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-02",
+     "tag": "Herramientas",
+     "title": "JetBrains sube el precio de Rider y sus IDE a partir del 1 de febrero",
+     "summary": "Las suscripciones de Rider, muy usado con Unity y Unreal, pasan de 519 a 565 dólares al año, y el All Products Pack de 979 a 1,069. La empresa también abrió un programa de salidas voluntarias con indemnización y lo atribuye a cómo la IA está cambiando el desarrollo de software.",
+     "sources": [
+      {
+       "name": "GameFromScratch",
+       "url": "https://gamefromscratch.com/price-hikes-layoffs-at-jetbrains/"
+      },
+      {
+       "name": "JetBrains Blog",
+       "url": "https://blog.jetbrains.com/blog/2026/11/30/jetbrains-subscription-prices-will-increase-on-february-1-2027/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-03",
+     "tag": "Industria",
+     "lead": true,
+     "title": "Skydance podría recortar hasta 8,000 empleos en Warner Bros. y reacomoda su animación",
+     "summary": "Según Los Angeles Times, Skydance anticipó a inversionistas que podría eliminar cerca de la mitad de los puestos de Warner Bros. en EE. UU. y Canadá para ahorrar al menos 6,000 millones de dólares al año. En animación, Bill Damaschke deja Warner Bros. Pictures Animation; Jennifer Dodge y Traci Balthazor supervisarán de forma interina los largometrajes animados de Warner y Paramount, y Michael Ouweleen queda al frente de Nickelodeon, Cartoon Network y Adult Swim.",
+     "sources": [
+      {
+       "name": "Cartoon Brew",
+       "url": "https://www.cartoonbrew.com/business/skydance-warner-bros-layoffs-270020.html"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-03",
+     "tag": "Latinoamérica",
+     "mx": true,
+     "title": "Apus Estudio, de Perú, paga sus proyectos propios animando para Marvel",
+     "summary": "El estudio limeño codirigió con Wild Comet Media las series web de Marvel «Fantastic Four: Adventures with H.E.R.B.I.E.» y «Jeff & His Super Hero Friends», con un estilo retro de finales de los noventa. Con esos encargos financia coproducciones con Chile, España, Uruguay y Brasil, como «Nimuendajú», que pasó por Annecy, y busca convertir en franquicia el comercial viral «Sol Segura».",
+     "sources": [
+      {
+       "name": "Cartoon Brew",
+       "url": "https://www.cartoonbrew.com/studios/apus-estudio-marvel-fantastic-four-sol-segura-269804.html"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-02",
+     "tag": "Stop-motion",
+     "title": "LAIKA abrirá un estudio de stop-motion dentro de la escuela de cine británica NFTS",
+     "summary": "El «Laika Studio» abrirá el próximo mes en la National Film and Television School, la escuela donde Nick Park creó a Wallace y Gromit. El acuerdo incluye una estancia pagada de tres meses en LAIKA para un egresado de animación, una residencia anual de un animador del estudio en la escuela y prácticas de tres semanas.",
+     "sources": [
+      {
+       "name": "Animation Magazine",
+       "url": "https://www.animationmagazine.net/2026/12/laika-and-nfts-announce-new-stop-motion-studio-international-talent-partnership/"
+      },
+      {
+       "name": "Cartoon Brew",
+       "url": "https://www.cartoonbrew.com/schools/laika-national-film-and-television-school-269947.html"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-02",
+     "tag": "VFX",
+     "title": "El World VFX Day transmitirá gratis 15 horas desde Dublín el 8 de diciembre",
+     "summary": "El día dedicado a los efectos visuales, en honor a Georges Méliès, tendrá más de 85 ponentes en YouTube, entre ellos Phil Tippett y Richie Baneham, además de directivos de ILM, DNEG, Framestore y Cinesite. Buen material para compartir con alumnos de VFX.",
+     "sources": [
+      {
+       "name": "Animation Magazine",
+       "url": "https://www.animationmagazine.net/2026/12/world-vfx-day-announces-featured-speakers-ahead-of-dec-8-event/"
+      }
+     ]
+    },
+    {
+     "topic": "ux",
+     "date": "2026-12-03",
+     "tag": "Comunidad",
+     "lead": true,
+     "title": "Layers, la comunidad de diseñadores, se rehace con proyectos, directorio y subida múltiple",
+     "summary": "La plataforma para compartir trabajo y armar portafolio estrenó una versión reconstruida: ahora se pueden subir varias imágenes a la vez, publicar proyectos y casos de estudio y buscar en un directorio de diseñadores. Suma secciones de noticias y recursos, con acceso gratuito.",
+     "sources": [
+      {
+       "name": "AlternativeTo",
+       "url": "https://alternativeto.net/news/2026/12/layers-rebuild-brings-projects-directory-and-image-uploads/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-02",
+     "tag": "Agentes",
+     "lead": true,
+     "title": "Los «dots» de ChatGPT, agentes que trabajan por su cuenta, llegan a Plus en todo el mundo",
+     "summary": "Los dots corren en su propia computadora en la nube y se encargan de tareas continuas, como vigilar precios o dar seguimiento a pendientes, pidiendo tu aprobación cuando hace falta. Ya llegan de forma gradual a Plus, Pro, Business y Enterprise en todo el mundo, Europa incluida, y consumen los límites de uso del plan.",
+     "sources": [
+      {
+       "name": "The Next Web",
+       "url": "https://thenextweb.com/news/openai-dots-chatgpt-plus-worldwide-europe-wallet"
+      },
+      {
+       "name": "OpenAI Developer Community",
+       "url": "https://community.openai.com/t/dots-are-going-global-available-in-plus-pro-business-and-enterprise-worldwide/1424021"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-03",
+     "tag": "Educación",
+     "title": "Google y cuatro escuelas de negocios crean un observatorio sobre IA en la enseñanza",
+     "summary": "American University, Arizona State, UC Berkeley y Elon lanzaron con Google el AI in Education Observatory, que estudiará cómo cambia el aprendizaje ahora que los ensayos y exámenes para casa ya no muestran con fiabilidad lo que sabe el alumno. Medirán si la IA mejora el aprendizaje o solo acelera las tareas y diseñarán nuevas formas de evaluar; las primeras guías llegarían en el verano de 2027.",
+     "sources": [
+      {
+       "name": "Kogod School of Business",
+       "url": "https://kogod.american.edu/news/google-and-four-leading-business-schoolslaunch-the-ai-in-education-observatory-torethink-learning-in-the-age-of-ai"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-03",
+     "tag": "Modelos abiertos",
+     "title": "Google libera MedGemma 2, un modelo de salud que corre incluso en el celular",
+     "summary": "Basado en Gemma 4, llega en una versión 26B de mezcla de expertos para servidores y otra E4B para teléfonos y laptops sin conexión. Se descarga desde Hugging Face, Ollama o llama.cpp; Google aclara que es para desarrolladores y no sustituye el criterio clínico.",
+     "sources": [
+      {
+       "name": "Interesting Engineering",
+       "url": "https://interestingengineering.com/ai-robotics/google-medgemma-2-clinical-healthcare-tools"
+      },
+      {
+       "name": "NeoTeo",
+       "url": "https://www.neoteo.com/en/google-launches-medgemma-2-for-healthcare-ai-developers"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-02",
+     "tag": "Cine con IA",
+     "title": "«Gods Don't Give Gifts», largometraje generado con IA, llega a un cine de Los Ángeles",
+     "summary": "La película del youtuber Gossip Goblin, con apoyo de Fable Studios, inicia una temporada limitada antes de su estreno amplio a finales de enero. Las voces son de actores, y la Academia la declaró no elegible para el Oscar de animación.",
+     "sources": [
+      {
+       "name": "The Brief",
+       "url": "https://www.thebrief.news/en/standard/article/49512/ai-generated-feature-gods-dont-give-gifts-opens-in-los-angeles-ahead-of-january-release"
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-03",
    "label": "Jueves 3 dic 2026",
@@ -2733,7 +2957,7 @@
   }
  ],
  "sports": {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "intro": "Tabla general y resultados de cada liga. Los resultados se acumulan cada noche y las ligas siguen de una temporada a la siguiente (la Liga MX pasa del Apertura al Clausura). Las jornadas anteriores al 3 de noviembre no están cargadas.",
   "leagues": [
    {
@@ -2750,7 +2974,7 @@
       "label": "Liguilla (cuartos de final)"
      }
     ],
-    "note": "Semifinales: Toluca (5.º) vs Cruz Azul (2.º) y Monterrey (6.º) vs Chivas (1.º); el mejor ubicado cierra en casa. En la ida en el Nemesio Díez, Toluca ganaba 2–0 al medio tiempo con goles de Paulinho (9') y Nicolás Castro (45'); el marcador final se cargará en la próxima actualización. Chivas viaja a Monterrey sin Bryan González, que no se recuperó de una lesión. Las columnas con guion son datos que las fuentes no publicaron.",
+    "note": "Semifinales: Toluca (5.º) vs Cruz Azul (2.º) y Monterrey (6.º) vs Chivas (1.º); el mejor ubicado avanza si hay empate global. Toluca le ganó 2–1 al campeón Cruz Azul en el Nemesio Díez con goles de Paulinho y Nicolás Castro; Ibáñez descontó en el descuento y la Máquina avanza si gana por un gol el sábado. En el BBVA, Rayados y Chivas empataron 0–0; con el global igualado avanza Chivas por ser líder, así que Monterrey necesita ganar en el Akron. Un primer grupo de jugadores de Toluca ya viajó a Doha para la Copa Intercontinental. Las columnas con guion son datos que las fuentes no publicaron.",
     "standings": [
      {
       "pos": 1,
@@ -2912,6 +3136,28 @@
      }
     ],
     "rounds": [
+     {
+      "label": "Semifinales · ida",
+      "dates": "2–3 dic",
+      "games": [
+       {
+        "date": "2026-12-02",
+        "home": "Toluca",
+        "hs": 2,
+        "away": "Cruz Azul",
+        "as": 1,
+        "note": "Paulinho 9', Nicolás Castro 45'; Ibáñez descontó al 91'"
+       },
+       {
+        "date": "2026-12-03",
+        "home": "Monterrey",
+        "away": "Chivas",
+        "hs": 0,
+        "as": 0,
+        "note": "Sin goles; todo se define en el Akron"
+       }
+      ]
+     },
      {
       "label": "Cuartos · vuelta",
       "dates": "28–29 nov",
@@ -3128,76 +3374,53 @@
     ],
     "next": {
      "label": "Semifinales",
-     "dates": "3–6 dic",
+     "dates": "5–6 dic",
      "games": [
-      {
-       "date": "2026-12-03",
-       "time": "21:00",
-       "home": "Monterrey",
-       "away": "Chivas",
-       "note": "ida, Estadio BBVA"
-      },
       {
        "date": "2026-12-05",
        "time": "21:00",
        "home": "Cruz Azul",
        "away": "Toluca",
-       "note": "vuelta, Estadio Banorte"
+       "note": "vuelta, Estadio Banorte · global 1–2"
       },
       {
        "date": "2026-12-06",
        "time": "20:07",
        "home": "Chivas",
        "away": "Monterrey",
-       "note": "vuelta, Estadio Akron"
+       "note": "vuelta, Estadio Akron · global 0–0"
       }
      ]
     },
     "extra": "Semifinales: ida el 2 y 3 de dic, vuelta el 5 y 6 de dic. Final programada para el jueves 10 y domingo 13 de dic; si llega Toluca se movería al 24 y 27 de dic porque jugará la Copa Intercontinental en Catar (9–16 dic).",
     "sources": [
      {
-      "name": "Claro Sports (horarios de semifinales y fechas de final)",
+      "name": "Infobae (Toluca 2–1 Cruz Azul)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/03/el-toluca-vence-al-campeon-cruz-azul-en-el-juego-de-ida-de-la-semifinal-del-apertura/"
+     },
+     {
+      "name": "Claro Sports (Toluca y la Intercontinental)",
+      "url": "https://www.clarosports.com/futbol/liga-mx/toluca-pega-primero-ante-cruz-azul-y-toma-ventaja-antes-de-dividir-a-su-equipo-por-la-copa-intercontinental/"
+     },
+     {
+      "name": "Acento Noticias (crónica Toluca–Cruz Azul)",
+      "url": "https://acentonoticias.com.mx/principal/toluca-vence-cruz-azul-semifinal-ida-apertura-2026/"
+     },
+     {
+      "name": "Claro Sports (horarios de semifinales)",
       "url": "https://www.clarosports.com/futbol/liga-mx/liga-mx-confirma-fechas-y-horarios-de-las-semifinales-del-apertura-2026/"
      },
      {
-      "name": "La Razón (horarios de semifinales)",
-      "url": "https://www.razon.com.mx/deportes/2026/11/30/oficial-liga-mx-revela-fechas-y-horarios-de-las-semifinales-del-torneo-apertura-2026/"
+      "name": "Fomoera (alineaciones Rayados–Chivas)",
+      "url": "https://fomoera.com/rayados-chivas-alineaciones-posible-retraso-semifinal/"
      },
      {
-      "name": "Excélsior (bajas de Rayados)",
-      "url": "https://www.excelsior.com.mx/deportes/rayados-es-hospital-tendra-5-bajas-para-ida-semifinales-chivas"
+      "name": "SDP Noticias (Rayados 0–0 Chivas)",
+      "url": "https://www.sdpnoticias.com/deportes/todo-se-definira-en-guadalajara-rayados-y-chivas-empatan-sin-goles-en-la-ida-de-semifinales/"
      },
      {
-      "name": "La Razón (Toluca y la Intercontinental)",
-      "url": "https://www.razon.com.mx/deportes/2026/12/01/filtran-los-12-jugadores-del-toluca-que-serian-baja-para-las-semifinales-ante-cruz-azul-por-la-copa-intercontinental/"
-     },
-     {
-      "name": "Nación Fútbol (Chivas completo)",
-      "url": "https://www.nacionfutbol.com.mx/liga-mx/chivas/chivas-llega-completo-a-semifinales-y-milito-elogia-las-virtudes-de-rayados-20261130.html"
-     },
-     {
-      "name": "Claro Sports (Amaury García)",
-      "url": "https://www.clarosports.com/futbol/liga-mx/amaury-garcia-la-baja-que-preocupa-en-cruz-azul-rumbo-a-las-semifinales/"
-     },
-     {
-      "name": "La Razón (bajas de Monterrey)",
-      "url": "https://www.razon.com.mx/deportes/2026/11/30/las-cinco-bajas-confirmadas-del-monterrey-para-la-ida-de-semifinales-ante-chivas/"
-     },
-     {
-      "name": "Claro Sports (posible Final navideña)",
-      "url": "https://www.clarosports.com/futbol/liga-mx/el-camino-del-toluca-para-una-final-navidena-que-cambiaria-drasticamente-el-calendario-del-apertura-2026/"
-     },
-     {
-      "name": "ESPN (Toluca–Cruz Azul, en vivo)",
-      "url": "https://www.espn.com.mx/futbol/estadisticas-equipos/_/juegoId/401931984/liga/mex.1"
-     },
-     {
-      "name": "ADN40 (Toluca–Cruz Azul, minuto a minuto)",
-      "url": "https://www.adn40.mx/deportes/2026-12-02/toluca-vs-cruz-azul-en-vivo-partido-de-ida-de-las-semifinales-del-apertura-2026/"
-     },
-     {
-      "name": "Bolavip (baja de Chivas)",
-      "url": "https://bolavip.com/mx/chivas/chivas-sufre-una-dura-baja-para-la-semifinal-de-ida-ante-rayados"
+      "name": "El Heraldo de México (Rayados 0–0 Chivas)",
+      "url": "https://heraldodemexico.com.mx/deportes/2026/12/3/rayados-y-chivas-empatan-y-dejan-abierta-la-semifinal-cuando-es-la-vuelta-2927575.html"
      }
     ]
    },
@@ -3206,7 +3429,7 @@
     "sport": "soccer",
     "name": "Premier League",
     "season": "2026/27",
-    "phase": "Jornada 13 de 38",
+    "phase": "Jornada 14 de 38",
     "zones": [
      {
       "from": 1,
@@ -3287,6 +3510,15 @@
      },
      {
       "pos": 8,
+      "team": "Tottenham Hotspur",
+      "pj": 13,
+      "g": 5,
+      "e": 4,
+      "p": 4,
+      "pts": 19
+     },
+     {
+      "pos": 9,
       "team": "Chelsea",
       "pj": 13,
       "g": 6,
@@ -3295,7 +3527,7 @@
       "pts": 19
      },
      {
-      "pos": 9,
+      "pos": 10,
       "team": "Newcastle United",
       "pj": 13,
       "g": 5,
@@ -3304,21 +3536,12 @@
       "pts": 19
      },
      {
-      "pos": 10,
+      "pos": 11,
       "team": "Hull City",
       "pj": 13,
       "g": 4,
       "e": 6,
       "p": 3,
-      "pts": 18
-     },
-     {
-      "pos": 11,
-      "team": "Tottenham Hotspur",
-      "pj": 12,
-      "g": 5,
-      "e": 3,
-      "p": 4,
       "pts": 18
      },
      {
@@ -3359,21 +3582,21 @@
      },
      {
       "pos": 16,
+      "team": "Fulham",
+      "pj": 13,
+      "g": 2,
+      "e": 6,
+      "p": 5,
+      "pts": 12
+     },
+     {
+      "pos": 17,
       "team": "Ipswich Town",
       "pj": 13,
       "g": 3,
       "e": 3,
       "p": 7,
       "pts": 12
-     },
-     {
-      "pos": 17,
-      "team": "Fulham",
-      "pj": 12,
-      "g": 2,
-      "e": 5,
-      "p": 5,
-      "pts": 11
      },
      {
       "pos": 18,
@@ -3477,6 +3700,14 @@
         "away": "Manchester United",
         "as": 1,
         "note": "Gol de Harvey Barnes"
+       },
+       {
+        "date": "2026-12-03",
+        "home": "Tottenham Hotspur",
+        "hs": 1,
+        "away": "Fulham",
+        "as": 1,
+        "note": "Muniz al 21'; Bergvall empató al 60' desde la banca"
        }
       ]
      },
@@ -3718,15 +3949,9 @@
      }
     ],
     "next": {
-     "label": "Cierre J13 y Jornada 14",
-     "dates": "3–5 dic",
+     "label": "Jornada 14",
+     "dates": "5–7 dic",
      "games": [
-      {
-       "date": "2026-12-03",
-       "time": "14:00",
-       "home": "Tottenham Hotspur",
-       "away": "Fulham"
-      },
       {
        "date": "2026-12-05",
        "time": "6:30",
@@ -3775,9 +4000,21 @@
      {
       "name": "Coventry 2–0 Ipswich (Sky Sports)",
       "url": "https://www.skysports.com/football/news/13618329/coventry-2-0-ipswich-brandon-thomas-asante-scores-twice-to-move-sky-blues-six-points-clear-of-relegation-zone"
+     },
+     {
+      "name": "ESPN (Tottenham 1–1 Fulham)",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401878749"
+     },
+     {
+      "name": "Flashscore (Tottenham 1–1 Fulham)",
+      "url": "https://www.flashscore.com/news/tottenham-fulham-premier-league-report-december-3-2026/zaUI1cUO/"
+     },
+     {
+      "name": "Sports Mole (bajas de Liverpool)",
+      "url": "https://www.sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/will-gravenberch-make-it-liverpool-injury-suspension-list-vs-chelsea_610373.html"
      }
     ],
-    "note": "Jornada 13 casi completa: Liverpool venció 2–1 al Sunderland con un gol de Bradley Barcola al 95', el primero suyo en la Premier, y sube al tercer lugar. El líder Arsenal no pasó del 1–1 en Brentford y el City, que le ganó 2–0 al Leeds, queda a cuatro puntos; Chelsea remontó con dos goles en el descuento y el Bournemouth cortó su racha de 11 triunfos con un 0–0 ante el Brighton. Falta Tottenham–Fulham (jueves 3). Tabla calculada a partir de los resultados."
+    "note": "Jornada 13 completa: Tottenham y Fulham empataron 1–1 el jueves (Muniz adelantó al Fulham y Bergvall igualó saliendo de la banca); los Spurs suben al 8.º y el Fulham queda 16.º, tres puntos arriba del descenso. Liverpool, tercero con 25, abre la Jornada 14 el sábado en Stamford Bridge. Arsenal lidera con 30 y el City es segundo con 26. Tabla calculada a partir de los resultados."
    },
    {
     "id": "laliga",
@@ -5757,9 +5994,9 @@
       "div": "NFC West",
       "team": "Los Angeles Rams",
       "w": 7,
-      "l": 4,
+      "l": 5,
       "t": 0,
-      "pct": 0.636,
+      "pct": 0.583,
       "seed": 7
      },
      {
@@ -5916,10 +6153,10 @@
       "conf": "AFC",
       "div": "AFC West",
       "team": "Kansas City Chiefs",
-      "w": 8,
+      "w": 9,
       "l": 3,
       "t": 0,
-      "pct": 0.727,
+      "pct": 0.75,
       "seed": 5
      },
      {
@@ -5944,6 +6181,20 @@
      }
     ],
     "rounds": [
+     {
+      "label": "Semana 13",
+      "dates": "3–7 dic",
+      "games": [
+       {
+        "date": "2026-12-03",
+        "home": "Los Angeles Rams",
+        "hs": 10,
+        "away": "Kansas City Chiefs",
+        "as": 17,
+        "note": "TNF; Kenneth Walker III anotó el TD de la ventaja en su regreso"
+       }
+      ]
+     },
      {
       "label": "Semana 12",
       "dates": "25–30 nov",
@@ -6363,15 +6614,8 @@
     ],
     "next": {
      "label": "Semana 13",
-     "dates": "3–7 dic",
+     "dates": "6–7 dic",
      "games": [
-      {
-       "date": "2026-12-03",
-       "time": "19:15",
-       "home": "Los Angeles Rams",
-       "away": "Kansas City Chiefs",
-       "note": "TNF, Prime Video"
-      },
       {
        "date": "2026-12-06",
        "time": "12:00",
@@ -6465,7 +6709,7 @@
       }
      ]
     },
-    "note": "Semana 12 completa: Carolina aplastó 38–20 a Tampa Bay el lunes con 198 yardas y 3 touchdowns de Chuba Hubbard y 162 yardas de Jalen Coker; los Panthers (6–5) sacan tres juegos de ventaja en la NFC Sur y no ganaban en Tampa desde 2017. La Semana 13 arranca el jueves 3 con Chiefs en Rams; descansan Ravens, Colts, Raiders y Jets. Las siembras son una estimación por porcentaje: 1–4 líderes de división, 5–7 comodines.",
+    "note": "La Semana 13 arrancó con triunfo de Kansas City 17–10 en Los Ángeles: Harrison Butker no jugó, Tucker metió tres goles de campo y Kenneth Walker III, de vuelta tras tres semanas lesionado, anotó el touchdown decisivo en el último cuarto; los Chiefs quedan 9–3 y los Rams 7–5. Descansan Ravens, Colts, Raiders y Jets. Las siembras son una estimación por porcentaje: 1–4 líderes de división, 5–7 comodines.",
     "sources": [
      {
       "name": "Datos: Sportradar",
@@ -6510,6 +6754,22 @@
      {
       "name": "Yahoo Sports (Quinnen Williams)",
       "url": "https://sports.yahoo.com/nfl/articles/cowboys-receive-concerning-injury-quinnen-045631953.html"
+     },
+     {
+      "name": "Fox Sports (Chiefs 17–10 Rams)",
+      "url": "https://www.foxsports.com/live-blog/nfl/chiefs-vs-rams-live-updates-score"
+     },
+     {
+      "name": "Yahoo Sports (Chiefs–Rams)",
+      "url": "https://sports.yahoo.com/nfl/live/chiefs-rams-score-live-updates-inactives-highlights-stats-where-to-watch-week-13-thursday-night-football-235524892.html"
+     },
+     {
+      "name": "VAVEL (Chiefs–Rams)",
+      "url": "https://www.vavel.com/mx/polideportivo-mx/2026/12/03/1281732-chiefs-vs-rams-en-vivo-temporada-regular-nfl.html"
+     },
+     {
+      "name": "Yahoo Sports (reporte de lesiones de Dallas, 3 dic)",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-injuries-tyler-booker-limited-214347023.html"
      }
     ]
    }
@@ -6523,7 +6783,7 @@
      "ligamx"
     ],
     "color": "oklch(72% 0.13 252)",
-    "note": "Hoy jueves recibe a Chivas, líder del torneo, a las 21:00 h en el BBVA; la vuelta es el domingo 6 a las 20:07 h en el Akron. Almeyda tiene al menos cinco bajas (Andrada, el Toro Guzmán, Orbelín Pineda, Cuypers y Aguirre) y dudas con Orellano, Ocampos y Rossi. Chivas tampoco llega completo: Bryan González se perderá la ida por lesión."
+    "note": "Empató 0–0 con Chivas en la ida de semifinales en el BBVA, pese a llegar con cinco bajas (Andrada, el Toro Guzmán, Orbelín, Cuypers y Aguirre). Como Chivas terminó primero, el empate global le sirve al Rebaño: Rayados está obligado a ganar la vuelta el domingo 6 a las 20:07 h en el Akron."
    },
    {
     "team": "Liverpool",
@@ -6534,7 +6794,7 @@
      "champions"
     ],
     "color": "oklch(65% 0.19 25)",
-    "note": "Sufrió para vencer 2–1 al Sunderland en Anfield: Wirtz abrió al 9', un error de Alisson permitió el empate de Isidor y Barcola, que entró de cambio, firmó el triunfo al 95' tras un disparo desviado de Mac Allister. Con 25 puntos sube al tercer lugar, a cinco del Arsenal. El sábado 5 visita al Chelsea (6:30 h)."
+    "note": "Ganó 2–1 al Sunderland con gol de Barcola al 95' y es tercero con 25 puntos, a cinco del Arsenal. El sábado 5 visita al Chelsea (6:30 h) con Gravenberch casi descartado por un problema en el talón y Gakpo en duda por la pantorrilla; Ekitike, Leoni y Bradley siguen fuera hasta enero."
    },
    {
     "team": "Dallas Cowboys",
@@ -6544,7 +6804,7 @@
      "nfl"
     ],
     "color": "oklch(80% 0.05 245)",
-    "note": "Semana libre antes de visitar a Seattle el lunes 7 a las 19:15 h. Malas noticias en la línea: según ESPN, el guardia T.J. Bass será operado de la rodilla izquierda este jueves y se perdería el resto de la temporada regular, y Quinnen Williams (9 capturas) faltó a la práctica por espasmos en la espalda. Dallas además dio de baja a Von Miller; Malachi Lawrence podría volver ante los Seahawks."
+    "note": "Semana libre antes de visitar a Seattle el lunes 7 a las 19:15 h. En la práctica del jueves no trabajaron T.J. Bass (rodilla, se perdería el resto de la temporada regular), Jake Ferguson, Jonathan Mingo ni KaVontae Turpin; Quinnen Williams entrenó limitado y Schottenheimer confía en que juegue, igual que Malachi Lawrence. Tyler Booker es duda en la guardia."
    }
   ]
  }

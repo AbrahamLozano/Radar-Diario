@@ -23,41 +23,12 @@
  },
  "keyDates": [
   {
-   "date": "2026-12-01",
-   "label": "SIGGRAPH Asia 2026 en Kuala Lumpur (1–4 dic)"
-  },
-  {
-   "date": "2026-12-01",
-   "label": "Unity 7: vista previa anunciada para diciembre",
-   "approx": true
-  },
-  {
-   "date": "2026-12-01",
-   "label": "Blender Advent Calendar: un add-on con descuento o regalo cada día (1–25 dic)"
-  },
-  {
-   "date": "2026-12-03",
-   "label": "ANIMASIVO: nueve cortos mexicanos de animación en sedes de la CDMX (3–18 dic)"
-  },
-  {
-   "date": "2026-12-03",
-   "label": "Festival del Nuevo Cine Latinoamericano de La Habana (3–13 dic)"
-  },
-  {
-   "date": "2026-12-04",
-   "label": "Marvel Rivals × ATEEZ: sale la canción «Doomsday»"
-  },
-  {
-   "date": "2026-12-04",
-   "label": "Nominaciones de los Critics Choice Awards"
-  },
-  {
-   "date": "2026-12-05",
-   "label": "Chelsea vs Liverpool, 6:30 h (Premier, J14)"
-  },
-  {
    "date": "2026-12-05",
    "label": "Cruz Azul vs Toluca, 21:00 h (Liga MX, semifinal vuelta; Toluca gana 2–1 el global)"
+  },
+  {
+   "date": "2026-12-05",
+   "label": "Chelsea vs Liverpool, 6:30 h (Premier, J14, Stamford Bridge)"
   },
   {
    "date": "2026-12-06",
@@ -100,6 +71,10 @@
    "label": "World VFX Day: 15 horas gratis en YouTube desde Dublín"
   },
   {
+   "date": "2026-12-08",
+   "label": "LAGS Awards 2026: premios del Latin American Games Showcase, 18:00 h (cuatro juegos con presencia mexicana)"
+  },
+  {
    "date": "2026-12-09",
    "label": "Cierra la votación del público de The Game Awards, 20:00 h"
   },
@@ -112,6 +87,10 @@
    "label": "Toluca vs Palmeiras, Copa Intercontinental en Doha"
   },
   {
+   "date": "2026-12-09",
+   "label": "Women-Led Games Showcase: The Game Awards Edition"
+  },
+  {
    "date": "2026-12-10",
    "label": "The Game Awards 2026, Peacock Theater, Los Ángeles"
   },
@@ -121,8 +100,12 @@
   },
   {
    "date": "2026-12-10",
-   "label": "Final de ida de la Liga MX (se movería al 23–27 dic si llega Toluca)",
+   "label": "Final de ida de la Liga MX si avanza Cruz Azul (con Toluca se iría al 17 o al 23–24 dic)",
    "approx": true
+  },
+  {
+   "date": "2026-12-10",
+   "label": "The Game Awards revela «SOUL», la tecnología misteriosa de Keighley"
   },
   {
    "date": "2026-12-11",
@@ -145,6 +128,10 @@
    "label": "Entran en vigor los términos de Etsy sobre entrenamiento de IA"
   },
   {
+   "date": "2026-12-16",
+   "label": "Genshin Impact 7.3"
+  },
+  {
    "date": "2026-12-17",
    "label": "Rebajas de invierno de Steam y votación final de los Steam Awards"
   },
@@ -165,6 +152,19 @@
    "label": "Estreno de «Ray Gunn», de Brad Bird, en Netflix"
   },
   {
+   "date": "2026-12-31",
+   "label": "Godot 4.8 estable (va en RC 2)",
+   "approx": true
+  },
+  {
+   "date": "2027-01-03",
+   "label": "Gala de los Critics Choice Awards, Santa Mónica"
+  },
+  {
+   "date": "2027-01-10",
+   "label": "Gala de los Globos de Oro"
+  },
+  {
    "date": "2027-01-20",
    "label": "Iron Man Direct: gameplay completo de Marvel's Iron Man"
   },
@@ -172,6 +172,10 @@
    "date": "2027-01-20",
    "label": "Nominaciones a los Annie Awards",
    "approx": true
+  },
+  {
+   "date": "2027-01-21",
+   "label": "Broken Sword: The Smoking Mirror – Reforged y Panzer Dragoon II Zwei: Remake"
   },
   {
    "date": "2027-02-01",
@@ -203,6 +207,256 @@
   }
  ],
  "editions": [
+  {
+   "id": "2026-12-05",
+   "label": "Sábado 5 dic 2026",
+   "summary": "Hoy Liverpool visita al Chelsea (6:30 h) sin Gakpo, Gravenberch ni Ekitike, y en la noche Cruz Azul recibe a Toluca (21:00 h) obligado a remontar el 1–2; Rayados confía en recuperar a Cuypers y Rossi para el domingo en el Akron. El Bologna le quitó el invicto a la Roma (1–0) y Alavés y Espanyol empataron 2–2. Keighley anunció «SOUL», una tecnología misteriosa para The Game Awards, y Godot recibió de W4 Games las herramientas para llevar juegos a consolas. «Wildwood» lidera la animación en los Critics Choice y Google Labs lanzó Pillowfort, un creador de juegos con IA disponible en México.",
+   "items": [
+    {
+     "topic": "gaming",
+     "date": "2026-12-04",
+     "tag": "The Game Awards",
+     "lead": true,
+     "title": "Keighley anuncia «SOUL», una tecnología misteriosa que se revelará en The Game Awards",
+     "summary": "Geoff Keighley publicó un teaser de una sola palabra, «SOUL», y prometió que en la gala del 10 de diciembre se mostrará una tecnología que podría cambiar el futuro de quien la vea. No dijo qué es ni qué empresa está detrás; en redes se especula con IA o con hardware de una compañía grande, pero nada está confirmado.",
+     "sources": [
+      {
+       "name": "MP1st",
+       "url": "https://mp1st.com/news/the-game-awards-2026-will-reveal-a-new-technology-that-could-literally-change-your-future"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-04",
+     "tag": "Anuncio",
+     "title": "AdHoc Studio confirma la temporada 2 de Dispatch",
+     "summary": "En el evento por el primer aniversario, en Los Ángeles, el estudio anunció la segunda temporada de su aventura de superhéroes con un teaser de la portada de un guion. Las decisiones de la primera temporada pesarán en la nueva y Aaron Paul vuelve como Robert Robertson III. Aún no hay plataformas ni fecha.",
+     "sources": [
+      {
+       "name": "MP1st",
+       "url": "https://mp1st.com/news/dispatch-season-2-is-officially-in-development"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-03",
+     "tag": "Indies",
+     "title": "El Devolver Direct de diciembre presenta seis juegos nuevos",
+     "summary": "Devolver Digital mostró seis títulos en su transmisión «Volvy's Game Factory»: North Shore (aventura sobrenatural de patinaje sobre hielo), INARI: The Seven Daughters, Huedini, Snailshock, Apomo District (un soulslike acogedor con aire Ghibli) y Basalt: The Cursed Vein. Casi ninguno tiene fecha todavía.",
+     "sources": [
+      {
+       "name": "Gematsu (Devolver Direct 2026)",
+       "url": "https://www.gematsu.com/tag/devolver-direct-2026"
+      },
+      {
+       "name": "Gematsu (North Shore)",
+       "url": "https://www.gematsu.com/2026/12/supernatural-ice-skating-adventure-game-north-shore-to-be-published-by-devolver-digital"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-03",
+     "tag": "Remaster",
+     "title": "Nightdive remasteriza Alien Trilogy para consolas y PC en 2027",
+     "summary": "Atari y Nightdive anunciaron Alien Trilogy: Definitive Edition, versión renovada del shooter de 1996 hecha con el motor KEX. Saldrá en PS5, Xbox Series, Switch 2, generación anterior y PC, con gráficos que se pueden alternar con los originales, guardado moderno y sus 30 niveles repartidos en tres campañas.",
+     "sources": [
+      {
+       "name": "Gematsu",
+       "url": "https://www.gematsu.com/2026/12/alien-trilogy-definitive-edition-announced-for-ps5-xbox-series-switch-2-ps4-xbox-one-switch-and-pc"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-04",
+     "tag": "Godot",
+     "lead": true,
+     "title": "W4 Games dona a la Fundación Godot su tecnología para llevar juegos a consolas",
+     "summary": "La Fundación Godot recibió de W4 Games el código, herramientas e infraestructura para portar juegos a consolas, con soporte esperado pronto para PS5 y Xbox Series y trabajo en curso para Switch. Las plantillas de exportación serán gratuitas bajo licencia MIT para quien tenga licencia de cada fabricante, con despliegue durante 2027. El mismo día salió Godot 4.8 RC 2.",
+     "sources": [
+      {
+       "name": "Godot Engine (blog)",
+       "url": "https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games/"
+      },
+      {
+       "name": "Godot 4.8 RC 2",
+       "url": "https://godotengine.org/article/release-candidate-godot-4-8-rc-2/"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-03",
+     "tag": "Industria",
+     "title": "El 83 % de lo lanzado en Steam en noviembre no pasó de 10 jugadores simultáneos",
+     "summary": "Un análisis de Alinea Analytics encontró que de 11,127 juegos, demos y DLC publicados en Steam en noviembre, solo 1,925 superaron 10 jugadores al mismo tiempo. En 2026 la tienda ya suma más de 74,000 lanzamientos y más del 41 % declara usar IA; el reporte aclara que la métrica no mide ventas.",
+     "sources": [
+      {
+       "name": "80 Level",
+       "url": "https://80.lv/articles/steam-discoverability-crisis-over-80-of-new-releases-never-pass-10-concurrent-players"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-03",
+     "tag": "Houdini",
+     "title": "HydroFX 2.0 lleva simulación de agua en GPU a Houdini",
+     "summary": "La nueva versión de este simulador FLIP calcula solo donde hay agua, lo que según su autor la hace hasta el doble de rápida que la 1.5 y con menos VRAM. Trae un nodo SOP para Houdini 20.5, 21 y 22, resultados repetibles y exportación a USD, Alembic y OpenVDB; es gratis para licencias activas.",
+     "sources": [
+      {
+       "name": "80 Level",
+       "url": "https://80.lv/articles/this-gpu-powered-water-solver-comes-to-houdini"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-03",
+     "tag": "Unity",
+     "title": "Octoputs: un kit de movimiento y arrastrar y soltar para Unity 6",
+     "summary": "El creador de Grabbit lanzó en la Asset Store un kit que convierte el arrastrar y soltar en un sistema de movimiento con más de 40 modificadores ajustables desde el Inspector. Funciona en 2D y 3D con mouse, pantalla táctil y XR, e incluye el código C# y 15 escenas de ejemplo.",
+     "sources": [
+      {
+       "name": "80 Level",
+       "url": "https://80.lv/articles/octoputs-modular-movement-drag-and-drop-toolkit-for-unity"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-04",
+     "tag": "Premios",
+     "lead": true,
+     "title": "Critics Choice: «Wildwood» encabeza la animación con cuatro nominaciones",
+     "summary": "La película de LAIKA compite en película animada, efectos visuales, fotografía y diseño de producción; «Coyote vs. Acme» suma tres. En animada también están «Hoppers», «Ray Gunn», «Tangles» y «Toy Story 5». La gala será el 3 de enero en Santa Mónica, conducida por Janelle James.",
+     "sources": [
+      {
+       "name": "Cartoon Brew",
+       "url": "https://www.cartoonbrew.com/awards/critics-choice-awards-2027-animation-nominations-270136.html"
+      },
+      {
+       "name": "Animation Magazine",
+       "url": "https://www.animationmagazine.net/2026/12/critics-choice-awards-nominations-announced-wildwood-gets-four-nods/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-04",
+     "tag": "Estreno",
+     "title": "«Ray Gunn», de Brad Bird, llega a cines con buenas críticas",
+     "summary": "La cinta de ciencia ficción noir de Netflix y Skydance Animation se estrenó en salas selectas de EE. UU. y Reino Unido para calificar al Óscar, y llega a Netflix el 18 de diciembre. Tiene 90 % en Rotten Tomatoes y 74 en Metacritic, aunque parte de la crítica la pone por debajo de lo mejor de Bird.",
+     "sources": [
+      {
+       "name": "Animation Magazine",
+       "url": "https://www.animationmagazine.net/2026/12/ray-gunn-reviews-promise-a-rosy-future-for-brad-birds-animated-sci-fi-story/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-03",
+     "tag": "Series",
+     "title": "El creador de «Bob's Burgers» prepara una comedia de cangrejos gigantes para Hulu",
+     "summary": "Loren Bouchard escribe y produce con 20th Television Animation una serie sin título sobre un padre y sus cuatro hijas que vuelven a su casa de verano en Cape Cod, donde un derrame químico desata cangrejos monstruosos. En el reparto de voces están Glenn Close, Ebon Moss-Bachrach, Abbi Jacobson y Kristen Schaal.",
+     "sources": [
+      {
+       "name": "Animation Magazine",
+       "url": "https://www.animationmagazine.net/2026/12/bobs-burgers-creator-loren-bouchard-sets-up-animated-kaiju-comedy-at-hulu/"
+      }
+     ]
+    },
+    {
+     "topic": "ux",
+     "date": "2026-12-03",
+     "tag": "IA en diseño",
+     "lead": true,
+     "title": "Automattic compra Miles, un agente de diseño con IA para WordPress",
+     "summary": "Miles, creado por Andy Peatling, parte de un texto, un sitio o un documento para generar un brief, proponer tono, imágenes y layouts, y exportarlo como tema de bloques de WordPress. No se revelaron los términos; la compra llega en plena reorganización de Automattic, con salidas de directivos y despidos.",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
+      }
+     ]
+    },
+    {
+     "topic": "ux",
+     "date": "2026-12-03",
+     "tag": "Premios",
+     "title": "App Store Awards 2026: gana una cámara que evita la IA y una app de prototipado",
+     "summary": "Apple eligió Camera, de Not Boring, como app del año en iPhone: imita una cámara antigua con ruedas, botones y respuesta háptica, y entrega fotos sin procesamiento de IA. En iPad ganó Mockup, una app de bocetos y prototipos, y en Mac, Things 3. Buenos ejemplos de interfaces táctiles con personalidad.",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/"
+      }
+     ]
+    },
+    {
+     "topic": "ux",
+     "date": "2026-12-03",
+     "tag": "Framer",
+     "title": "Framer añade carruseles nativos al lienzo",
+     "summary": "El nuevo Carousel Effect convierte cualquier Stack en carrusel o slideshow, con paginación automática, ajuste de posición y gestos de arrastre. Se activa desde Effects o pidiéndolo al agente de Framer, y permite diseñar controles propios con variables para el estado activo.",
+     "sources": [
+      {
+       "name": "Framer Updates",
+       "url": "https://www.framer.com/updates/carousel-effect"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-03",
+     "tag": "Herramienta creativa",
+     "lead": true,
+     "mx": true,
+     "title": "Google Labs lanza Pillowfort, para crear videojuegos con IA, y está disponible en México",
+     "summary": "Esta app web experimental basada en Gemini 4 arma juegos 2D y 3D a partir de un texto o de arte propio, preguntando por mecánicas y estilo visual. Los colaboradores pueden comentar y dibujar sobre el juego para pedir cambios, y el resultado se comparte por enlace, se remezcla o se exporta en zip. Es para mayores de 18 años en siete países, entre ellos México; útil para clases de diseño de juegos.",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-03",
+     "tag": "Imagen",
+     "title": "FLUX 3.1 Image genera y edita imágenes en unos 3 segundos",
+     "summary": "Black Forest Labs presentó un modelo que produce imágenes de 1 MP en unos tres segundos y llega hasta 4K. Destaca en la edición con varias referencias y máscaras sin perder la consistencia de los sujetos; está en Image Studio y por API desde 0.015 dólares por imagen, sin pesos abiertos.",
+     "sources": [
+      {
+       "name": "Black Forest Labs",
+       "url": "https://bfl.ai/blog/flux-3-1"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-03",
+     "tag": "Productividad",
+     "title": "MAI-Transcribe-2.5, de Microsoft, transcribe una hora de audio en segundos",
+     "summary": "El nuevo modelo de voz a texto procesa una hora de audio en menos de seis segundos, maneja 65 idiomas con detección automática, separa hablantes y acepta hasta 10,000 términos personalizados. Se ofrece en Azure y en servicios como OpenRouter y Vercel a 0.10 dólares por hora como promoción hasta el 31 de diciembre.",
+     "sources": [
+      {
+       "name": "Vercel Changelog",
+       "url": "https://vercel.com/changelog/mai-transcribe-2-5-now-available-on-ai-gateway"
+      },
+      {
+       "name": "ExplainX",
+       "url": "https://explainx.ai/blog/microsoft-mai-transcribe-2-5-speech-api-december-2026"
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-04",
    "label": "Viernes 4 dic 2026",
@@ -2611,353 +2865,10 @@
      ]
     }
    ]
-  },
-  {
-   "id": "2026-11-17",
-   "label": "Edición 1 · 17 nov 2026",
-   "summary": "Semana dominada por los videojuegos: hoy se anunciaron los nominados de The Game Awards y GTA VI, que sale este jueves, entró a Juego del Año sin haber salido aún. En herramientas, Blender 5.3 ya está disponible, Epic dio más detalles de Unreal Engine 6 y Figma abrió la beta de transformaciones 3D. En animación, el debate sobre la IA generativa sigue creciendo: un festival importante la prohibió para 2027.",
-   "items": [
-    {
-     "topic": "gaming",
-     "date": "2026-11-17",
-     "tag": "Game Awards",
-     "title": "Nominados de The Game Awards 2026: GTA VI encabeza con 8 nominaciones",
-     "summary": "Los seis candidatos a Juego del Año son 007 First Light, Control Resonant, GTA VI, Phantom Blade Zero, Resident Evil Requiem y The Legend of Zelda: Ocarina of Time. GTA VI suma ocho nominaciones, entre ellas dirección, narrativa y actuación, aunque todavía no sale. La ceremonia es el 10 de diciembre en Los Ángeles y la votación del público ya está abierta.",
-     "sources": [
-      {
-       "name": "Variety",
-       "url": "https://variety.com/2026/gaming/news/game-awards-nominations-2026-list-1236949480/"
-      },
-      {
-       "name": "Push Square",
-       "url": "https://www.pushsquare.com/news/2026/11/the-game-awards-2026-nominees-revealed-gta-6-up-for-8-awards"
-      },
-      {
-       "name": "Shacknews (cómo votar)",
-       "url": "https://www.shacknews.com/article/151379/the-game-awards-2026-nominees-voting"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-11-17",
-     "tag": "Lanzamiento",
-     "title": "GTA VI sale este jueves 19 de noviembre",
-     "summary": "Llega a PS5 y Xbox Series X|S con desbloqueo a medianoche según la zona horaria. Precio de 79.99 USD y descarga anticipada de 212 GB abierta desde el 10 de noviembre. Es el primer GTA nuevo desde 2013 y medios como CNN lo tratan como el mayor evento de entretenimiento del año.",
-     "sources": [
-      {
-       "name": "ABC News",
-       "url": "https://abcnews.com/GMA/Culture/grand-theft-auto-vi-pre-order/story?id=134216152"
-      },
-      {
-       "name": "Yahoo Tech",
-       "url": "https://tech.yahoo.com/gaming/articles/gta-6-almost-important-details-161923020.html"
-      },
-      {
-       "name": "CNN",
-       "url": "https://www.cnn.com/2026/11/16/media/grand-theft-auto-gta-vi-entertainment-media"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-11-05",
-     "tag": "Calendario",
-     "title": "Un cierre de año casi vacío para darle espacio a GTA",
-     "summary": "Las grandes editoras movieron sus juegos fuera del último trimestre. En noviembre solo destacan lanzamientos menores, como Godzilla: Destroy All Monsters Melee Remastered (3 nov) y la nueva versión de Zelda: Ocarina of Time exclusiva de Switch 2 (5 nov), que también compite por Juego del Año.",
-     "sources": [
-      {
-       "name": "GTA Boom",
-       "url": "https://www.gtaboom.com/every-game-releasing-against-gta-6-in-november-2026"
-      },
-      {
-       "name": "Playday",
-       "url": "https://playday.one/2026/10/28/the-biggest-games-to-play-this-november-2026/"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-11-11",
-     "tag": "Blender",
-     "title": "Blender 5.3 ya está disponible",
-     "summary": "La nueva versión agrega soporte para Gaussian Splats, mejoras en la exportación glTF y herramientas de loops para modelado. Vale la pena probar los splats si trabajas con escaneos o fotogrametría.",
-     "sources": [
-      {
-       "name": "GameFromScratch",
-       "url": "https://gamefromscratch.com/"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-11-03",
-     "tag": "Unreal",
-     "title": "Unreal Engine 6 apuesta todo por Verse",
-     "summary": "Tim Sweeney presentó en Unreal Fest Tokyo una transición centrada en Verse y un nuevo framework de gameplay, con cambios a Blueprints y Actors. El acceso anticipado se reporta para finales de 2027. Además se reportó una vista previa de UE 5.9 el 10 de noviembre, aunque sin confirmación oficial de Epic todavía.",
-     "sources": [
-      {
-       "name": "Shattered",
-       "url": "https://shattered.io/unreal-engine-6-unity-market-share-2026/"
-      },
-      {
-       "name": "GameFromScratch",
-       "url": "https://gamefromscratch.com/"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-11-05",
-     "tag": "Unity",
-     "title": "Unity tiene su mejor tercer trimestre y prepara Unity 7",
-     "summary": "Unity reportó su primer trimestre con utilidad (GAAP) desde que salió a bolsa. En Unite Seoul mostró un juego de Unity corriendo dentro de Unreal y anunció la vista previa de Unity 7 para diciembre. En la encuesta de GDC 2026, Unreal ya es el motor principal del 42% de los desarrolladores contra 30% de Unity.",
-     "sources": [
-      {
-       "name": "Shattered (resultados)",
-       "url": "https://shattered.io/unreal-engine-vs-unity-vs-godot/"
-      },
-      {
-       "name": "Shattered (Unity 7)",
-       "url": "https://shattered.io/unity-7-reveal-runs-inside-unreal-engine-2026/"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-11-03",
-     "tag": "IA + motores",
-     "title": "Moonshot AI lanza agentes que editan proyectos de Unity, Unreal y Blender",
-     "summary": "La suite de Kimi conecta sus modelos K3.1 con plugins para los tres programas: el agente puede revisar la jerarquía de la escena, modificar archivos del proyecto y generar prototipos y assets.",
-     "sources": [
-      {
-       "name": "AI Understanding",
-       "url": "https://aiunderstanding.org/news/moonshot-ai-launches-game-development-suite-for-unity-and-unreal"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-11-17",
-     "tag": "Gratis",
-     "title": "Segunda ronda de assets gratis de noviembre en Fab",
-     "summary": "Tres assets de Unreal gratis por tiempo limitado, más regalos para Unity y paquetes de Kenney. Útil para tu zona de pruebas de mecánicas.",
-     "sources": [
-      {
-       "name": "GameFromScratch",
-       "url": "https://gamefromscratch.com/november-free-gamedev-assets-round-up-2/"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-11-13",
-     "tag": "IA y festivales",
-     "title": "Manchester Animation Festival prohíbe películas hechas con IA generativa",
-     "summary": "A partir de la convocatoria 2027 no aceptará cortos ni largos hechos con IA generativa. En su edición 2026, el premio a mejor largometraje fue para In Waves, de Phuong Mai Nguyen.",
-     "sources": [
-      {
-       "name": "Pirates & Princesses (vía Cartoon Brew)",
-       "url": "https://piratesandprincesses.net/manchester-animation-festival-bans-genai-films-crowns-in-waves"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-11-15",
-     "tag": "Premios",
-     "title": "Iron Boy e In Waves, entre los nominados de los European Film Awards",
-     "summary": "La Academia de Cine Europeo anunció cinco nominados a mejor película animada. Iron Boy, ganadora en Cannes y Annecy, también acaba de recibir tráiler y fecha de estreno en Estados Unidos.",
-     "sources": [
-      {
-       "name": "Pirates & Princesses",
-       "url": "https://piratesandprincesses.net/iron-boy-and-in-waves-lead-european-film-awards-animation-picks"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-11-10",
-     "tag": "Industria",
-     "title": "Disney y Skydance meten más IA en sus procesos",
-     "summary": "Disney se asoció con Adobe en herramientas que convierten bocetos en arte conceptual terminado, y Skydance apuesta por la IA para reducir costos tras su deuda. Cartoon Brew reporta además que Netflix usó flujos con IA generativa en casi 300 títulos en el primer semestre.",
-     "sources": [
-      {
-       "name": "Cartoon Brew (titulares)",
-       "url": "https://muckrack.com/media-outlet/cartoonbrew"
-      },
-      {
-       "name": "Cartoon Brew (newsletter)",
-       "url": "https://www.cartoonbrew.com/newsletter/mexican-animation-crisis-netflixs-ai-surge-avatars-two-token-theaters-264637.html"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-11-14",
-     "tag": "Latinoamérica",
-     "mx": true,
-     "title": "Copia hecha con IA de El Empleo se vuelve viral",
-     "summary": "Una cuenta de Instagram publicó una versión generada con IA del famoso corto argentino de 2008 y se hizo viral sin dar crédito al autor original. Buen caso para discutir autoría y ética en clase.",
-     "sources": [
-      {
-       "name": "Daily Cartoonist (vía Cartoon Brew)",
-       "url": "https://dailycartoonist.com/index.php/2026/11/14/they-call-me-the-wanderer"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-11-06",
-     "tag": "Estrenos",
-     "title": "Noviembre en cines: The Cat in the Hat y Hexed",
-     "summary": "The Cat in the Hat (Warner Bros. con DNEG Animation) se estrenó el 6 de noviembre. Hexed, la película original de Walt Disney Animation sobre un adolescente con poderes, llega el 25 de noviembre.",
-     "sources": [
-      {
-       "name": "Cartoon Brew (calendario 2026)",
-       "url": "https://www.cartoonbrew.com/feature-film/animated-feature-release-calendar-2026-257835.html"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-07-10",
-     "tag": "Contexto México",
-     "mx": true,
-     "title": "Panorama de la animación mexicana tras el cierre de Ánima Estudios",
-     "summary": "Ánima Estudios (Las Leyendas, Legend Quest) cerró su operación en CDMX en julio entre adeudos a artistas. En paralelo, el nuevo estímulo fiscal EFICA da hasta 30% de crédito a producciones animadas en México. Contexto útil para los alumnos de LAED.",
-     "sources": [
-      {
-       "name": "Cartoon Brew",
-       "url": "https://www.cartoonbrew.com/studios/anima-estudios-shuts-down-mexico-264574.html"
-      },
-      {
-       "name": "Vitrina",
-       "url": "https://vitrina.ai/blog/top-animation-companies-mexico/"
-      }
-     ]
-    },
-    {
-     "topic": "ux",
-     "date": "2026-11-12",
-     "tag": "Figma",
-     "title": "Figma abre la beta de transformaciones 3D",
-     "summary": "Ya se pueden rotar capas en el espacio con profundidad y perspectiva, compatibles con CSS. Está en todos los planes, incluido el gratuito. Figma mostró cómo su equipo de marca lo combinó con shaders y motion para un video de lanzamiento.",
-     "sources": [
-      {
-       "name": "Tutkit",
-       "url": "https://www.tutkit.com/en/news/1075-figma-lets-you-rotate-layers-in-space-3d-transform-in-open-beta"
-      },
-      {
-       "name": "Figma Blog",
-       "url": "https://www.figma.com/blog/"
-      }
-     ]
-    },
-    {
-     "topic": "ux",
-     "date": "2026-11-11",
-     "tag": "Motion",
-     "title": "Figma Motion suma resortes con física y exportación Lottie",
-     "summary": "La herramienta de animación de Figma agrega curvas tipo resorte basadas en física, estilos de animación reutilizables y vistas previas de exportación a Lottie.",
-     "sources": [
-      {
-       "name": "Releasebot",
-       "url": "https://releasebot.io/updates/figma"
-      }
-     ]
-    },
-    {
-     "topic": "ux",
-     "date": "2026-11-09",
-     "tag": "IA en diseño",
-     "title": "El agente de Figma se conecta a Google Drive y mejora sus vectores",
-     "summary": "El agente y Figma Make ya pueden leer archivos de Google Drive en todos los planes, y genera mejores ilustraciones e íconos vectoriales. Figma publicó una guía con seis usos prácticos del agente.",
-     "sources": [
-      {
-       "name": "Releases.sh",
-       "url": "https://releases.sh/figma"
-      },
-      {
-       "name": "Figma Blog",
-       "url": "https://www.figma.com/blog/"
-      }
-     ]
-    },
-    {
-     "topic": "ux",
-     "date": "2026-11-04",
-     "tag": "Negocio",
-     "title": "Figma crece 43% y sube su pronóstico anual",
-     "summary": "En el tercer trimestre facturó 391.4 millones de dólares y elevó su previsión para el año a cerca de 1,500 millones, impulsada por la adopción de sus funciones de IA.",
-     "sources": [
-      {
-       "name": "Figma Investors",
-       "url": "https://investor.figma.com/news-events/news/news-details/2026/Figma-Announces-Third-Quarter-2026-Financial-Results/default.aspx"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-11-10",
-     "tag": "Modelos",
-     "title": "Semana de modelos nuevos: Claude Fable 5.2, Gemini 4 Carbon y Muse Ember",
-     "summary": "Anthropic, Google y Meta lanzaron modelos en cuatro días. Gemini 4 Carbon es el más capaz de Google hasta ahora y Gemini 4 Hydrogen apunta a tareas rápidas de código y agentes.",
-     "sources": [
-      {
-       "name": "Nolowiz",
-       "url": "https://nolowiz.com/top-ai-news-of-the-week-november-8-november-15-2026/"
-      },
-      {
-       "name": "Writingmate",
-       "url": "https://writingmate.ai/blog/ai-news-week-of-2026-11-16"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-11-05",
-     "tag": "Para clase",
-     "title": "Google Vids genera video con un modelo nuevo y Gemini convierte dibujos en apps",
-     "summary": "Google Vids ahora usa Omni 1.2 Flash para crear video, y Gemini puede convertir un dibujo rápido en una app funcional. Ambas son buenas demos para Herramientas Digitales.",
-     "sources": [
-      {
-       "name": "IT Cares",
-       "url": "https://itcares.ca/en/blog/ai-news-this-week-november-2026-for-regular-people.html"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-11-10",
-     "tag": "Adobe",
-     "title": "Herramientas de Adobe llegarán a Drive, Gmail y Gemini",
-     "summary": "Google y Adobe anunciaron integraciones de las herramientas creativas de Adobe dentro de los productos de Google. La mayoría están marcadas como “próximamente”.",
-     "sources": [
-      {
-       "name": "IT Cares",
-       "url": "https://itcares.ca/en/blog/ai-news-this-week-november-2026-for-regular-people.html"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-11-13",
-     "tag": "Agentes",
-     "title": "ChatGPT Wallet y Claude en Google Meet",
-     "summary": "OpenAI lanzó una cartera para que sus agentes paguen sin ver los números de tarjeta reales. Anthropic abrió la beta de Claude Meetings, donde Claude entra a Google Meet como participante visible.",
-     "sources": [
-      {
-       "name": "note.com (resumen semanal)",
-       "url": "https://note.com/masahiko_studio/n/nd05750f7c299?hl=en"
-      }
-     ]
-    }
-   ]
   }
  ],
  "sports": {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "intro": "Tabla general y resultados de cada liga. Los resultados se acumulan cada noche y las ligas siguen de una temporada a la siguiente (la Liga MX pasa del Apertura al Clausura). Las jornadas anteriores al 3 de noviembre no están cargadas.",
   "leagues": [
    {
@@ -2974,7 +2885,7 @@
       "label": "Liguilla (cuartos de final)"
      }
     ],
-    "note": "Semifinales: Toluca (5.º) vs Cruz Azul (2.º) y Monterrey (6.º) vs Chivas (1.º); el mejor ubicado avanza si hay empate global. Toluca le ganó 2–1 al campeón Cruz Azul en el Nemesio Díez con goles de Paulinho y Nicolás Castro; Ibáñez descontó en el descuento y la Máquina avanza si gana por un gol el sábado. En el BBVA, Rayados y Chivas empataron 0–0; con el global igualado avanza Chivas por ser líder, así que Monterrey necesita ganar en el Akron. Un primer grupo de jugadores de Toluca ya viajó a Doha para la Copa Intercontinental. Las columnas con guion son datos que las fuentes no publicaron.",
+    "note": "Semifinales: Toluca (5.º) vs Cruz Azul (2.º) y Monterrey (6.º) vs Chivas (1.º); el mejor ubicado avanza si hay empate global. Toluca le ganó 2–1 al campeón Cruz Azul en el Nemesio Díez con goles de Paulinho y Nicolás Castro; Ibáñez descontó en el descuento y la Máquina avanza si gana por un gol el sábado. En el BBVA, Rayados y Chivas empataron 0–0; con el global igualado avanza Chivas por ser líder, así que Monterrey necesita ganar en el Akron. Ya hay árbitros para la vuelta: Luis Enrique Santander en Cruz Azul–Toluca y Fernando Hernández en Chivas–Rayados. Las columnas con guion son datos que las fuentes no publicaron.",
     "standings": [
      {
       "pos": 1,
@@ -3392,7 +3303,7 @@
       }
      ]
     },
-    "extra": "Semifinales: ida el 2 y 3 de dic, vuelta el 5 y 6 de dic. Final programada para el jueves 10 y domingo 13 de dic; si llega Toluca se movería al 24 y 27 de dic porque jugará la Copa Intercontinental en Catar (9–16 dic).",
+    "extra": "Semifinales: ida el 2 y 3 de dic, vuelta el 5 y 6 de dic. Fechas de la final aún sin confirmar: jueves 10 y domingo 13 de dic si avanza Cruz Azul; 17 y 20 de dic si Toluca avanza y cae ante Palmeiras el 9; y 23–24 y 26–27 de dic si Toluca llega a la final de la Copa Intercontinental en Catar.",
     "sources": [
      {
       "name": "Infobae (Toluca 2–1 Cruz Azul)",
@@ -3421,6 +3332,18 @@
      {
       "name": "El Heraldo de México (Rayados 0–0 Chivas)",
       "url": "https://heraldodemexico.com.mx/deportes/2026/12/3/rayados-y-chivas-empatan-y-dejan-abierta-la-semifinal-cuando-es-la-vuelta-2927575.html"
+     },
+     {
+      "name": "TV Azteca (árbitros de la vuelta)",
+      "url": "https://www.tvazteca.com/aztecadeportes/oficial-el-cuerpo-arbitral-designado-para-los-partidos-de-vuelta-de-la-liguilla-del-apertura-2026-de-la-liga-mx/"
+     },
+     {
+      "name": "El Porvenir (Cuypers y Rossi)",
+      "url": "https://elporvenir.mx/deportes/recuperaria-rayados-a-cuypers-y-rossi-para-la-semifinal-de-vuelta/1050596"
+     },
+     {
+      "name": "Infobae (escenarios de la final)",
+      "url": "https://www.infobae.com/mexico/deportes/2026/12/04/la-final-del-apertura-2026-puede-cambiar-de-fecha-conoce-los-tres-escenarios-que-podrian-modificar-el-calendario-de-la-liga-mx/"
      }
     ]
    },
@@ -4012,6 +3935,14 @@
      {
       "name": "Sports Mole (bajas de Liverpool)",
       "url": "https://www.sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/will-gravenberch-make-it-liverpool-injury-suspension-list-vs-chelsea_610373.html"
+     },
+     {
+      "name": "LFC Click (Gakpo, Gravenberch y Kerkez)",
+      "url": "https://lfcclick.com/gakpo-gravenberch-and-kerkez-fitness-update/"
+     },
+     {
+      "name": "The False 9 (Gakpo)",
+      "url": "https://thefalse9.com/2026/12/cody-gakpo-injury-update-miss-chelsea-5-december.html"
      }
     ],
     "note": "Jornada 13 completa: Tottenham y Fulham empataron 1–1 el jueves (Muniz adelantó al Fulham y Bergvall igualó saliendo de la banca); los Spurs suben al 8.º y el Fulham queda 16.º, tres puntos arriba del descenso. Liverpool, tercero con 25, abre la Jornada 14 el sábado en Stamford Bridge. Arsenal lidera con 30 y el City es segundo con 26. Tabla calculada a partir de los resultados."
@@ -4102,20 +4033,20 @@
      },
      {
       "pos": 8,
+      "team": "Alavés",
+      "pj": 15,
+      "g": 5,
+      "e": 5,
+      "p": 5,
+      "pts": 20
+     },
+     {
+      "pos": 9,
       "team": "Athletic Club",
       "pj": 13,
       "g": 5,
       "e": 4,
       "p": 4,
-      "pts": 19
-     },
-     {
-      "pos": 9,
-      "team": "Alavés",
-      "pj": 14,
-      "g": 5,
-      "e": 4,
-      "p": 5,
       "pts": 19
      },
      {
@@ -4130,11 +4061,11 @@
      {
       "pos": 11,
       "team": "Espanyol",
-      "pj": 14,
+      "pj": 15,
       "g": 4,
-      "e": 4,
+      "e": 5,
       "p": 6,
-      "pts": 16
+      "pts": 17
      },
      {
       "pos": 12,
@@ -4219,6 +4150,20 @@
      }
     ],
     "rounds": [
+     {
+      "label": "Jornada 15",
+      "dates": "4–7 dic",
+      "games": [
+       {
+        "date": "2026-12-04",
+        "home": "Alavés",
+        "hs": 2,
+        "away": "Espanyol",
+        "as": 2,
+        "note": "Boyé (pen.) y Toni Martínez (pen. 90+'); Riedel y Roberto Fernández; El Hilali expulsado"
+       }
+      ]
+     },
      {
       "label": "Jornada 14",
       "dates": "27–30 nov",
@@ -4455,14 +4400,8 @@
     ],
     "next": {
      "label": "Jornada 15",
-     "dates": "4–7 dic",
+     "dates": "5–7 dic",
      "games": [
-      {
-       "date": "2026-12-04",
-       "time": "14:00",
-       "home": "Alavés",
-       "away": "Espanyol"
-      },
       {
        "date": "2026-12-05",
        "time": "7:00",
@@ -4539,9 +4478,17 @@
      {
       "name": "La Grada (crónica y clasificación J14)",
       "url": "https://lagrada.org/laliga-26-27-jornada-14-resultados-clasificacion-cronica-resumen-partidos-espanyol-getafe-lunes/"
+     },
+     {
+      "name": "El Gol Digital (Alavés 2–2 Espanyol)",
+      "url": "https://www.elgoldigital.com/futbol/alaves/alaves-espanyol-resultado-cronica-toni-martinez-jornada-15"
+     },
+     {
+      "name": "Gidstats (Alavés–Espanyol)",
+      "url": "https://gidstats.com/es/futbol/la-liga/2026-12-04-1570473-alaves-espanyol/"
      }
     ],
-    "note": "Jornada 14 completa: Espanyol y Getafe empataron 0–0 el lunes, con los porteros como figuras; el Espanyol sube al 11.º y el Getafe sigue 17.º. El Barcelona, que goleó 5–1 en Riazor, saca cinco puntos al Atlético y seis al Real Madrid, que cayó 2–1 ante el Alavés. Athletic y Rayo tienen un partido pendiente."
+    "note": "Jornada 15 en marcha: Alavés y Espanyol empataron 2–2 el viernes en Mendizorroza; Toni Martínez igualó de penal en el descuento y el VAR le anuló otro gol al final. El Barcelona (39) recibe al Celta el sábado; Athletic–Real Madrid y Atlético–Betis son el domingo. Athletic y Rayo tienen un partido pendiente."
    },
    {
     "id": "seriea",
@@ -4576,10 +4523,10 @@
      {
       "pos": 2,
       "team": "Roma",
-      "pj": 13,
+      "pj": 14,
       "g": 10,
       "e": 3,
-      "p": 0,
+      "p": 1,
       "pts": 33
      },
      {
@@ -4620,21 +4567,21 @@
      },
      {
       "pos": 7,
+      "team": "Bologna",
+      "pj": 14,
+      "g": 6,
+      "e": 4,
+      "p": 4,
+      "pts": 22
+     },
+     {
+      "pos": 8,
       "team": "Juventus",
       "pj": 13,
       "g": 6,
       "e": 3,
       "p": 4,
       "pts": 21
-     },
-     {
-      "pos": 8,
-      "team": "Bologna",
-      "pj": 13,
-      "g": 5,
-      "e": 4,
-      "p": 4,
-      "pts": 19
      },
      {
       "pos": 9,
@@ -4746,6 +4693,20 @@
      }
     ],
     "rounds": [
+     {
+      "label": "Jornada 14",
+      "dates": "4–7 dic",
+      "games": [
+       {
+        "date": "2026-12-04",
+        "home": "Bologna",
+        "hs": 1,
+        "away": "Roma",
+        "as": 0,
+        "note": "Pobega al 44'; Skorupski le atajó un penal a Malen"
+       }
+      ]
+     },
      {
       "label": "Jornada 13",
       "dates": "27–30 nov",
@@ -4984,14 +4945,8 @@
     ],
     "next": {
      "label": "Jornada 14",
-     "dates": "4–7 dic",
+     "dates": "5–7 dic",
      "games": [
-      {
-       "date": "2026-12-04",
-       "time": "13:45",
-       "home": "Bologna",
-       "away": "Roma"
-      },
       {
        "date": "2026-12-05",
        "time": "8:00",
@@ -5072,9 +5027,17 @@
      {
       "name": "Pianeta Milan (Cagliari 0–1 Milan)",
       "url": "https://www.pianetamilan.it/cronaca-live/cagliari-milan-di-serie-a-in-diretta-live-news/"
+     },
+     {
+      "name": "DAZN (Bologna 1–0 Roma)",
+      "url": "https://www.dazn.com/it-IT/news/calcio/highlights-bologna-roma-1-0-pobega-segna-e-skorupski-ferma-malen-rivedi-il-gol-su-dazn/11fgiz1gx0n4o138ndhuic06w9"
+     },
+     {
+      "name": "Adnkronos (Bologna–Roma)",
+      "url": "https://www.adnkronos.com/sport/diretta-bologna-roma-oggi-serie-a-risultato-live_79bw83b0OXWqprUhAWbtrI"
      }
     ],
-    "note": "Jornada 13 completa: el Milan ganó 1–0 en Cagliari con una vaselina de Rabiot y sube al cuarto lugar, y la Atalanta resistió 2–1 en Lecce, donde Kessié falló un penal. Arriba siguen Lazio (35), Roma (33) e Inter (32); el Como, quinto, se quedó a un punto de la zona de Champions tras golear 3–0 a la Juventus."
+    "note": "Jornada 14 en marcha: el Bologna le ganó 1–0 a la Roma con gol de Pobega y un penal atajado por Skorupski; es la primera derrota de la Roma de Gasperini en la liga y el Bologna sube al 7.º. El sábado el Inter (32) visita al Frosinone y el domingo la Lazio (35) recibe a la Atalanta."
    },
    {
     "id": "champions",
@@ -6770,6 +6733,10 @@
      {
       "name": "Yahoo Sports (reporte de lesiones de Dallas, 3 dic)",
       "url": "https://sports.yahoo.com/nfl/articles/cowboys-injuries-tyler-booker-limited-214347023.html"
+     },
+     {
+      "name": "Yahoo Sports (reporte de lesiones de Dallas, 4 dic)",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-injury-report-booker-possibly-221457483.html"
      }
     ]
    }
@@ -6783,7 +6750,7 @@
      "ligamx"
     ],
     "color": "oklch(72% 0.13 252)",
-    "note": "Empató 0–0 con Chivas en la ida de semifinales en el BBVA, pese a llegar con cinco bajas (Andrada, el Toro Guzmán, Orbelín, Cuypers y Aguirre). Como Chivas terminó primero, el empate global le sirve al Rebaño: Rayados está obligado a ganar la vuelta el domingo 6 a las 20:07 h en el Akron."
+    "note": "Empató 0–0 con Chivas en la ida y está obligado a ganar el domingo 6 (20:07 h) en el Akron, porque el empate global favorece al líder. Cuypers y Rossi ya entrenaron normal y podrían ser convocados; el Toro Guzmán y Orbelín hicieron trabajo diferenciado y se definen el sábado. Pitará Fernando Hernández."
    },
    {
     "team": "Liverpool",
@@ -6794,7 +6761,7 @@
      "champions"
     ],
     "color": "oklch(65% 0.19 25)",
-    "note": "Ganó 2–1 al Sunderland con gol de Barcola al 95' y es tercero con 25 puntos, a cinco del Arsenal. El sábado 5 visita al Chelsea (6:30 h) con Gravenberch casi descartado por un problema en el talón y Gakpo en duda por la pantorrilla; Ekitike, Leoni y Bradley siguen fuera hasta enero."
+    "note": "Es tercero con 25 puntos tras el 2–1 al Sunderland y hoy sábado visita al Chelsea (6:30 h) con poco descanso. Gakpo (muslo), Gravenberch (talón) y Ekitike (Aquiles) están fuera, pero Kerkez está disponible tras su golpe en el hombro; Iraola decidirá la rotación según la recuperación. El miércoles 9 recibe al Porto en Champions."
    },
    {
     "team": "Dallas Cowboys",
@@ -6804,7 +6771,7 @@
      "nfl"
     ],
     "color": "oklch(80% 0.05 245)",
-    "note": "Semana libre antes de visitar a Seattle el lunes 7 a las 19:15 h. En la práctica del jueves no trabajaron T.J. Bass (rodilla, se perdería el resto de la temporada regular), Jake Ferguson, Jonathan Mingo ni KaVontae Turpin; Quinnen Williams entrenó limitado y Schottenheimer confía en que juegue, igual que Malachi Lawrence. Tyler Booker es duda en la guardia."
+    "note": "Semana libre antes de visitar a Seattle el lunes 7 a las 19:15 h. Tyler Booker podría volver tras dos juegos fuera por el tobillo; KaVontae Turpin (dedo del pie) y Jonathan Mingo (tobillo) están descartados, Camden Brown faltó por enfermedad y T.J. Bass ya fue operado de la rodilla. El reporte final sale el sábado."
    }
   ]
  }

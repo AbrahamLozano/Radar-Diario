@@ -23,16 +23,16 @@
  },
  "keyDates": [
   {
-   "date": "2026-12-05",
-   "label": "Cruz Azul vs Toluca, 21:00 h (Liga MX, semifinal vuelta; Toluca gana 2–1 el global)"
-  },
-  {
-   "date": "2026-12-05",
-   "label": "Chelsea vs Liverpool, 6:30 h (Premier, J14, Stamford Bridge)"
+   "date": "2026-12-06",
+   "label": "Chivas vs Rayados, 20:07 h (Liga MX, semifinal vuelta, Estadio Akron; ida 0–0)"
   },
   {
    "date": "2026-12-06",
-   "label": "Chivas vs Rayados, 20:07 h (Liga MX, semifinal vuelta, Estadio Akron; ida 0–0)"
+   "label": "Tottenham vs Arsenal, 10:30 h (Premier, J14)"
+  },
+  {
+   "date": "2026-12-06",
+   "label": "Premios de la crítica de Los Ángeles (LAFCA)"
   },
   {
    "date": "2026-12-07",
@@ -41,6 +41,14 @@
   {
    "date": "2026-12-07",
    "label": "Nominaciones de los Globos de Oro"
+  },
+  {
+   "date": "2026-12-07",
+   "label": "Sale en internet el tráiler de «Spider-Man: Beyond the Spider-Verse»"
+  },
+  {
+   "date": "2026-12-07",
+   "label": "ANIMASIVO: cortos animados mexicanos gratis en la CDMX (IBBY México, 11:00 h; sigue 11, 13, 17 y 18 dic)"
   },
   {
    "date": "2026-12-08",
@@ -100,20 +108,28 @@
   },
   {
    "date": "2026-12-10",
-   "label": "Final de ida de la Liga MX si avanza Cruz Azul (con Toluca se iría al 17 o al 23–24 dic)",
-   "approx": true
+   "label": "The Game Awards revela «SOUL», la tecnología misteriosa de Keighley"
   },
   {
    "date": "2026-12-10",
-   "label": "The Game Awards revela «SOUL», la tecnología misteriosa de Keighley"
+   "label": "Final de ida de la Liga MX: Cruz Azul vs el ganador de Chivas–Rayados (vuelta el domingo 13)",
+   "approx": true
   },
   {
    "date": "2026-12-11",
    "label": "Hollow Knight: Silksong recibe la expansión gratis Sea of Sorrow"
   },
   {
+   "date": "2026-12-13",
+   "label": "Cierra el Festival de Cine Latinoamericano de La Habana (concurso de animación)"
+  },
+  {
    "date": "2026-12-14",
    "label": "Nuevo episodio de «Tacubaya» en el YouTube de Cartoon Network Latinoamérica"
+  },
+  {
+   "date": "2026-12-14",
+   "label": "Sale Silver Palace (Android, iOS, PC y PS5)"
   },
   {
    "date": "2026-12-15",
@@ -122,6 +138,10 @@
   {
    "date": "2026-12-15",
    "label": "Último día para los assets gratis de Fab de la primera quincena"
+  },
+  {
+   "date": "2026-12-15",
+   "label": "Sale Sandcastle, anunciado en Wholesome Snack"
   },
   {
    "date": "2026-12-16",
@@ -207,6 +227,215 @@
   }
  ],
  "editions": [
+  {
+   "id": "2026-12-06",
+   "label": "Domingo 6 dic 2026",
+   "summary": "Cruz Azul ya está en la final: remontó al Toluca con un 2–0 (global 3–2) y esta noche, a las 20:07 h, Rayados busca en el Akron el triunfo que necesita ante Chivas. Mal sábado para Liverpool, que cayó 3–0 ante el Chelsea con diez hombres; los Vaqueros llegan a Seattle sin Jake Ferguson. Capcom llevará Resident Evil Veronica a The Game Awards, el tráiler del nuevo Spider-Verse sale el lunes y Microsoft abrió Copilot Code para crear apps describiéndolas.",
+   "items": [
+    {
+     "topic": "gaming",
+     "date": "2026-12-05",
+     "tag": "The Game Awards",
+     "lead": true,
+     "title": "Resident Evil Veronica volverá a mostrarse en The Game Awards",
+     "summary": "Keighley confirmó con una imagen y una invitación a «Rockfort Island» que el remake de Code Veronica estará en la gala del jueves 10. Será el primer vistazo nuevo desde su anuncio hace unos seis meses; sigue previsto para 2027. Push Square también da por confirmados The Witcher 4, Vindictus: Defying Fate y Exodus.",
+     "sources": [
+      {
+       "name": "Push Square",
+       "url": "https://www.pushsquare.com/news/2026/12/capcoms-bringing-resident-evil-veronica-to-the-game-awards"
+      },
+      {
+       "name": "Final Weapon",
+       "url": "https://finalweapon.net/2026/12/05/resident-evil-veronica-the-game-awards-2026/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-04",
+     "tag": "Filtraciones",
+     "title": "La filtración de agosto dejó a Marvel's Iron Man sin su estreno en The Game Awards",
+     "summary": "Según Bloomberg, EA tenía reservado un espacio en la gala para presentar el juego de Iron Man, pero lo perdió después de que se filtrara una versión temprana del tráiler en agosto. Por eso lo mostró por su cuenta el 3 de diciembre y dejará el gameplay para enero; no está claro si la decisión fue de EA o de los organizadores.",
+     "sources": [
+      {
+       "name": "Factioz (citando a Bloomberg)",
+       "url": "https://factioz.com/news/report-leaked-iron-man-trailer-cost-ea-a-game-awards-reveal"
+      },
+      {
+       "name": "Happy Gamer",
+       "url": "https://happygamer.com/marvels-iron-man-pulled-game-awards-august-leak-bloomberg-192142/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-05",
+     "tag": "Indies",
+     "title": "Wholesome Snack 2026: Forager: Kingdoms, Merky Bay y lanzamientos por sorpresa",
+     "summary": "El escaparate de juegos acogedores mostró más de 25 títulos en media hora, con tres estrenos: Forager: Kingdoms, Merky Bay de Alientrap y Mononoke Inn. Oomi's Nook y The Regreening salieron ese mismo día en Steam, Minami Lane llegó a Switch 2 y Sandcastle fijó su estreno para el 15 de diciembre.",
+     "sources": [
+      {
+       "name": "MonsterVine",
+       "url": "https://monstervine.com/2026/12/wholesome-snack-2026-announcements-demos-release-dates/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-04",
+     "tag": "Estudios",
+     "title": "Quiebra PlayerUnknown Productions, el estudio del creador de PUBG",
+     "summary": "El estudio de Brendan Greene se declaró en quiebra en Países Bajos y dejó de operar, según reveló Kotaku. Lo atribuye a los bajos ingresos de Prologue: Go Wayback y a la falta de inversionistas; Prologue sigue disponible sin soporte y su siguiente proyecto, Artemis, iba en torno al 30 %.",
+     "sources": [
+      {
+       "name": "Game Developer",
+       "url": "https://www.gamedeveloper.com/business/playerunknown-productions-from-pubg-creator-brendan-greene-files-for-bankruptcy"
+      },
+      {
+       "name": "PC Gamer",
+       "url": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-04",
+     "tag": "Estrenos",
+     "lead": true,
+     "title": "«Beyond the Spider-Verse» estrena póster; el tráiler llega a internet el lunes 7",
+     "summary": "Sony Pictures Animation presentó el póster oficial de la tercera película animada del Spider-Verse, que se estrena solo en cines el 18 de junio de 2027. El tráiler por ahora se ve únicamente antes de «Spider-Man: Brand New Day» y se publicará en línea el 7 de diciembre.",
+     "sources": [
+      {
+       "name": "Cosmic Book News",
+       "url": "https://cosmicbook.news/beyond-the-spider-verse-trailer"
+      },
+      {
+       "name": "AWN",
+       "url": "https://www.awn.com/news/sony-drops-spider-man-beyond-spider-verse-poster"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-04",
+     "tag": "Premios",
+     "title": "«The Violinist» arrasa en los Asian Academy Creative Awards y «Wildwood» gana en Atlanta",
+     "summary": "La cinta de Ervin Han y Raúl García ganó mejor animación y mejor largometraje en Singapur, sumándose a su Cristal de Annecy. «In Waves» es la única animada nominada a los Independent Spirit, y la crítica de Atlanta eligió a «Wildwood» de LAIKA como mejor película animada.",
+     "sources": [
+      {
+       "name": "Animation Magazine",
+       "url": "https://www.animationmagazine.net/2026/12/awards-updates-the-violinist-adds-to-trophy-case-in-waves-spirit-nod-wildwood-wins-afcc/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-05",
+     "tag": "Festivales",
+     "mx": true,
+     "title": "Arranca el Festival de Cine Latinoamericano de La Habana con 12 animaciones en concurso",
+     "summary": "La edición 47 del festival corre hasta el 13 de diciembre con unos 130 títulos de 20 países, Brasil como invitado y la IA como tema central. Incluye una competencia de animación con 12 títulos y el cuarto Foro de Animación Latinoamericana y Caribeña, dedicado a Juan Padrón.",
+     "sources": [
+      {
+       "name": "Infobae",
+       "url": "https://www.infobae.com/cuba/2026/12/05/el-festival-internacional-del-nuevo-cine-latinoamericano-inauguro-su-47-edicion-en-cuba-en-medio-de-la-crisis-economica/"
+      }
+     ]
+    },
+    {
+     "topic": "ux",
+     "date": "2026-12-04",
+     "tag": "Tipografía",
+     "lead": true,
+     "title": "SANS AI, una tipografía pensada para que la lean las personas pero no la IA",
+     "summary": "La Universidad RMIT, TBWA y el gremio de guionistas de Australia lanzaron una fuente del estudio finlandés Public Letters que, con una extensión de Chrome, cambia cada letra por un código que solo esa fuente vuelve a dibujar. Busca evitar que los textos se usen para entrenar IA, aunque nadie ha comprobado de forma independiente que funcione y el texto resultante pesa muchísimo más.",
+     "sources": [
+      {
+       "name": "The Register",
+       "url": "https://www.theregister.com/ai-and-ml/2026/12/04/australian-university-and-ad-agency-create-a-font-ai-cant-read/5314475"
+      },
+      {
+       "name": "infoDOCKET",
+       "url": "https://www.infodocket.com/2026/12/04/report-ai-proof-font-launched-by-australian-university/"
+      }
+     ]
+    },
+    {
+     "topic": "ux",
+     "date": "2026-12-05",
+     "tag": "IA y diseño",
+     "title": "Figma: si la IA ya construye casi todo, el criterio de diseño es lo que vale",
+     "summary": "Directivos de Figma explican que el código se volvió barato y que ahora pesan más el gusto, el sentido de producto y conocer al usuario. Advierten que la IA tiende a «converger en la media», cuentan que más del 70 % de quienes editan en Figma no son diseñadores y piden sistemas de diseño que los agentes puedan entender.",
+     "sources": [
+      {
+       "name": "Analytics India Magazine",
+       "url": "https://analyticsindiamag.com/deep-tech/ai-can-build-almost-anything-but-can-it-make-it-good"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-04",
+     "tag": "Programación",
+     "lead": true,
+     "title": "Microsoft abre Copilot Code: describes una herramienta y la construye en tu PC",
+     "summary": "La vista previa llega a la app de Copilot para Windows: pides en lenguaje natural la utilidad que necesitas y Copilot la programa con vista previa en vivo y acceso al código. Por ahora es solo para Windows Insiders de EE. UU. y Canadá con Microsoft 365 Premium o Pro, y pide permiso antes de ejecutar comandos o borrar archivos.",
+     "sources": [
+      {
+       "name": "Windows Insider Blog",
+       "url": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-05",
+     "tag": "Ciberseguridad",
+     "title": "OpenAI y Anthropic encuentran debilidades en la criptografía de internet",
+     "summary": "En un comunicado conjunto, ambas empresas dicen que sus investigadores hallaron por separado fallas en las matemáticas de parte del cifrado que protege internet, aunque no representan una amenaza inmediata. Restringieron el acceso a los hallazgos y piden acelerar la migración a criptografía poscuántica, que ellas terminarían en 2027.",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+      },
+      {
+       "name": "Anthropic",
+       "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-04",
+     "tag": "Open source",
+     "title": "Alibaba libera Qwen4-35B-A3B, el primer Qwen4 para usar en tu propia computadora",
+     "summary": "El modelo abierto, con licencia Apache 2.0, usa mezcla de expertos (35 000 millones de parámetros, unos 3000 millones activos), entiende texto, imagen y video y maneja más de un millón de tokens de contexto. Ya funciona con Ollama, llama.cpp y MLX, una opción para clases o trabajo sin mandar datos a la nube.",
+     "sources": [
+      {
+       "name": "NGlobe News",
+       "url": "https://nglobenews.com/en/article/alibaba-qwen4-35b-a3b-open-weights-2026-12-04"
+      },
+      {
+       "name": "The Neuron",
+       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-4-2026/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-04",
+     "tag": "Música e IA",
+     "title": "YouTube deja de pagar regalías de suscripción a canciones hechas totalmente con IA",
+     "summary": "Las pistas generadas por completo con IA ya no cobrarán del fondo de YouTube Premium y YouTube Music, aunque podrán seguir ganando con anuncios. La plataforma además etiquetará la música con mucha IA, recomendará menos la de baja calidad y ofrecerá a los artistas una herramienta para detectar imitaciones de su voz.",
+     "sources": [
+      {
+       "name": "Dexerto",
+       "url": "https://www.dexerto.com/youtube/youtube-blocks-ai-generated-songs-from-earning-subscription-revenue-3434102/"
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-05",
    "label": "Sábado 5 dic 2026",
@@ -2582,293 +2811,10 @@
      ]
     }
    ]
-  },
-  {
-   "id": "2026-11-22",
-   "label": "Edición 2 · 22 nov 2026",
-   "summary": "GTA VI por fin salió y lo hizo en grande: 99 en Metacritic y unos 17 millones de copias estimadas en su arranque, aunque Rockstar llegó al lanzamiento con un juicio laboral abierto. En desarrollo, Unity compró Synty y lanzó becas para indies, mientras ArtStation cierra su tienda. En animación destacan el Oscar honorario a Floyd Norman, el nuevo proyecto de Jorge Gutiérrez y la salida de artistas de Etsy por el uso de su trabajo para entrenar IA. En IA, OpenAI presentó GPT-6.2 Astra y Sol, y Figma llevó su agente a Dev Mode.",
-   "items": [
-    {
-     "topic": "gaming",
-     "date": "2026-11-19",
-     "tag": "Lanzamiento",
-     "title": "GTA VI ya salió y debuta con 99 en Metacritic",
-     "summary": "Grand Theft Auto VI llegó el 19 de noviembre a PS5 y Xbox Series X|S y empató con Ocarina of Time como el juego mejor calificado en la historia de Metacritic. En PS5 sumó 147 reseñas, 118 de ellas con calificación perfecta; la versión de PC todavía no tiene fecha. Las críticas más tibias apuntan a que el arranque de la historia es lento.",
-     "sources": [
-      {
-       "name": "TechPowerUp",
-       "url": "https://www.techpowerup.com/354998/gta-6-review-roundup-99-on-metacritic-and-118-perfect-scores"
-      },
-      {
-       "name": "Dexerto",
-       "url": "https://www.dexerto.com/gta/gta-6-is-the-joint-best-reviewed-game-of-the-all-time-3429300/"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-11-19",
-     "tag": "Ventas",
-     "title": "Estiman 17 millones de copias de GTA VI en su arranque",
-     "summary": "La firma Sensor Tower calcula que GTA VI vendió unos 17 millones de copias y más de 1,650 millones de dólares en sus primeras horas. Rockstar y Take-Two no han dado cifras oficiales, pero las acciones de Take-Two subieron más de 6% ese día.",
-     "sources": [
-      {
-       "name": "GGRecon",
-       "url": "https://www.ggrecon.com/articles/gta-6-17-million-sales-sensor-tower/"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-11-18",
-     "tag": "Industria",
-     "title": "Rockstar enfrenta un juicio laboral un día antes del lanzamiento",
-     "summary": "Un tribunal de Glasgow revisa el caso de 23 de los 34 trabajadores que Rockstar despidió en 2025; el sindicato IWGB acusa a la empresa de castigar la organización sindical, y Rockstar sostiene que filtraron información confidencial en Discord. En paralelo, unos 1,600 empleados británicos votan hasta el 26 de noviembre si se reconoce formalmente su sindicato.",
-     "sources": [
-      {
-       "name": "Cartoon Brew",
-       "url": "https://www.cartoonbrew.com/artist-rights/rockstar-union-busting-claims-gta-vi-launch-269528.html"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-11-17",
-     "tag": "Unity",
-     "title": "Unity compra Synty Studios, los de los assets POLYGON",
-     "summary": "Unity adquirió Synty, autor de más de 70,000 assets 3D estilizados de bajo polígono, para alimentar Unity Spark, su futura plataforma para crear juegos con IA. Synty seguirá sacando paquetes y mantendrá su compatibilidad con Godot y Unreal.",
-     "sources": [
-      {
-       "name": "Unity Blog",
-       "url": "https://unity.com/blog/synty-studios-acquisition"
-      },
-      {
-       "name": "GamingOnLinux",
-       "url": "https://www.gamingonlinux.com/2026/11/unity-acquired-synty-studios-to-power-unity-spark-their-ai-game-creation-platform/"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-11-16",
-     "tag": "Becas",
-     "title": "Unity Fellowship: 50,000 dólares para 10 equipos indie",
-     "summary": "Unity abrió un programa que entrega 50,000 dólares sin pedir participación ni devolución a diez equipos cuyo juego en Unity esté a cerca de un año de salir. Incluye además un contacto dedicado, mentoría y apoyo de marketing. Puede ser un buen dato para alumnos con proyectos avanzados.",
-     "sources": [
-      {
-       "name": "Game Developer",
-       "url": "https://www.gamedeveloper.com/business/unity-to-support-indies-with-cash-and-dedicated-support-through-new-fellowship-program"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-11-19",
-     "tag": "ArtStation",
-     "title": "ArtStation cierra su Marketplace y manda las ventas a Gumroad",
-     "summary": "La tienda de ArtStation dejará de aceptar pedidos el 18 de diciembre y las ventas nuevas pasarán a Gumroad. Los vendedores tienen hasta el 28 de febrero de 2027 para migrar sus productos, y los compradores podrán descargar lo que ya compraron hasta finales de 2028.",
-     "sources": [
-      {
-       "name": "Tutkit",
-       "url": "https://www.tutkit.com/en/news/1147-artstation-marketplace-closes-on-december-18-gumroad-takes-over-sales"
-      },
-      {
-       "name": "80 Level",
-       "url": "https://80.lv/articles/artstation-is-making-a-very-difficult-decision-by-moving-marketplace-to-gumroad/"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-11-18",
-     "tag": "Godot",
-     "title": "Manus AI se vuelve patrocinador platino de Godot",
-     "summary": "La empresa del agente de IA Manus se sumó al nivel más alto de patrocinio de la Godot Foundation, y JetBrains también regresó como patrocinador. El anuncio generó debate en la comunidad por la relación entre el motor libre y las empresas de IA.",
-     "sources": [
-      {
-       "name": "Godot Engine",
-       "url": "https://godotengine.org/article/partners_manus_sponsorship_2026_announcement/"
-      },
-      {
-       "name": "GamingOnLinux",
-       "url": "https://www.gamingonlinux.com/2026/11/ai-company-manus-becomes-a-godot-engine-platinum-sponsor/"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-11-18",
-     "tag": "Premios",
-     "title": "Floyd Norman recibe un Oscar honorario",
-     "summary": "El animador de 91 años, primer animador negro de Disney, recibió la estatuilla en los Governors Awards de manos de Mahershala Ali. Su carrera va de La bella durmiente y El libro de la selva hasta Pixar.",
-     "sources": [
-      {
-       "name": "Cartoon Brew",
-       "url": "https://www.cartoonbrew.com/awards/floyd-norman-honorary-oscar-2-269576.html"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-11-19",
-     "tag": "México",
-     "mx": true,
-     "title": "Jorge Gutiérrez encabeza el catálogo inicial de Heeboo",
-     "summary": "El director de The Book of Life lleva a Heeboo su serie para adultos El Guapo vs. the Narco Vampires. Heeboo es una plataforma del equipo de Claynosaurz donde los animadores muestran proyectos en desarrollo y construyen comunidad con fans; abrirá sus primeras comunidades en enero de 2027.",
-     "sources": [
-      {
-       "name": "Cartoon Brew",
-       "url": "https://www.cartoonbrew.com/animators/heeboo-jorge-gutierrez-emily-brundige-agora-269603.html"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-11-18",
-     "tag": "IA y artistas",
-     "title": "Artistas dejan Etsy por sus nuevos términos sobre IA",
-     "summary": "A partir del 16 de diciembre, Etsy y sus socios podrán usar el contenido de los vendedores para entrenar sistemas de IA. Muchos ilustradores y animadores independientes están cerrando sus tiendas aunque pierdan ventas de temporada. Es otro caso útil para hablar de derechos de autor en clase.",
-     "sources": [
-      {
-       "name": "Cartoon Brew",
-       "url": "https://www.cartoonbrew.com/artificial-intelligence/etsy-ai-training-terms-of-use-269553.html"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-11-17",
-     "tag": "Industria",
-     "title": "Disney casi duplica utilidades y anuncia más recortes",
-     "summary": "Disney ganó 2,600 millones de dólares en su cuarto trimestre, pero planea recortar unos 3,000 millones al año en gastos, con más despidos. Los recortes del verano ya habían golpeado a Pixar pese a los éxitos de Hoppers y Toy Story 5.",
-     "sources": [
-      {
-       "name": "Cartoon Brew",
-       "url": "https://www.cartoonbrew.com/business/disney-q4-layoffs-buybacks-269502.html"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-11-18",
-     "tag": "Series",
-     "title": "Netflix revive Grendel como serie animada para adultos",
-     "summary": "Tras cancelar en 2021 una versión de acción real ya filmada, Netflix adapta el cómic de Matt Wagner con el estudio francés Bobbypills. Todavía no hay reparto de voces ni fecha de estreno.",
-     "sources": [
-      {
-       "name": "Cartoon Brew",
-       "url": "https://www.cartoonbrew.com/series/netflix-grendel-bobbypills-bobak-esfarjani-269583.html"
-      }
-     ]
-    },
-    {
-     "topic": "ux",
-     "date": "2026-11-19",
-     "tag": "Dev Mode",
-     "title": "El agente de Figma llega a Dev Mode",
-     "summary": "Ahora el agente puede revisar un diseño, comparar versiones, generar fragmentos de código y descargar varios assets a la vez dentro de Dev Mode. Facilita la entrega de diseño a desarrollo.",
-     "sources": [
-      {
-       "name": "Releasebot",
-       "url": "https://releasebot.io/updates/figma"
-      },
-      {
-       "name": "Figma Release Notes",
-       "url": "https://www.figma.com/release-notes/"
-      }
-     ]
-    },
-    {
-     "topic": "ux",
-     "date": "2026-11-18",
-     "tag": "IA en diseño",
-     "title": "Figma genera varias imágenes de un solo prompt",
-     "summary": "Las funciones Make image y Edit image pueden sacar 2, 4 o 6 variantes con un modelo, o una imagen con cada uno de hasta tres modelos para compararlas lado a lado.",
-     "sources": [
-      {
-       "name": "Releasebot",
-       "url": "https://releasebot.io/updates/figma"
-      }
-     ]
-    },
-    {
-     "topic": "ux",
-     "date": "2026-11-17",
-     "tag": "Admin",
-     "title": "Figma permite aprobar qué apps y clientes MCP se conectan",
-     "summary": "Los administradores de los planes Organization y Enterprise pueden armar una lista de apps OAuth aprobadas, incluidos clientes MCP como Cursor y Claude Code, y revisar solicitudes en una pestaña nueva. El despliegue será gradual.",
-     "sources": [
-      {
-       "name": "Releasebot",
-       "url": "https://releasebot.io/updates/figma"
-      }
-     ]
-    },
-    {
-     "topic": "ux",
-     "date": "2026-11-20",
-     "tag": "Móvil",
-     "title": "FigJam y la app móvil de Figma mejoran la navegación",
-     "summary": "La app ahora avisa de comentarios nuevos, permite cambiar de página desde un menú, abrir enlaces a la sección exacta, exportar secciones o imágenes y retomar donde te quedaste.",
-     "sources": [
-      {
-       "name": "Releasebot",
-       "url": "https://releasebot.io/updates/categories/design-and-diagramming"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-11-17",
-     "tag": "Modelos",
-     "title": "OpenAI lanza GPT-6.2 Astra y GPT-6.2 Sol",
-     "summary": "Astra es el modelo para proyectos complejos y Sol el modelo rápido y económico para el trabajo diario, casi igual de capaz por una fracción del costo. Ya están en ChatGPT para los planes Plus, Pro, Enterprise y Edu, y en la API.",
-     "sources": [
-      {
-       "name": "OpenAI",
-       "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol"
-      },
-      {
-       "name": "TestingCatalog",
-       "url": "https://www.testingcatalog.com/openai-launches-gpt-6-2-astra-and-sol-on-chatgpt-and-apis/"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-11-18",
-     "tag": "Agentes",
-     "title": "Gemini Spark cambia de nombre a Tasks y se abre gratis en algunos países",
-     "summary": "El agente de Google ahora se llama Tasks y ya no requiere suscripción en Estados Unidos, Canadá, Japón, Corea del Sur, Australia e India. Puede encargarse de tareas recurrentes y, en EE. UU., hacer llamadas a negocios o pagar con Google Pay. México todavía no está en la lista.",
-     "sources": [
-      {
-       "name": "AI Weekly",
-       "url": "https://aiweekly.co/fr/alerts/google-rebaptise-gemini-spark-en-tasks-et-louvre-gratuitement-dans-six-pays"
-      },
-      {
-       "name": "The Neuron",
-       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-wednesday-november-18-2026/"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-11-17",
-     "tag": "Creativas",
-     "title": "Suno Visuals convierte canciones en videoclips",
-     "summary": "La herramienta genera clips de hasta 15 segundos sincronizados con la canción, videos con letra y portadas, y luego permite extenderlos y editarlos con texto. Usa créditos aparte de los de música y está en web, iOS y Android. Puede servir como demo rápida de video generativo en Herramientas Digitales.",
-     "sources": [
-      {
-       "name": "Suno",
-       "url": "https://suno.com/blog/introducing-visuals"
-      }
-     ]
-    }
-   ]
   }
  ],
  "sports": {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "intro": "Tabla general y resultados de cada liga. Los resultados se acumulan cada noche y las ligas siguen de una temporada a la siguiente (la Liga MX pasa del Apertura al Clausura). Las jornadas anteriores al 3 de noviembre no están cargadas.",
   "leagues": [
    {
@@ -2885,7 +2831,7 @@
       "label": "Liguilla (cuartos de final)"
      }
     ],
-    "note": "Semifinales: Toluca (5.º) vs Cruz Azul (2.º) y Monterrey (6.º) vs Chivas (1.º); el mejor ubicado avanza si hay empate global. Toluca le ganó 2–1 al campeón Cruz Azul en el Nemesio Díez con goles de Paulinho y Nicolás Castro; Ibáñez descontó en el descuento y la Máquina avanza si gana por un gol el sábado. En el BBVA, Rayados y Chivas empataron 0–0; con el global igualado avanza Chivas por ser líder, así que Monterrey necesita ganar en el Akron. Ya hay árbitros para la vuelta: Luis Enrique Santander en Cruz Azul–Toluca y Fernando Hernández en Chivas–Rayados. Las columnas con guion son datos que las fuentes no publicaron.",
+    "note": "Cruz Azul es el primer finalista: remontó el 1–2 de la ida con un 2–0 sobre un Toluca con varios suplentes, con goles de Gabriel Fernández y un golazo de José Paradela; el campeón defiende su título. El domingo se define el otro boleto en el Akron: Chivas avanza con el empate por ser líder, así que Monterrey necesita ganar. Las columnas con guion son datos que las fuentes no publicaron.",
     "standings": [
      {
       "pos": 1,
@@ -3047,6 +2993,20 @@
      }
     ],
     "rounds": [
+     {
+      "label": "Semifinales · vuelta",
+      "dates": "5–6 dic",
+      "games": [
+       {
+        "date": "2026-12-05",
+        "home": "Cruz Azul",
+        "hs": 2,
+        "away": "Toluca",
+        "as": 0,
+        "note": "Gabriel Fernández 56', Paradela 68'; Cruz Azul a la final (global 3–2)"
+       }
+      ]
+     },
      {
       "label": "Semifinales · ida",
       "dates": "2–3 dic",
@@ -3285,26 +3245,35 @@
     ],
     "next": {
      "label": "Semifinales",
-     "dates": "5–6 dic",
+     "dates": "6 dic",
      "games": [
-      {
-       "date": "2026-12-05",
-       "time": "21:00",
-       "home": "Cruz Azul",
-       "away": "Toluca",
-       "note": "vuelta, Estadio Banorte · global 1–2"
-      },
       {
        "date": "2026-12-06",
        "time": "20:07",
        "home": "Chivas",
        "away": "Monterrey",
-       "note": "vuelta, Estadio Akron · global 0–0"
+       "note": "vuelta, Estadio Akron · global 0–0 (a Rayados solo le sirve ganar)"
       }
      ]
     },
-    "extra": "Semifinales: ida el 2 y 3 de dic, vuelta el 5 y 6 de dic. Fechas de la final aún sin confirmar: jueves 10 y domingo 13 de dic si avanza Cruz Azul; 17 y 20 de dic si Toluca avanza y cae ante Palmeiras el 9; y 23–24 y 26–27 de dic si Toluca llega a la final de la Copa Intercontinental en Catar.",
+    "extra": "Con Cruz Azul en la final, la serie se jugaría el jueves 10 y el domingo 13 de diciembre (fechas por confirmar por la Liga MX). Contra Chivas, la vuelta sería en Guadalajara; contra Rayados, en la casa de Cruz Azul. Toluca, eliminado, juega la Copa Intercontinental contra Palmeiras el 9 de diciembre en Doha.",
     "sources": [
+     {
+      "name": "SDP Noticias (Cruz Azul 2–0 Toluca)",
+      "url": "https://www.sdpnoticias.com/deportes/cruz-azul-derrota-a-toluca-y-avanza-a-la-final-del-apertura-2026/"
+     },
+     {
+      "name": "365Scores (gol de Paradela)",
+      "url": "https://www.365scores.com/es/news/jose-paradela-gol-vs-toluca-avanza-final/"
+     },
+     {
+      "name": "TV Azteca (Rayados recupera piezas)",
+      "url": "https://www.tvazteca.com/aztecadeportes/ultima-hora-rayados-de-monterrey-recupera-piezas-clave-para-la-semifinal-de-vuelta-ante-chivas-en-la-liguilla-del-apertura-2026-de-la-liga-mx/"
+     },
+     {
+      "name": "Bolavip (fechas de la final)",
+      "url": "https://bolavip.com/mx/ligamx/cuando-se-juega-la-final-del-apertura-2026-de-la-liga-mx-fechas-y-por-que-depende-de-cruz-azul-vs-toluca"
+     },
      {
       "name": "Infobae (Toluca 2–1 Cruz Azul)",
       "url": "https://www.infobae.com/espana/agencias/2026/12/03/el-toluca-vence-al-campeon-cruz-azul-en-el-juego-de-ida-de-la-semifinal-del-apertura/"
@@ -3324,26 +3293,6 @@
      {
       "name": "Fomoera (alineaciones Rayados–Chivas)",
       "url": "https://fomoera.com/rayados-chivas-alineaciones-posible-retraso-semifinal/"
-     },
-     {
-      "name": "SDP Noticias (Rayados 0–0 Chivas)",
-      "url": "https://www.sdpnoticias.com/deportes/todo-se-definira-en-guadalajara-rayados-y-chivas-empatan-sin-goles-en-la-ida-de-semifinales/"
-     },
-     {
-      "name": "El Heraldo de México (Rayados 0–0 Chivas)",
-      "url": "https://heraldodemexico.com.mx/deportes/2026/12/3/rayados-y-chivas-empatan-y-dejan-abierta-la-semifinal-cuando-es-la-vuelta-2927575.html"
-     },
-     {
-      "name": "TV Azteca (árbitros de la vuelta)",
-      "url": "https://www.tvazteca.com/aztecadeportes/oficial-el-cuerpo-arbitral-designado-para-los-partidos-de-vuelta-de-la-liguilla-del-apertura-2026-de-la-liga-mx/"
-     },
-     {
-      "name": "El Porvenir (Cuypers y Rossi)",
-      "url": "https://elporvenir.mx/deportes/recuperaria-rayados-a-cuypers-y-rossi-para-la-semifinal-de-vuelta/1050596"
-     },
-     {
-      "name": "Infobae (escenarios de la final)",
-      "url": "https://www.infobae.com/mexico/deportes/2026/12/04/la-final-del-apertura-2026-puede-cambiar-de-fecha-conoce-los-tres-escenarios-que-podrian-modificar-el-calendario-de-la-liga-mx/"
      }
     ]
    },
@@ -3380,59 +3329,77 @@
      {
       "pos": 2,
       "team": "Manchester City",
-      "pj": 13,
+      "pj": 14,
       "g": 8,
-      "e": 2,
+      "e": 3,
       "p": 3,
-      "pts": 26
+      "pts": 27
      },
      {
       "pos": 3,
       "team": "Liverpool",
-      "pj": 13,
+      "pj": 14,
       "g": 7,
       "e": 4,
-      "p": 2,
+      "p": 3,
       "pts": 25
      },
      {
       "pos": 4,
       "team": "Brighton",
-      "pj": 13,
+      "pj": 14,
       "g": 7,
-      "e": 2,
+      "e": 3,
       "p": 4,
-      "pts": 23
+      "pts": 24
      },
      {
       "pos": 5,
-      "team": "Bournemouth",
-      "pj": 13,
+      "team": "Leeds United",
+      "pj": 14,
       "g": 6,
-      "e": 4,
+      "e": 5,
       "p": 3,
-      "pts": 22
+      "pts": 23
      },
      {
       "pos": 6,
-      "team": "Brentford",
-      "pj": 13,
-      "g": 5,
-      "e": 6,
-      "p": 2,
-      "pts": 21
+      "team": "Bournemouth",
+      "pj": 14,
+      "g": 6,
+      "e": 4,
+      "p": 4,
+      "pts": 22
      },
      {
       "pos": 7,
-      "team": "Leeds United",
-      "pj": 13,
+      "team": "Brentford",
+      "pj": 14,
       "g": 5,
-      "e": 5,
-      "p": 3,
-      "pts": 20
+      "e": 7,
+      "p": 2,
+      "pts": 22
      },
      {
       "pos": 8,
+      "team": "Chelsea",
+      "pj": 14,
+      "g": 7,
+      "e": 1,
+      "p": 6,
+      "pts": 22
+     },
+     {
+      "pos": 9,
+      "team": "Hull City",
+      "pj": 14,
+      "g": 5,
+      "e": 6,
+      "p": 3,
+      "pts": 21
+     },
+     {
+      "pos": 10,
       "team": "Tottenham Hotspur",
       "pj": 13,
       "g": 5,
@@ -3441,16 +3408,7 @@
       "pts": 19
      },
      {
-      "pos": 9,
-      "team": "Chelsea",
-      "pj": 13,
-      "g": 6,
-      "e": 1,
-      "p": 6,
-      "pts": 19
-     },
-     {
-      "pos": 10,
+      "pos": 11,
       "team": "Newcastle United",
       "pj": 13,
       "g": 5,
@@ -3459,22 +3417,13 @@
       "pts": 19
      },
      {
-      "pos": 11,
-      "team": "Hull City",
-      "pj": 13,
-      "g": 4,
-      "e": 6,
-      "p": 3,
-      "pts": 18
-     },
-     {
       "pos": 12,
       "team": "Aston Villa",
-      "pj": 13,
+      "pj": 14,
       "g": 4,
-      "e": 6,
+      "e": 7,
       "p": 3,
-      "pts": 18
+      "pts": 19
      },
      {
       "pos": 13,
@@ -3488,20 +3437,20 @@
      {
       "pos": 14,
       "team": "Coventry City",
-      "pj": 13,
+      "pj": 14,
       "g": 5,
       "e": 0,
-      "p": 8,
+      "p": 9,
       "pts": 15
      },
      {
       "pos": 15,
       "team": "Nottingham Forest",
-      "pj": 13,
+      "pj": 14,
       "g": 3,
-      "e": 4,
+      "e": 5,
       "p": 6,
-      "pts": 13
+      "pts": 14
      },
      {
       "pos": 16,
@@ -3515,14 +3464,23 @@
      {
       "pos": 17,
       "team": "Ipswich Town",
-      "pj": 13,
+      "pj": 14,
       "g": 3,
       "e": 3,
-      "p": 7,
+      "p": 8,
       "pts": 12
      },
      {
       "pos": 18,
+      "team": "Manchester United",
+      "pj": 14,
+      "g": 2,
+      "e": 5,
+      "p": 7,
+      "pts": 11
+     },
+     {
+      "pos": 19,
       "team": "Sunderland",
       "pj": 13,
       "g": 2,
@@ -3531,25 +3489,77 @@
       "pts": 9
      },
      {
-      "pos": 19,
-      "team": "Manchester United",
-      "pj": 13,
-      "g": 1,
-      "e": 5,
-      "p": 7,
-      "pts": 8
-     },
-     {
       "pos": 20,
       "team": "Crystal Palace",
-      "pj": 13,
+      "pj": 14,
       "g": 2,
-      "e": 1,
+      "e": 2,
       "p": 10,
-      "pts": 7
+      "pts": 8
      }
     ],
     "rounds": [
+     {
+      "label": "Jornada 14",
+      "dates": "5–6 dic",
+      "games": [
+       {
+        "date": "2026-12-05",
+        "home": "Chelsea",
+        "hs": 3,
+        "away": "Liverpool",
+        "as": 0,
+        "note": "Caicedo 17', Emegha 82', Estêvão 87'; Barcola expulsado (~60')"
+       },
+       {
+        "date": "2026-12-05",
+        "home": "Manchester United",
+        "hs": 3,
+        "away": "Coventry City",
+        "as": 1,
+        "note": "Doblete de Cunha y gol de Bruno Fernandes"
+       },
+       {
+        "date": "2026-12-05",
+        "home": "Leeds United",
+        "hs": 2,
+        "away": "Ipswich Town",
+        "as": 1,
+        "note": "Calvert-Lewin anotó al 4' y al 90+1'"
+       },
+       {
+        "date": "2026-12-05",
+        "home": "Aston Villa",
+        "hs": 3,
+        "away": "Crystal Palace",
+        "as": 3,
+        "note": "Villa remontó un 0–3 con el empate al 90+5'"
+       },
+       {
+        "date": "2026-12-05",
+        "home": "Bournemouth",
+        "hs": 0,
+        "away": "Hull City",
+        "as": 2,
+        "note": "Gourna-Douath y Belloumi"
+       },
+       {
+        "date": "2026-12-05",
+        "home": "Nottingham Forest",
+        "hs": 0,
+        "away": "Brighton",
+        "as": 0
+       },
+       {
+        "date": "2026-12-05",
+        "home": "Brentford",
+        "hs": 1,
+        "away": "Manchester City",
+        "as": 1,
+        "note": "Penal de Haaland; Igor Thiago empató al 88'"
+       }
+      ]
+     },
      {
       "label": "Jornada 13",
       "dates": "1–3 dic",
@@ -3873,79 +3883,71 @@
     ],
     "next": {
      "label": "Jornada 14",
-     "dates": "5–7 dic",
+     "dates": "6 dic",
      "games": [
       {
-       "date": "2026-12-05",
-       "time": "6:30",
-       "home": "Chelsea",
-       "away": "Liverpool"
+       "date": "2026-12-06",
+       "time": "8:00",
+       "home": "Newcastle United",
+       "away": "Sunderland"
+      },
+      {
+       "date": "2026-12-06",
+       "time": "8:00",
+       "home": "Everton",
+       "away": "Fulham"
+      },
+      {
+       "date": "2026-12-06",
+       "time": "10:30",
+       "home": "Tottenham Hotspur",
+       "away": "Arsenal"
       }
      ]
     },
     "sources": [
      {
+      "name": "ESPN (Chelsea 3–0 Liverpool)",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401879213"
+     },
+     {
+      "name": "VAVEL (crónica Chelsea–Liverpool)",
+      "url": "https://www.vavel.com/en/football/2026/12/05/premier-league/1282358-chelsea-3-0-liverpool-blues-make-ten-man-reds-pay.html"
+     },
+     {
+      "name": "ESPN (Man United 3–1 Coventry)",
+      "url": "https://www.espn.co.uk/football/report/_/gameId/401879210"
+     },
+     {
+      "name": "Sky Sports (Leeds 2–1 Ipswich)",
+      "url": "https://www.skysports.com/football/leeds-united-vs-ipswich-town/report/559579"
+     },
+     {
+      "name": "ESPN (Aston Villa 3–3 Crystal Palace)",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401879215"
+     },
+     {
+      "name": "Sky Sports (Bournemouth 0–2 Hull)",
+      "url": "https://www.skysports.com/football/bournemouth-vs-hull-city/report/559575"
+     },
+     {
+      "name": "ESPN (Forest 0–0 Brighton)",
+      "url": "https://www.espn.co.uk/football/match/_/gameId/401878747"
+     },
+     {
+      "name": "ESPN (Brentford 1–1 Man City)",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401879214"
+     },
+     {
+      "name": "Sport News Africa (horarios J14)",
+      "url": "https://sportnewsafrica.com/en/news/premier-league-fixtures-weekend-schedule-and-kick-off-times-5-6-december-2026/"
+     },
+     {
       "name": "Datos: Sportradar",
       "url": ""
-     },
-     {
-      "name": "Sky Sports (Liverpool 2–1 Sunderland y tabla)",
-      "url": "https://www.skysports.com/football/liverpool-vs-sunderland/7310998058801813232"
-     },
-     {
-      "name": "ESPN (Brentford 1–1 Arsenal)",
-      "url": "https://www.espn.co.uk/football/match/_/gameId/401878750"
-     },
-     {
-      "name": "ESPN (Man City 2–0 Leeds)",
-      "url": "https://www.espn.co.uk/football/match/_/gameId/401879218"
-     },
-     {
-      "name": "Al Jazeera (Newcastle 2–1 Man United)",
-      "url": "https://www.aljazeera.com/sports/2026/12/2/newcastle-beat-manchester-united-2-1-as-premier-league-relegation-woe-grows"
-     },
-     {
-      "name": "Sky Sports (Chelsea 2–1 Crystal Palace)",
-      "url": "https://www.skysports.com/football/chelsea-vs-crystal-palace/report/559567"
-     },
-     {
-      "name": "Aston Villa (Villa 2–1 Everton)",
-      "url": "https://www.avfc.co.uk/news/2026/december/02/report-aston-villa-everton/"
-     },
-     {
-      "name": "ESPN (Bournemouth 0–0 Brighton)",
-      "url": "https://www.espn.co.uk/football/match/_/gameId/401879223"
-     },
-     {
-      "name": "beIN Sports (Hull 1–1 Forest)",
-      "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/hull-city-1-1-nottingham-forest-mcburnies-penalty-preserves-unbeaten-home-record-2026-12-02"
-     },
-     {
-      "name": "Coventry 2–0 Ipswich (Sky Sports)",
-      "url": "https://www.skysports.com/football/news/13618329/coventry-2-0-ipswich-brandon-thomas-asante-scores-twice-to-move-sky-blues-six-points-clear-of-relegation-zone"
-     },
-     {
-      "name": "ESPN (Tottenham 1–1 Fulham)",
-      "url": "https://www.espn.com/soccer/report/_/gameId/401878749"
-     },
-     {
-      "name": "Flashscore (Tottenham 1–1 Fulham)",
-      "url": "https://www.flashscore.com/news/tottenham-fulham-premier-league-report-december-3-2026/zaUI1cUO/"
-     },
-     {
-      "name": "Sports Mole (bajas de Liverpool)",
-      "url": "https://www.sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/will-gravenberch-make-it-liverpool-injury-suspension-list-vs-chelsea_610373.html"
-     },
-     {
-      "name": "LFC Click (Gakpo, Gravenberch y Kerkez)",
-      "url": "https://lfcclick.com/gakpo-gravenberch-and-kerkez-fitness-update/"
-     },
-     {
-      "name": "The False 9 (Gakpo)",
-      "url": "https://thefalse9.com/2026/12/cody-gakpo-injury-update-miss-chelsea-5-december.html"
      }
     ],
-    "note": "Jornada 13 completa: Tottenham y Fulham empataron 1–1 el jueves (Muniz adelantó al Fulham y Bergvall igualó saliendo de la banca); los Spurs suben al 8.º y el Fulham queda 16.º, tres puntos arriba del descenso. Liverpool, tercero con 25, abre la Jornada 14 el sábado en Stamford Bridge. Arsenal lidera con 30 y el City es segundo con 26. Tabla calculada a partir de los resultados."
+    "note": "Sábado de golpes: el Chelsea goleó 3–0 a un Liverpool que jugó con diez desde la expulsión de Barcola, y el City solo empató 1–1 en Brentford con un gol de Igor Thiago al 88'. Villa remontó un 0–3 ante el Palace y el Hull le quitó el invicto reciente al Bournemouth. El domingo cierran Newcastle–Sunderland, Everton–Fulham y el derbi Tottenham–Arsenal. Tabla calculada a partir de los resultados."
    },
    {
     "id": "laliga",
@@ -3971,11 +3973,11 @@
      {
       "pos": 1,
       "team": "FC Barcelona",
-      "pj": 14,
-      "g": 13,
+      "pj": 15,
+      "g": 14,
       "e": 0,
       "p": 1,
-      "pts": 39
+      "pts": 42
      },
      {
       "pos": 2,
@@ -4007,10 +4009,10 @@
      {
       "pos": 5,
       "team": "Real Sociedad",
-      "pj": 14,
+      "pj": 15,
       "g": 7,
       "e": 1,
-      "p": 6,
+      "p": 7,
       "pts": 22
      },
      {
@@ -4024,15 +4026,24 @@
      },
      {
       "pos": 7,
-      "team": "Racing Santander",
-      "pj": 14,
+      "team": "Villarreal",
+      "pj": 15,
       "g": 6,
-      "e": 2,
+      "e": 3,
       "p": 6,
-      "pts": 20
+      "pts": 21
      },
      {
       "pos": 8,
+      "team": "Racing Santander",
+      "pj": 15,
+      "g": 6,
+      "e": 2,
+      "p": 7,
+      "pts": 20
+     },
+     {
+      "pos": 9,
       "team": "Alavés",
       "pj": 15,
       "g": 5,
@@ -4041,7 +4052,7 @@
       "pts": 20
      },
      {
-      "pos": 9,
+      "pos": 10,
       "team": "Athletic Club",
       "pj": 13,
       "g": 5,
@@ -4050,8 +4061,8 @@
       "pts": 19
      },
      {
-      "pos": 10,
-      "team": "Villarreal",
+      "pos": 11,
+      "team": "Rayo Vallecano",
       "pj": 14,
       "g": 5,
       "e": 3,
@@ -4059,7 +4070,16 @@
       "pts": 18
      },
      {
-      "pos": 11,
+      "pos": 12,
+      "team": "Deportivo La Coruña",
+      "pj": 15,
+      "g": 4,
+      "e": 6,
+      "p": 5,
+      "pts": 18
+     },
+     {
+      "pos": 13,
       "team": "Espanyol",
       "pj": 15,
       "g": 4,
@@ -4068,31 +4088,13 @@
       "pts": 17
      },
      {
-      "pos": 12,
+      "pos": 14,
       "team": "Osasuna",
       "pj": 14,
       "g": 4,
       "e": 4,
       "p": 6,
       "pts": 16
-     },
-     {
-      "pos": 13,
-      "team": "Rayo Vallecano",
-      "pj": 13,
-      "g": 4,
-      "e": 3,
-      "p": 6,
-      "pts": 15
-     },
-     {
-      "pos": 14,
-      "team": "Deportivo La Coruña",
-      "pj": 14,
-      "g": 3,
-      "e": 6,
-      "p": 5,
-      "pts": 15
      },
      {
       "pos": 15,
@@ -4106,10 +4108,10 @@
      {
       "pos": 16,
       "team": "Celta de Vigo",
-      "pj": 14,
+      "pj": 15,
       "g": 2,
       "e": 7,
-      "p": 5,
+      "p": 6,
       "pts": 13
      },
      {
@@ -4124,10 +4126,10 @@
      {
       "pos": 18,
       "team": "Levante",
-      "pj": 14,
+      "pj": 15,
       "g": 2,
       "e": 6,
-      "p": 6,
+      "p": 7,
       "pts": 12
      },
      {
@@ -4161,6 +4163,38 @@
         "away": "Espanyol",
         "as": 2,
         "note": "Boyé (pen.) y Toni Martínez (pen. 90+'); Riedel y Roberto Fernández; El Hilali expulsado"
+       },
+       {
+        "date": "2026-12-05",
+        "home": "Racing Santander",
+        "hs": 1,
+        "away": "Deportivo La Coruña",
+        "as": 2,
+        "note": "Canales; Quagliata y Aubameyang"
+       },
+       {
+        "date": "2026-12-05",
+        "home": "Rayo Vallecano",
+        "hs": 2,
+        "away": "Levante",
+        "as": 1,
+        "note": "De Frutos y Álvaro García; Etta Eyong"
+       },
+       {
+        "date": "2026-12-05",
+        "home": "Villarreal",
+        "hs": 3,
+        "away": "Real Sociedad",
+        "as": 1,
+        "note": "Carlos Romero, Mikautadze y Ayoze; Sucic"
+       },
+       {
+        "date": "2026-12-05",
+        "home": "FC Barcelona",
+        "hs": 4,
+        "away": "Celta de Vigo",
+        "as": 1,
+        "note": "Doblete de Raphinha; Gavi y Anthony Gordon"
        }
       ]
      },
@@ -4400,32 +4434,8 @@
     ],
     "next": {
      "label": "Jornada 15",
-     "dates": "5–7 dic",
+     "dates": "6–7 dic",
      "games": [
-      {
-       "date": "2026-12-05",
-       "time": "7:00",
-       "home": "Racing Santander",
-       "away": "Deportivo La Coruña"
-      },
-      {
-       "date": "2026-12-05",
-       "time": "9:15",
-       "home": "Rayo Vallecano",
-       "away": "Levante"
-      },
-      {
-       "date": "2026-12-05",
-       "time": "11:30",
-       "home": "Villarreal",
-       "away": "Real Sociedad"
-      },
-      {
-       "date": "2026-12-05",
-       "time": "14:00",
-       "home": "FC Barcelona",
-       "away": "Celta de Vigo"
-      },
       {
        "date": "2026-12-06",
        "time": "7:00",
@@ -4460,6 +4470,22 @@
     },
     "sources": [
      {
+      "name": "EFE vía Infobae (Racing 1–2 Depor)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/05/1-2-el-deportivo-rompe-la-racha-del-racing/"
+     },
+     {
+      "name": "La Nación (Rayo 2–1 Levante)",
+      "url": "https://www.lanacion.com.ar/deportes/canchallena/rayo-vallecano-vencio-2-1-a-levante-por-la-liga-de-espana-nid05122026/"
+     },
+     {
+      "name": "La Nación (Villarreal 3–1 Real Sociedad)",
+      "url": "https://www.lanacion.com.ar/deportes/canchallena/villarreal-vencio-3-1-a-real-sociedad-por-la-liga-de-espana-nid05122026/"
+     },
+     {
+      "name": "En Cancha (Barcelona 4–1 Celta)",
+      "url": "https://www.encancha.cl/internacional/2026/12/5/noticia-327764.html"
+     },
+     {
       "name": "Datos: Sportradar",
       "url": ""
      },
@@ -4470,25 +4496,9 @@
      {
       "name": "LaLiga (horarios J15)",
       "url": "https://www.laliga.com/noticias/horarios-de-la-decimoquinta-jornada-de-laliga-ea-sports-2026-27"
-     },
-     {
-      "name": "Fomoera (Espanyol 0–0 Getafe y posiciones)",
-      "url": "https://fomoera.com/espanyol-getafe-empate-posiciones-laliga/"
-     },
-     {
-      "name": "La Grada (crónica y clasificación J14)",
-      "url": "https://lagrada.org/laliga-26-27-jornada-14-resultados-clasificacion-cronica-resumen-partidos-espanyol-getafe-lunes/"
-     },
-     {
-      "name": "El Gol Digital (Alavés 2–2 Espanyol)",
-      "url": "https://www.elgoldigital.com/futbol/alaves/alaves-espanyol-resultado-cronica-toni-martinez-jornada-15"
-     },
-     {
-      "name": "Gidstats (Alavés–Espanyol)",
-      "url": "https://gidstats.com/es/futbol/la-liga/2026-12-04-1570473-alaves-espanyol/"
      }
     ],
-    "note": "Jornada 15 en marcha: Alavés y Espanyol empataron 2–2 el viernes en Mendizorroza; Toni Martínez igualó de penal en el descuento y el VAR le anuló otro gol al final. El Barcelona (39) recibe al Celta el sábado; Athletic–Real Madrid y Atlético–Betis son el domingo. Athletic y Rayo tienen un partido pendiente."
+    "note": "El Barcelona goleó 4–1 al Celta con doblete de Raphinha y llega a 42 puntos, ocho por encima del Atlético antes de que juegue el domingo. El Depor le ganó 2–1 al Racing en Santander con gol de Aubameyang, el Villarreal venció 3–1 a la Real Sociedad y el Rayo superó 2–1 al Levante. El domingo: Athletic–Real Madrid y Atlético–Betis."
    },
    {
     "id": "seriea",
@@ -4532,11 +4542,11 @@
      {
       "pos": 3,
       "team": "Inter",
-      "pj": 13,
+      "pj": 14,
       "g": 10,
-      "e": 2,
+      "e": 3,
       "p": 1,
-      "pts": 32
+      "pts": 33
      },
      {
       "pos": 4,
@@ -4550,20 +4560,20 @@
      {
       "pos": 5,
       "team": "Como",
-      "pj": 13,
+      "pj": 14,
       "g": 9,
       "e": 2,
-      "p": 2,
+      "p": 3,
       "pts": 29
      },
      {
       "pos": 6,
       "team": "Frosinone",
-      "pj": 13,
+      "pj": 14,
       "g": 7,
-      "e": 2,
+      "e": 3,
       "p": 4,
-      "pts": 23
+      "pts": 24
      },
      {
       "pos": 7,
@@ -4586,10 +4596,10 @@
      {
       "pos": 9,
       "team": "Napoli",
-      "pj": 13,
+      "pj": 14,
       "g": 5,
       "e": 4,
-      "p": 4,
+      "p": 5,
       "pts": 19
      },
      {
@@ -4631,20 +4641,20 @@
      {
       "pos": 14,
       "team": "Monza",
-      "pj": 13,
-      "g": 3,
+      "pj": 14,
+      "g": 4,
       "e": 1,
       "p": 9,
-      "pts": 10
+      "pts": 13
      },
      {
       "pos": 15,
       "team": "Lecce",
-      "pj": 13,
-      "g": 3,
+      "pj": 14,
+      "g": 4,
       "e": 1,
       "p": 9,
-      "pts": 10
+      "pts": 13
      },
      {
       "pos": 16,
@@ -4704,6 +4714,30 @@
         "away": "Roma",
         "as": 0,
         "note": "Pobega al 44'; Skorupski le atajó un penal a Malen"
+       },
+       {
+        "date": "2026-12-05",
+        "home": "Monza",
+        "hs": 2,
+        "away": "Como",
+        "as": 0,
+        "note": "Varela y Mangas"
+       },
+       {
+        "date": "2026-12-05",
+        "home": "Frosinone",
+        "hs": 4,
+        "away": "Inter",
+        "as": 4,
+        "note": "Inter perdía 4–2; Pio Esposito empató en el descuento"
+       },
+       {
+        "date": "2026-12-05",
+        "home": "Napoli",
+        "hs": 0,
+        "away": "Lecce",
+        "as": 1,
+        "note": "Geubbels al 10'"
        }
       ]
      },
@@ -4945,26 +4979,8 @@
     ],
     "next": {
      "label": "Jornada 14",
-     "dates": "5–7 dic",
+     "dates": "6–7 dic",
      "games": [
-      {
-       "date": "2026-12-05",
-       "time": "8:00",
-       "home": "Monza",
-       "away": "Como"
-      },
-      {
-       "date": "2026-12-05",
-       "time": "11:00",
-       "home": "Frosinone",
-       "away": "Inter"
-      },
-      {
-       "date": "2026-12-05",
-       "time": "13:45",
-       "home": "Napoli",
-       "away": "Lecce"
-      },
       {
        "date": "2026-12-06",
        "time": "5:30",
@@ -5005,6 +5021,18 @@
     },
     "sources": [
      {
+      "name": "ANSA (Frosinone 4–4 Inter)",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/serie-a-frosinone-inter-4-4_87afdecd-fc3e-4971-a8e7-e38979da03e2.html"
+     },
+     {
+      "name": "Fantacalcio (Monza 2–0 Como)",
+      "url": "https://www.fantacalcio.it/news/calcio-italia/serie-a/ultima-giornata/05_12_2026/monza-como-voti-pagelle-tabellino-fantacalcio-501610"
+     },
+     {
+      "name": "VAVEL Italia (Napoli 0–1 Lecce)",
+      "url": "https://vavel.it/calcio/2026/12/05/1282274-napoli-lecce-in-diretta-risultato-gol-e-cronaca-in-tempo-reale-in-serie-a.html"
+     },
+     {
       "name": "Datos: Sportradar",
       "url": ""
      },
@@ -5019,25 +5047,9 @@
      {
       "name": "LaPresse (Lecce 1–2 Atalanta)",
       "url": "https://www.lapresse.it/calcio/2026/11/30/serie-a-latalanta-rischia-ma-vince-a-lecce-1-2-al-via-del-mare/"
-     },
-     {
-      "name": "DAZN (Cagliari 0–1 Milan)",
-      "url": "https://www.dazn.com/it-IT/news/calcio/highlights-cagliari-milan-0-1-il-pallonetto-di-rabiot-manda-al-quarto-posto-amorim-rivedi-i-gol-su-dazn/12m5iascb9m3w1vbqtsy1toq3r"
-     },
-     {
-      "name": "Pianeta Milan (Cagliari 0–1 Milan)",
-      "url": "https://www.pianetamilan.it/cronaca-live/cagliari-milan-di-serie-a-in-diretta-live-news/"
-     },
-     {
-      "name": "DAZN (Bologna 1–0 Roma)",
-      "url": "https://www.dazn.com/it-IT/news/calcio/highlights-bologna-roma-1-0-pobega-segna-e-skorupski-ferma-malen-rivedi-il-gol-su-dazn/11fgiz1gx0n4o138ndhuic06w9"
-     },
-     {
-      "name": "Adnkronos (Bologna–Roma)",
-      "url": "https://www.adnkronos.com/sport/diretta-bologna-roma-oggi-serie-a-risultato-live_79bw83b0OXWqprUhAWbtrI"
      }
     ],
-    "note": "Jornada 14 en marcha: el Bologna le ganó 1–0 a la Roma con gol de Pobega y un penal atajado por Skorupski; es la primera derrota de la Roma de Gasperini en la liga y el Bologna sube al 7.º. El sábado el Inter (32) visita al Frosinone y el domingo la Lazio (35) recibe a la Atalanta."
+    "note": "Locura en Frosinone: el Inter perdía 4–2 y rescató el 4–4 con un doblete de Pio Esposito, el último en el descuento; queda tercero con 33. El Monza le ganó 2–0 al Como y el Lecce dio la sorpresa en Nápoles (0–1). El domingo la líder Lazio recibe a la Atalanta y juegan Juventus y Milan."
    },
    {
     "id": "champions",
@@ -6750,7 +6762,7 @@
      "ligamx"
     ],
     "color": "oklch(72% 0.13 252)",
-    "note": "Empató 0–0 con Chivas en la ida y está obligado a ganar el domingo 6 (20:07 h) en el Akron, porque el empate global favorece al líder. Cuypers y Rossi ya entrenaron normal y podrían ser convocados; el Toro Guzmán y Orbelín hicieron trabajo diferenciado y se definen el sábado. Pitará Fernando Hernández."
+    "note": "Este domingo 6 (20:07 h) visita a Chivas en el Akron con el global 0–0, así que solo le sirve ganar; el rival en la final sería Cruz Azul, que eliminó al Toluca. TV Azteca reporta que Cuypers, Rossi, Orbelín Pineda y Érick Aguirre ya tienen alta médica y van a la convocatoria, aunque quizá arranquen en la banca. Andrada tiene molestias en el menisco y Luis Cárdenas sería el portero."
    },
    {
     "team": "Liverpool",
@@ -6761,7 +6773,7 @@
      "champions"
     ],
     "color": "oklch(65% 0.19 25)",
-    "note": "Es tercero con 25 puntos tras el 2–1 al Sunderland y hoy sábado visita al Chelsea (6:30 h) con poco descanso. Gakpo (muslo), Gravenberch (talón) y Ekitike (Aquiles) están fuera, pero Kerkez está disponible tras su golpe en el hombro; Iraola decidirá la rotación según la recuperación. El miércoles 9 recibe al Porto en Champions."
+    "note": "Cayó 3–0 en Stamford Bridge con goles de Caicedo, Emegha y Estêvão, y jugó media hora con diez por la expulsión de Barcola; Iraola admitió que fue su peor primer tiempo de la temporada. Sigue tercero con 25 puntos, a cinco del Arsenal. Barcola y Mac Allister (quinta amarilla) se perderán el siguiente partido de liga ante el Leeds, pero Barcola sí puede jugar el miércoles 9 contra el Porto en Champions."
    },
    {
     "team": "Dallas Cowboys",
@@ -6771,7 +6783,7 @@
      "nfl"
     ],
     "color": "oklch(80% 0.05 245)",
-    "note": "Semana libre antes de visitar a Seattle el lunes 7 a las 19:15 h. Tyler Booker podría volver tras dos juegos fuera por el tobillo; KaVontae Turpin (dedo del pie) y Jonathan Mingo (tobillo) están descartados, Camden Brown faltó por enfermedad y T.J. Bass ya fue operado de la rodilla. El reporte final sale el sábado."
+    "note": "Visita a Seattle el lunes 7 a las 19:15 h tras su semana libre. En el reporte final quedaron fuera Jake Ferguson (rodilla y tobillo), KaVontae Turpin, T.J. Bass, Jonathan Mingo y L.T. Overton; Tyler Booker (tobillo) es duda tras entrenar limitado toda la semana. Quinnen Williams y P.J. Locke jugarán sin restricciones."
    }
   ]
  }

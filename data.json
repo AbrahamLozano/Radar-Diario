@@ -23,38 +23,6 @@
  },
  "keyDates": [
   {
-   "date": "2026-12-08",
-   "label": "Salen los audífonos Nothing Ear (note) con grabación por IA"
-  },
-  {
-   "date": "2026-12-08",
-   "label": "Termina el periodo gratis de Devin para escritorio y CLI"
-  },
-  {
-   "date": "2026-12-08",
-   "label": "Evento Pokémon GO × Pokémon Champions (8–14 dic)"
-  },
-  {
-   "date": "2026-12-08",
-   "label": "Champions League, Jornada 6 (8–9 dic): Barcelona–Man City y Arsenal–Real Madrid"
-  },
-  {
-   "date": "2026-12-08",
-   "label": "Arc Raiders estrena Ceasefire, su modo permanente sin PvP"
-  },
-  {
-   "date": "2026-12-08",
-   "label": "NeurIPS 2026 en Sídney, Atlanta y París (8–11 dic)"
-  },
-  {
-   "date": "2026-12-08",
-   "label": "World VFX Day: 15 horas gratis en YouTube desde Dublín"
-  },
-  {
-   "date": "2026-12-08",
-   "label": "LAGS Awards 2026: premios del Latin American Games Showcase, 18:00 h (cuatro juegos con presencia mexicana)"
-  },
-  {
    "date": "2026-12-09",
    "label": "Cierra la votación del público de The Game Awards, 20:00 h"
   },
@@ -73,6 +41,14 @@
   {
    "date": "2026-12-09",
    "label": "Sony revela la lista completa de PS Plus Extra y Premium de diciembre"
+  },
+  {
+   "date": "2026-12-09",
+   "label": "Day of the Devs: The Game Awards Edition"
+  },
+  {
+   "date": "2026-12-09",
+   "label": "Estreno de «Sing: Holiday Dance Off» en Netflix"
   },
   {
    "date": "2026-12-10",
@@ -172,6 +148,10 @@
    "approx": true
   },
   {
+   "date": "2026-12-31",
+   "label": "Arkheron apaga sus servidores (reembolso completo)"
+  },
+  {
    "date": "2027-01-03",
    "label": "Gala de los Critics Choice Awards, Santa Mónica"
   },
@@ -222,6 +202,10 @@
    "label": "Estreno de Ice Age: Boiling Point"
   },
   {
+   "date": "2027-02-11",
+   "label": "Estreno en Japón de «ghost – end of night» (Madhouse)"
+  },
+  {
    "date": "2027-02-19",
    "label": "Estreno de CoComelon: The Movie"
   },
@@ -238,15 +222,145 @@
    "label": "Sale Kirby and the World Beyond (Switch 2)"
   },
   {
+   "date": "2027-04-20",
+   "label": "Estreno de «Motel Transylvania» en Netflix"
+  },
+  {
    "date": "2027-04-22",
    "label": "Sale Kitaria Fables 2"
   },
   {
    "date": "2027-06-18",
    "label": "Estreno de «Spider-Man: Beyond the Spider-Verse» en cines e IMAX"
+  },
+  {
+   "date": "2027-07-22",
+   "label": "Sale Corpse Party II: Darkness Distortion"
   }
  ],
  "editions": [
+  {
+   "id": "2026-12-09",
+   "label": "Miércoles 9 dic 2026",
+   "summary": "Los Vaqueros perdieron 36–10 en Seattle, quedan 5–8 y prácticamente fuera de playoffs. En la Champions, el Barcelona le ganó 2–1 al Manchester City y el Slavia Praga dio la sorpresa con un 5–3 en Múnich; hoy a las 14:00 h Liverpool recibe al Porto en Anfield. En gaming, Arkheron cierra a una semana de su estreno y Corpse Party II se va a julio de 2027; en animación, primer avance de la película «Pokémon: Wild Card» y GKIDS compra «ghost – end of night». Día tranquilo en desarrollo 3D y en UX.",
+   "items": [
+    {
+     "topic": "gaming",
+     "date": "2026-12-08",
+     "tag": "Cierre",
+     "lead": true,
+     "title": "Arkheron se apaga a una semana de salir y Bonfire Studios cierra",
+     "summary": "El juego de Bonfire Studios, el estudio de Rob Pardo (exdirectivo de Blizzard), apenas llevaba una semana en acceso anticipado y sus servidores se apagarán el 31 de diciembre. El estudio promete reembolso completo del juego y de sus compras, y mientras tanto un pase gratuito permite jugarlo a todos.",
+     "sources": [
+      {
+       "name": "PlayStation LifeStyle",
+       "url": "https://www.playstationlifestyle.net/2026/12/08/ps5-game-arkheron-shutting-down-refunds-offered"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-08",
+     "tag": "Retraso",
+     "title": "Corpse Party II: Darkness Distortion se retrasa al 22 de julio de 2027",
+     "summary": "XSEED Games y MAGES. movieron el juego de terror de 2026 a julio de 2027 en América, con un tráiler nuevo. Saldrá en PS5, PS4, Switch, Switch 2 y PC; en Switch 2 y PC solo en digital.",
+     "sources": [
+      {
+       "name": "PlayStation LifeStyle",
+       "url": "https://www.playstationlifestyle.net/2026/12/08/corpse-party-ii-ps5-release-date-delay"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-08",
+     "tag": "Anuncio",
+     "title": "Anuncian Imperium Romanum II, secuela del city builder romano de 2008",
+     "summary": "Kalypso Media y Glinda Games presentaron el juego con un tráiler: serás un gobernador romano que convierte asentamientos en ciudades en Galia, Cartago, Italia y Grecia. Llega en 2027 a PS5, Xbox Series y PC, con campaña, modo libre y cooperativo para dos.",
+     "sources": [
+      {
+       "name": "PlayStation LifeStyle",
+       "url": "https://www.playstationlifestyle.net/2026/12/08/imperium-romanum-ii-ps5-release-window"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-08",
+     "tag": "Tráiler",
+     "lead": true,
+     "title": "Primer avance de «Pokémon: Wild Card», animada por CloverWorks",
+     "summary": "The Pokémon Company mostró a Mikiya, un jugador de cartas, en un duelo sobre un puente de Fukuoka; es la primera producción de Pokémon ambientada en nuestro mundo. La dirige Katsuhiko Kitada y se estrena en Japón en el verano de 2027, sin fecha aún para América.",
+     "sources": [
+      {
+       "name": "Cartoon Brew",
+       "url": "https://www.cartoonbrew.com/feature-film/pokemon-wild-card-teaser-270293.html"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-08",
+     "tag": "Distribución",
+     "title": "GKIDS compra «ghost – end of night», debut del director de One Punch Man",
+     "summary": "Es el primer largometraje de Shingo Natsume, producido por Bandai Namco Filmworks y animado por Madhouse, que pasó por Sitges, Busan y Tokio. Se estrena en Japón el 11 de febrero de 2027; GKIDS aún no da fecha para Norteamérica.",
+     "sources": [
+      {
+       "name": "Cartoon Brew",
+       "url": "https://www.cartoonbrew.com/distribution/gkids-acquires-ghost-end-of-night-270318.html"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-07",
+     "tag": "Streaming",
+     "title": "Netflix revela «Eddie and the Beanstalk», de Rich Moore y Skydance",
+     "summary": "La película del director de «Zootopia» cierra en 2027 el acuerdo entre Netflix y Skydance Animation. En el mismo paquete, «Motel Transylvania» llega el 20 de abril de 2027 y el especial «Sing: Holiday Dance Off» se estrena este 9 de diciembre.",
+     "sources": [
+      {
+       "name": "Cartoon Brew",
+       "url": "https://www.cartoonbrew.com/streaming/netflix-eddie-and-the-beanstalk-kids-and-family-slate-270184.html"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-07",
+     "tag": "Modelo abierto",
+     "lead": true,
+     "title": "Cohere lanza Transcribe 2: transcripción abierta en 14 idiomas, también en versión Nano",
+     "summary": "El modelo de 2,000 millones de parámetros transcribe con marcas de tiempo por palabra, detecta el idioma y ofrece transcripción literal o limpia; la versión Nano, de 450 millones, sirve para equipos modestos. Ambos son de pesos abiertos, útiles para subtitular clases o entrevistas sin depender de la nube.",
+     "sources": [
+      {
+       "name": "Cohere",
+       "url": "https://cohere.com/blog/transcribe-2"
+      },
+      {
+       "name": "No Code MBA (registro de lanzamientos)",
+       "url": "https://www.nocode.mba/ai-release-tracker/releases/cohere-transcribe-2"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-07",
+     "tag": "Video",
+     "title": "Alibaba presenta HappyWan, generador de video todo en uno",
+     "summary": "El modelo hace video desde texto, imagen o referencias y también extiende clips, en 480p, 720p o 1080p y hasta 45 segundos por pieza. Está disponible en Model Studio de Alibaba Cloud.",
+     "sources": [
+      {
+       "name": "Alibaba Cloud Model Studio",
+       "url": "https://help.aliyun.com/en/model-studio/newly-released-models"
+      },
+      {
+       "name": "No Code MBA",
+       "url": "https://www.nocode.mba/ai-release-tracker/releases/happywan"
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-08",
    "label": "Martes 8 dic 2026",
@@ -2502,280 +2616,10 @@
      ]
     }
    ]
-  },
-  {
-   "id": "2026-11-25",
-   "label": "Miércoles 25 nov 2026",
-   "summary": "Sony confirmó que GTA VI es el mayor lanzamiento en la historia de PlayStation y abrieron las nominaciones de los Steam Awards. Blender presentó su plan para llegar a tabletas, Canva abrió su motor de diseño a cualquier agente de IA y un récord de 38 películas, con la mexicana Soy Frankelda, aspira al Oscar de animación. En deportes, el Real Madrid goleó 5–1 al PSV y hoy juegan Liverpool en Brujas y Rayados ante el América en la ida de cuartos.",
-   "items": [
-    {
-     "topic": "gaming",
-     "date": "2026-11-24",
-     "tag": "GTA VI",
-     "lead": true,
-     "title": "Sony: GTA VI es el lanzamiento más grande en la historia de PlayStation",
-     "summary": "Sony informó que más de 39 millones de jugadores únicos ya entraron a GTA VI en PS5, con el récord de jugadores simultáneos de cualquier juego de la consola. En sus primeros días sumó unos 683 millones de horas jugadas, cerca de 17 horas por persona, y fue el primer juego que se abrió en el 70% de las PS5 nuevas.",
-     "sources": [
-      {
-       "name": "GamesRadar+",
-       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-the-biggest-launch-in-playstation-history-with-sony-reporting-more-than-39-million-unique-players-playing-rockstars-new-game-on-ps5/"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-11-23",
-     "tag": "Steam Awards",
-     "title": "Abren las nominaciones de los Steam Awards 2026, con un duelo de juegos del año",
-     "summary": "Para celebrar diez años de sus premios, Valve agregó una categoría especial que enfrenta a todos sus juegos del año anteriores, de GTA V y The Witcher 3 a Baldur's Gate 3 y Hollow Knight: Silksong. Hay tres categorías nuevas, entre ellas una para simuladores de trabajo. Las nominaciones cierran el 30 de noviembre y los ganadores se anuncian el 2 de enero.",
-     "sources": [
-      {
-       "name": "PC Gamer",
-       "url": "https://www.pcgamer.com/games/2026-steam-awards-pit-the-goty-winners-of-the-past-10-years-against-each-other-in-an-all-out-battle-for-supremacy/"
-      },
-      {
-       "name": "TweakTown",
-       "url": "https://www.tweaktown.com/news/114864/steam-awards-2026-nominations-open-with-new-categories-and-a-hall-of-fame-vote-for-game-of-the-decade/index.html"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-11-24",
-     "tag": "The Witcher 4",
-     "title": "CD Projekt compara el salto de The Witcher 4 con el de GTA V a GTA VI",
-     "summary": "En su reporte trimestral, el co-CEO Michał Nowakowski dijo que espera un salto generacional respecto a The Witcher 3 de tamaño parecido al que dio Rockstar entre GTA V y GTA VI. El estudio sigue sin fecha concreta, apuntando a 2028, y reveló un acuerdo de marketing con Sony para el juego.",
-     "sources": [
-      {
-       "name": "VGC",
-       "url": "https://www.videogameschronicle.com/news/cdpr-claims-leap-to-witcher-4-is-comparable-to-leap-from-gta-5-to-gta-6/"
-      },
-      {
-       "name": "TweakTown",
-       "url": "https://www.tweaktown.com/news/114869/witcher-4s-evolution-similar-to-gta-5s-leap-to-gta-6-cd-projekt-says/index.html"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-11-24",
-     "tag": "Blender",
-     "lead": true,
-     "title": "Blender presenta su plan para llegar a tabletas",
-     "summary": "El equipo de Blender publicó la hoja de ruta de su primera versión para tabletas: empezará en tabletas Android de gama alta y iPads con chip M, con soporte táctil y de lápiz, una interfaz compacta centrada en el viewport y una rueda radial para las teclas modificadoras. Al principio seguirá pidiendo teclado y ratón o trackpad, y las funciones irán llegando por casos de uso como escultura y storyboard.",
-     "sources": [
-      {
-       "name": "Blender Developers Blog",
-       "url": "https://code.blender.org/2026/11/tablet-path-to-release/"
-      },
-      {
-       "name": "BlenderNation",
-       "url": "https://www.blendernation.com/2026/11/24/blender-on-tablet-the-plan-for-a-first-release/"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-11-24",
-     "tag": "Godot",
-     "title": "Godot 4.8 llega a su beta 5, probablemente la última antes del RC",
-     "summary": "La nueva beta se enfoca en estabilidad: cierra los últimos bloqueos del lanzamiento y corrige errores del editor, la latencia de micrófono en PulseAudio y el jitter del escalado MetalFX. Ojo si usas C#: la versión .NET ahora pide .NET 10 o superior.",
-     "sources": [
-      {
-       "name": "GameDev.net (blog de Godot)",
-       "url": "https://gamedev.net/news/7318-dev-snapshot-godot-48-beta-5"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-11-24",
-     "tag": "Escultura gratis",
-     "title": "SculptForge 0.9.3, escultura digital libre con puente a Blender",
-     "summary": "SculptForge es una alternativa gratuita y de código abierto a ZBrush para Windows, macOS y Linux, sin cuenta ni suscripción. Trae SubTools, subdivisiones, capas, dyntopo, remallado voxel, retopología, polypaint y horneado de mapas, y un add-on que manda modelos de ida y vuelta a Blender en un clic.",
-     "sources": [
-      {
-       "name": "BlenderNation",
-       "url": "https://www.blendernation.com/2026/11/24/sculptforge-0-9-3-a-free-open-source-sculpting-app-with-a-two-way-blender-bridge/"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-11-23",
-     "tag": "Motor libre",
-     "title": "Sale O3DE 26.10 con editor en Qt 6 y soporte para Apple Silicon",
-     "summary": "Open 3D Engine, el motor libre que nació de Lumberyard, pasó su editor a Qt 6, añadió builds experimentales para Mac con Apple Silicon y soporte inicial de Wayland. También cambió a PhysX 5 y suma GTAO como opción de oclusión ambiental.",
-     "sources": [
-      {
-       "name": "GameFromScratch",
-       "url": "https://gamefromscratch.com/o3de-26-10-released/"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-11-23",
-     "tag": "Oscar 2027",
-     "lead": true,
-     "mx": true,
-     "title": "Récord de 38 películas animadas aspiran al Oscar; Soy Frankelda va por México",
-     "summary": "La Academia aceptó 38 largometrajes animados para la próxima entrega, la cifra más alta de su historia. Entre ellos están Toy Story 5, Hoppers y Hexed, y el único latinoamericano es Soy Frankelda, el stop motion de los hermanos Ambriz. Las nominaciones se anuncian el 21 de enero de 2027.",
-     "sources": [
-      {
-       "name": "Cartoon Brew",
-       "url": "https://www.cartoonbrew.com/awards/record-38-animated-features-eligible-for-oscars-269705.html"
-      },
-      {
-       "name": "Zócalo (Agencia Reforma)",
-       "url": "https://www.zocalo.com.mx/hacen-historia-rumbo-al-oscar-2027-rompen-marcas-animacion-y-cine-internacional/"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-11-24",
-     "tag": "Streaming",
-     "title": "CBeebies tendrá su propio espacio dentro de Netflix",
-     "summary": "La BBC probará una sección con la marca CBeebies en Netflix Reino Unido desde el 2 de diciembre, con series como Hey Duggee y Teletubbies. Parte del catálogo también se ofrecerá fuera de ese país y Netflix financiará algunas producciones nuevas del canal infantil.",
-     "sources": [
-      {
-       "name": "The Star (Reuters)",
-       "url": "https://www.thestar.com.my/tech/tech-news/2026/11/24/bbc-to-trial-cbeebies-shows-on-netflix-in-new-streaming-partnership"
-      },
-      {
-       "name": "Variety",
-       "url": "https://variety.com/2026/tv/news/netflix-bbc-deal-preschool-shows-new-commissions-1236956807/"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-11-24",
-     "tag": "Aardman 50",
-     "title": "La BBC prepara un documental navideño por los 50 años de Aardman",
-     "summary": "Cracking Job Gromit: Aardman at 50 repasará medio siglo del estudio desde la aparición de Morph en 1976. Tendrá material inédito, bocetos de archivo, animación nueva y acceso detrás de cámaras a Wallace & Gromit, Shaun the Sheep y Chicken Run; se estrena en Navidad en BBC One.",
-     "sources": [
-      {
-       "name": "Televisual",
-       "url": "https://www.televisual.com/news/bbc-preps-50-years-of-aardman-celebration/"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-11-23",
-     "tag": "Nueva serie",
-     "title": "Titmouse adaptará el cómic Fireborn como serie animada",
-     "summary": "El estudio de Lower Decks y The Legend of Vox Machina desarrolla una serie de Fireborn, el cómic de Image sobre el hijo adolescente de un multimillonario que se fusiona con un huevo de dragón. Buscan un look de cómic noventero con guiños a los videojuegos de 16 bits.",
-     "sources": [
-      {
-       "name": "Graphic Policy",
-       "url": "https://graphicpolicy.com/2026/11/23/curt-pires-franklin-jonas-and-patrick-mulhollands-fireborn-is-being-developed-by-titmouse-as-an-animated-series/"
-      },
-      {
-       "name": "Comics Beat",
-       "url": "https://www.comicsbeat.com/titmouse-animation-set-to-develop-fireborn-animated-series/"
-      }
-     ]
-    },
-    {
-     "topic": "ux",
-     "date": "2026-11-24",
-     "tag": "Canva + agentes",
-     "lead": true,
-     "title": "Canva abre su motor de diseño a cualquier agente de IA",
-     "summary": "Canva liberó para todos su servidor MCP, sin lista de espera, y sumó APIs REST y una herramienta de línea de comandos para generar diseños editables, imágenes y video, quitar fondos, separar capas y exportar. También abre a terceros su modelo de imagen Craft y agrega cuentas de servicio para automatizaciones.",
-     "sources": [
-      {
-       "name": "The Next Web",
-       "url": "https://thenextweb.com/news/canva-mcp-ai-agents-developers"
-      },
-      {
-       "name": "Canva Newsroom",
-       "url": "https://www.canva.com/newsroom/news/canva-mcp-update/"
-      }
-     ]
-    },
-    {
-     "topic": "ux",
-     "date": "2026-11-24",
-     "tag": "Sistemas de diseño",
-     "title": "Sin contexto, los agentes de código ignoran los componentes aprobados",
-     "summary": "Un estudio de DesignVerse en 15 bases de código empresariales encontró que dos agentes populares usaron los componentes internos aprobados solo entre 55% y 59% de las veces; en el resto inventaron piezas o tomaron librerías públicas. El estudio lo hizo un proveedor que vende la solución, pero ilustra el riesgo para los sistemas de diseño cuando la IA genera interfaces.",
-     "sources": [
-      {
-       "name": "The Next Web",
-       "url": "https://thenextweb.com/news/designverse-ai-coding-drift-report-legacy-codebases"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-11-23",
-     "tag": "Nuevo modelo",
-     "lead": true,
-     "title": "Z.ai lanza GLM-5.4, con visión y contexto de un millón de tokens",
-     "summary": "La china Z.ai presentó GLM-5.4, un modelo de 750 mil millones de parámetros que reutiliza bloques de capas para razonar más sin crecer en tamaño, y que ahora lee capturas e imágenes para programar interfaces. Por ahora solo está en sus planes de código y su chat; la API y los pesos abiertos llegarán después.",
-     "sources": [
-      {
-       "name": "DEV Community",
-       "url": "https://dev.to/delimitter/zai-releases-glm-54-its-first-loop-transformer-flagship-at-750b-parameters-onf"
-      },
-      {
-       "name": "Z.ai",
-       "url": "https://z.ai/blog/glm-5.4"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-11-23",
-     "tag": "Google",
-     "title": "El Modo IA del buscador de Google se conecta a Drive, Wallet y Gemini",
-     "summary": "Google amplió la personalización del Modo IA con conexiones opcionales a Google Drive (Docs, Sheets y PDF), Google Wallet en solo lectura y la app de Gemini. Se activan desde los ajustes de apps conectadas y se están desplegando de forma gradual; un icono mostrará qué contexto se usó en cada respuesta.",
-     "sources": [
-      {
-       "name": "9to5Google",
-       "url": "https://9to5google.com/2026/11/23/ai-mode-wallet-gemini/"
-      },
-      {
-       "name": "Make Tech Easier",
-       "url": "https://maketecheasier.com/google-ai-mode-wallet-drive-gemini-connections/"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-11-24",
-     "tag": "IA para pymes",
-     "title": "OpenAI paga a expertos locales para enseñar IA a pequeños negocios",
-     "summary": "OpenWorks es un piloto en 20 ciudades de Estados Unidos que paga a personas con experiencia en IA para asesorar gratis a restaurantes, tiendas y talleres, y para dar un taller comunitario. Los negocios reciben además tres meses de ChatGPT Business.",
-     "sources": [
-      {
-       "name": "The Rundown AI",
-       "url": "https://www.therundown.ai/news/openai-openworks-small-business-ai-pilot"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-11-24",
-     "tag": "Gadgets",
-     "title": "Nothing presenta audífonos cuyo estuche graba y transcribe reuniones",
-     "summary": "Los Ear (note) tienen un botón de grabación en el estuche para capturar y transcribir con IA conversaciones, llamadas y clases. Salen el 8 de diciembre; el precio no se ha revelado y podría haber suscripción.",
-     "sources": [
-      {
-       "name": "Tech Times",
-       "url": "https://www.techtimes.com/articles/331406/20261124/nothing-ear-note-unveiled-earbuds-ai-recorder-charging-case-set-debut-soon.htm"
-      }
-     ]
-    }
-   ]
   }
  ],
  "sports": {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "intro": "Tabla general y resultados de cada liga. Los resultados se acumulan cada noche y las ligas siguen de una temporada a la siguiente (la Liga MX pasa del Apertura al Clausura). Las jornadas anteriores al 3 de noviembre no están cargadas.",
   "leagues": [
    {
@@ -5209,7 +5053,7 @@
     "sport": "soccer",
     "name": "Champions League",
     "season": "2026/27",
-    "phase": "Fase liga · Jornada 5 de 8",
+    "phase": "Fase liga · Jornada 6 de 8",
     "zones": [
      {
       "from": 1,
@@ -5233,6 +5077,17 @@
     "standings": [
      {
       "pos": 1,
+      "team": "FC Barcelona",
+      "pj": 6,
+      "g": 5,
+      "e": 0,
+      "p": 1,
+      "gf": 20,
+      "gc": 8,
+      "pts": 15
+     },
+     {
+      "pos": 2,
       "team": "Real Madrid",
       "pj": 5,
       "g": 5,
@@ -5243,18 +5098,18 @@
       "pts": 15
      },
      {
-      "pos": 2,
+      "pos": 3,
       "team": "PSG",
-      "pj": 5,
+      "pj": 6,
       "g": 4,
-      "e": 1,
+      "e": 2,
       "p": 0,
-      "gf": 22,
-      "gc": 7,
-      "pts": 13
+      "gf": 23,
+      "gc": 8,
+      "pts": 14
      },
      {
-      "pos": 3,
+      "pos": 4,
       "team": "Como",
       "pj": 5,
       "g": 4,
@@ -5262,17 +5117,6 @@
       "p": 1,
       "gf": 20,
       "gc": 6,
-      "pts": 12
-     },
-     {
-      "pos": 4,
-      "team": "FC Barcelona",
-      "pj": 5,
-      "g": 4,
-      "e": 0,
-      "p": 1,
-      "gf": 18,
-      "gc": 7,
       "pts": 12
      },
      {
@@ -5310,28 +5154,39 @@
      },
      {
       "pos": 8,
-      "team": "Manchester City",
-      "pj": 5,
-      "g": 3,
-      "e": 1,
-      "p": 1,
-      "gf": 14,
-      "gc": 9,
-      "pts": 10
-     },
-     {
-      "pos": 9,
       "team": "Sporting de Lisboa",
-      "pj": 5,
+      "pj": 6,
       "g": 3,
-      "e": 1,
+      "e": 2,
       "p": 1,
       "gf": 10,
       "gc": 6,
+      "pts": 11
+     },
+     {
+      "pos": 9,
+      "team": "Aston Villa",
+      "pj": 6,
+      "g": 3,
+      "e": 1,
+      "p": 2,
+      "gf": 13,
+      "gc": 8,
       "pts": 10
      },
      {
       "pos": 10,
+      "team": "Manchester City",
+      "pj": 6,
+      "g": 3,
+      "e": 1,
+      "p": 2,
+      "gf": 15,
+      "gc": 11,
+      "pts": 10
+     },
+     {
+      "pos": 11,
       "team": "Dortmund",
       "pj": 5,
       "g": 3,
@@ -5342,18 +5197,18 @@
       "pts": 10
      },
      {
-      "pos": 11,
-      "team": "Aston Villa",
-      "pj": 5,
+      "pos": 12,
+      "team": "Galatasaray",
+      "pj": 6,
       "g": 3,
-      "e": 0,
+      "e": 1,
       "p": 2,
       "gf": 12,
-      "gc": 7,
-      "pts": 9
+      "gc": 12,
+      "pts": 10
      },
      {
-      "pos": 12,
+      "pos": 13,
       "team": "Inter",
       "pj": 5,
       "g": 3,
@@ -5364,40 +5219,51 @@
       "pts": 9
      },
      {
-      "pos": 13,
-      "team": "Brujas",
-      "pj": 5,
-      "g": 3,
-      "e": 0,
-      "p": 2,
-      "gf": 11,
-      "gc": 10,
-      "pts": 9
-     },
-     {
       "pos": 14,
-      "team": "Galatasaray",
-      "pj": 5,
+      "team": "Brujas",
+      "pj": 6,
       "g": 3,
       "e": 0,
-      "p": 2,
-      "gf": 9,
-      "gc": 9,
+      "p": 3,
+      "gf": 12,
+      "gc": 12,
       "pts": 9
      },
      {
       "pos": 15,
-      "team": "Bayern Múnich",
-      "pj": 5,
-      "g": 2,
-      "e": 2,
-      "p": 1,
+      "team": "Villarreal",
+      "pj": 6,
+      "g": 3,
+      "e": 0,
+      "p": 3,
       "gf": 13,
-      "gc": 7,
-      "pts": 8
+      "gc": 16,
+      "pts": 9
      },
      {
       "pos": 16,
+      "team": "Bayern Múnich",
+      "pj": 6,
+      "g": 2,
+      "e": 2,
+      "p": 2,
+      "gf": 16,
+      "gc": 12,
+      "pts": 8
+     },
+     {
+      "pos": 17,
+      "team": "Manchester United",
+      "pj": 6,
+      "g": 2,
+      "e": 2,
+      "p": 2,
+      "gf": 11,
+      "gc": 11,
+      "pts": 8
+     },
+     {
+      "pos": 18,
       "team": "Fenerbahçe",
       "pj": 5,
       "g": 2,
@@ -5408,7 +5274,7 @@
       "pts": 8
      },
      {
-      "pos": 17,
+      "pos": 19,
       "team": "VfB Stuttgart",
       "pj": 5,
       "g": 2,
@@ -5419,7 +5285,7 @@
       "pts": 7
      },
      {
-      "pos": 18,
+      "pos": 20,
       "team": "Atlético de Madrid",
       "pj": 5,
       "g": 2,
@@ -5430,18 +5296,40 @@
       "pts": 7
      },
      {
-      "pos": 19,
-      "team": "Manchester United",
-      "pj": 5,
+      "pos": 21,
+      "team": "Viking FK",
+      "pj": 6,
       "g": 2,
       "e": 1,
-      "p": 2,
-      "gf": 10,
-      "gc": 10,
+      "p": 3,
+      "gf": 12,
+      "gc": 14,
       "pts": 7
      },
      {
-      "pos": 20,
+      "pos": 22,
+      "team": "Napoli",
+      "pj": 6,
+      "g": 2,
+      "e": 1,
+      "p": 3,
+      "gf": 10,
+      "gc": 14,
+      "pts": 7
+     },
+     {
+      "pos": 23,
+      "team": "RB Leipzig",
+      "pj": 6,
+      "g": 2,
+      "e": 1,
+      "p": 3,
+      "gf": 9,
+      "gc": 13,
+      "pts": 7
+     },
+     {
+      "pos": 24,
       "team": "Bodø/Glimt",
       "pj": 5,
       "g": 2,
@@ -5452,7 +5340,18 @@
       "pts": 7
      },
      {
-      "pos": 21,
+      "pos": 25,
+      "team": "Roma",
+      "pj": 6,
+      "g": 1,
+      "e": 3,
+      "p": 2,
+      "gf": 12,
+      "gc": 10,
+      "pts": 6
+     },
+     {
+      "pos": 26,
       "team": "LASK Linz",
       "pj": 5,
       "g": 2,
@@ -5463,7 +5362,7 @@
       "pts": 6
      },
      {
-      "pos": 22,
+      "pos": 27,
       "team": "FC Porto",
       "pj": 5,
       "g": 2,
@@ -5474,40 +5373,7 @@
       "pts": 6
      },
      {
-      "pos": 23,
-      "team": "RB Leipzig",
-      "pj": 5,
-      "g": 2,
-      "e": 0,
-      "p": 3,
-      "gf": 8,
-      "gc": 12,
-      "pts": 6
-     },
-     {
-      "pos": 24,
-      "team": "Villarreal",
-      "pj": 5,
-      "g": 2,
-      "e": 0,
-      "p": 3,
-      "gf": 9,
-      "gc": 14,
-      "pts": 6
-     },
-     {
-      "pos": 25,
-      "team": "Roma",
-      "pj": 5,
-      "g": 1,
-      "e": 2,
-      "p": 2,
-      "gf": 12,
-      "gc": 10,
-      "pts": 5
-     },
-     {
-      "pos": 26,
+      "pos": 28,
       "team": "Shakhtar Donetsk",
       "pj": 5,
       "g": 1,
@@ -5518,29 +5384,18 @@
       "pts": 4
      },
      {
-      "pos": 27,
-      "team": "Viking FK",
-      "pj": 5,
+      "pos": 29,
+      "team": "Slavia Prague",
+      "pj": 6,
       "g": 1,
       "e": 1,
-      "p": 3,
-      "gf": 9,
-      "gc": 12,
-      "pts": 4
-     },
-     {
-      "pos": 28,
-      "team": "Napoli",
-      "pj": 5,
-      "g": 1,
-      "e": 1,
-      "p": 3,
-      "gf": 8,
+      "p": 4,
+      "gf": 10,
       "gc": 13,
       "pts": 4
      },
      {
-      "pos": 29,
+      "pos": 30,
       "team": "Lille",
       "pj": 5,
       "g": 1,
@@ -5551,7 +5406,7 @@
       "pts": 4
      },
      {
-      "pos": 30,
+      "pos": 31,
       "team": "PSV Eindhoven",
       "pj": 5,
       "g": 1,
@@ -5562,40 +5417,40 @@
       "pts": 4
      },
      {
-      "pos": 31,
-      "team": "AEK Athens",
-      "pj": 5,
-      "g": 1,
-      "e": 0,
-      "p": 4,
-      "gf": 5,
-      "gc": 12,
-      "pts": 3
-     },
-     {
       "pos": 32,
-      "team": "Feyenoord",
-      "pj": 5,
+      "team": "AEK Athens",
+      "pj": 6,
       "g": 1,
-      "e": 0,
+      "e": 1,
       "p": 4,
-      "gf": 4,
-      "gc": 12,
-      "pts": 3
+      "gf": 8,
+      "gc": 15,
+      "pts": 4
      },
      {
       "pos": 33,
-      "team": "Sabah Masazir",
-      "pj": 5,
+      "team": "Feyenoord",
+      "pj": 6,
       "g": 1,
       "e": 0,
-      "p": 4,
-      "gf": 5,
-      "gc": 14,
+      "p": 5,
+      "gf": 6,
+      "gc": 15,
       "pts": 3
      },
      {
       "pos": 34,
+      "team": "Sabah Masazir",
+      "pj": 6,
+      "g": 1,
+      "e": 0,
+      "p": 5,
+      "gf": 7,
+      "gc": 18,
+      "pts": 3
+     },
+     {
+      "pos": 35,
       "team": "Lens",
       "pj": 5,
       "g": 1,
@@ -5604,17 +5459,6 @@
       "gf": 5,
       "gc": 19,
       "pts": 3
-     },
-     {
-      "pos": 35,
-      "team": "Slavia Prague",
-      "pj": 5,
-      "g": 0,
-      "e": 1,
-      "p": 4,
-      "gf": 5,
-      "gc": 10,
-      "pts": 1
      },
      {
       "pos": 36,
@@ -5629,6 +5473,77 @@
      }
     ],
     "rounds": [
+     {
+      "label": "Jornada 6",
+      "dates": "8–9 dic",
+      "games": [
+       {
+        "date": "2026-12-08",
+        "home": "Viking FK",
+        "hs": 3,
+        "away": "Feyenoord",
+        "as": 2
+       },
+       {
+        "date": "2026-12-08",
+        "home": "Villarreal",
+        "hs": 4,
+        "away": "Sabah Masazir",
+        "as": 2
+       },
+       {
+        "date": "2026-12-08",
+        "home": "AEK Athens",
+        "hs": 3,
+        "away": "Galatasaray",
+        "as": 3
+       },
+       {
+        "date": "2026-12-08",
+        "home": "Roma",
+        "hs": 0,
+        "away": "Sporting de Lisboa",
+        "as": 0
+       },
+       {
+        "date": "2026-12-08",
+        "home": "Aston Villa",
+        "hs": 1,
+        "away": "PSG",
+        "as": 1
+       },
+       {
+        "date": "2026-12-08",
+        "home": "FC Barcelona",
+        "hs": 2,
+        "away": "Manchester City",
+        "as": 1,
+        "note": "Fermín López y Raphinha; Haaland descontó"
+       },
+       {
+        "date": "2026-12-08",
+        "home": "Bayern Múnich",
+        "hs": 3,
+        "away": "Slavia Prague",
+        "as": 5,
+        "note": "doblete de Jurásek y de Kubiak"
+       },
+       {
+        "date": "2026-12-08",
+        "home": "Manchester United",
+        "hs": 1,
+        "away": "RB Leipzig",
+        "as": 1
+       },
+       {
+        "date": "2026-12-08",
+        "home": "Napoli",
+        "hs": 2,
+        "away": "Brujas",
+        "as": 1
+       }
+      ]
+     },
      {
       "label": "Jornada 5",
       "dates": "24–25 nov",
@@ -5839,63 +5754,9 @@
      }
     ],
     "next": {
-     "label": "Jornada 6",
-     "dates": "8–9 dic",
+     "label": "Jornada 6 (miércoles)",
+     "dates": "9 dic",
      "games": [
-      {
-       "date": "2026-12-08",
-       "time": "11:45",
-       "home": "Viking FK",
-       "away": "Feyenoord"
-      },
-      {
-       "date": "2026-12-08",
-       "time": "11:45",
-       "home": "Villarreal",
-       "away": "Sabah Masazir"
-      },
-      {
-       "date": "2026-12-08",
-       "time": "14:00",
-       "home": "AEK Athens",
-       "away": "Galatasaray"
-      },
-      {
-       "date": "2026-12-08",
-       "time": "14:00",
-       "home": "Roma",
-       "away": "Sporting de Lisboa"
-      },
-      {
-       "date": "2026-12-08",
-       "time": "14:00",
-       "home": "Aston Villa",
-       "away": "PSG"
-      },
-      {
-       "date": "2026-12-08",
-       "time": "14:00",
-       "home": "FC Barcelona",
-       "away": "Manchester City"
-      },
-      {
-       "date": "2026-12-08",
-       "time": "14:00",
-       "home": "Bayern Múnich",
-       "away": "Slavia Prague"
-      },
-      {
-       "date": "2026-12-08",
-       "time": "14:00",
-       "home": "Manchester United",
-       "away": "RB Leipzig"
-      },
-      {
-       "date": "2026-12-08",
-       "time": "14:00",
-       "home": "Napoli",
-       "away": "Brujas"
-      },
       {
        "date": "2026-12-09",
        "time": "11:45",
@@ -5952,31 +5813,27 @@
       }
      ]
     },
-    "note": "Jornada 5 completa: Liverpool ganó 3–0 en Brujas, la Roma le cortó la racha al PSG con un 2–2 y Lille venció 2–1 al Bayern. La Jornada 6 es el 8 y 9 de diciembre, con Barcelona–Manchester City, Arsenal–Real Madrid y Liverpool–Porto en Anfield (miércoles 9, 14:00 h). Tabla calculada a partir de los resultados.",
+    "note": "Martes de la Jornada 6: el Barcelona venció 2–1 al Manchester City y llega a 15 puntos, el Slavia Praga sorprendió 5–3 en Múnich y el PSG rescató un 1–1 en Villa Park con gol de Pacho al 89'. Este miércoles se completa la jornada con Arsenal–Real Madrid y Liverpool–Porto en Anfield (14:00 h). Tabla calculada a partir de los resultados.",
     "sources": [
      {
       "name": "Datos: Sportradar",
       "url": ""
      },
      {
-      "name": "El Folio (resultados 25 nov)",
-      "url": "https://elfolio.es/resultados-champions-league-25-noviembre-2026/"
-     },
-     {
-      "name": "Yahoo Sports (resumen 25 nov)",
-      "url": "https://sports.yahoo.com/soccer/live/manchester-united-sporting-ends-in-chaotic-draw-psg-bayern-munich-drop-points-in-dramatic-champions-league-day-224416924.html"
-     },
-     {
-      "name": "VAVEL (Brujas 0–3 Liverpool)",
-      "url": "https://www.vavel.com/mx/futbol-internacional/2026/11/25/1280629-club-brugge-vs-liverpool-en-vivo-resultado-goles-y-uefa-champions-league.html"
-     },
-     {
-      "name": "365Scores (tabla tras J5)",
-      "url": "https://www.365scores.com/es/news/champions-league-resultados-fecha-5/"
-     },
-     {
       "name": "UEFA (calendario de la fase liga)",
       "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-a/"
+     },
+     {
+      "name": "CBS Sports (resultados del martes, J6)",
+      "url": "https://www.cbssports.com/soccer/news/champions-league-matchday-6-tuesday-scores-barca-down-man-city-bayern-munich-upset-man-united-draw-more/live/"
+     },
+     {
+      "name": "Yahoo Sports (resumen J6)",
+      "url": "https://sports.yahoo.com/soccer/live/champions-league-slavia-prague-stuns-bayern-munich-in-8-goal-thriller-barcelona-edges-manchester-city-224138009.html"
+     },
+     {
+      "name": "ESPN (Barcelona 2–1 Man City)",
+      "url": "https://africa.espn.com/football/report/_/gameId/401915285"
      }
     ]
    },
@@ -5985,7 +5842,7 @@
     "sport": "nfl",
     "name": "NFL",
     "season": "Temporada 2026",
-    "phase": "Semana 13 de 18",
+    "phase": "Semana 14 de 18",
     "standings": [
      {
       "conf": "NFC",
@@ -6012,9 +5869,9 @@
       "div": "NFC East",
       "team": "Dallas Cowboys",
       "w": 5,
-      "l": 7,
+      "l": 8,
       "t": 0,
-      "pct": 0.417,
+      "pct": 0.385,
       "seed": 11
      },
      {
@@ -6131,10 +5988,10 @@
       "conf": "NFC",
       "div": "NFC West",
       "team": "Seattle Seahawks",
-      "w": 6,
+      "w": 7,
       "l": 5,
       "t": 0,
-      "pct": 0.545,
+      "pct": 0.583,
       "seed": 9
      },
      {
@@ -6416,6 +6273,14 @@
         "away": "Houston Texans",
         "as": 10,
         "note": "SNF; gol de campo de Boswell para ganar; Rudolph 286 yardas"
+       },
+       {
+        "date": "2026-12-07",
+        "home": "Seattle Seahawks",
+        "hs": 36,
+        "away": "Dallas Cowboys",
+        "as": 10,
+        "note": "MNF"
        }
       ]
      },
@@ -6837,16 +6702,9 @@
      }
     ],
     "next": {
-     "label": "Semana 13 y 14",
-     "dates": "7–14 dic",
+     "label": "Semana 14",
+     "dates": "10–14 dic",
      "games": [
-      {
-       "date": "2026-12-07",
-       "time": "19:15",
-       "home": "Seattle Seahawks",
-       "away": "Dallas Cowboys",
-       "note": "MNF, ESPN · al cierre Seattle ganaba 30–10 al medio tiempo; resultado final en la próxima edición"
-      },
       {
        "date": "2026-12-10",
        "time": "19:15",
@@ -6942,7 +6800,7 @@
       }
      ]
     },
-    "note": "Pittsburgh le ganó 13–10 a Houston el domingo por la noche con un gol de campo de Chris Boswell y queda 8–4, empatado con Cincinnati en el Norte de la AFC; los Texans caen a 5–7. Al cierre de esta edición, Seattle aplastaba 30–10 a Dallas al medio tiempo del Monday Night (dos TD de Charbonnet, uno de 67 yardas de Lamb para Dallas). San Francisco (11–1) sigue con el mejor récord. Las siembras son una estimación por porcentaje: 1–4 líderes de división, 5–7 comodines.",
+    "note": "Semana 13 completa: Seattle aplastó 36–10 a Dallas en el Monday Night con 208 yardas por tierra y dos touchdowns de Zach Charbonnet; los Seahawks suben a 7–5 y los Vaqueros caen a 5–8. San Francisco (11–1) sigue con el mejor récord. Las siembras son una estimación por porcentaje: 1–4 líderes de división, 5–7 comodines.",
     "sources": [
      {
       "name": "Fox Sports (Steelers 13–10 Texans)",
@@ -6983,6 +6841,10 @@
      {
       "name": "Datos: Sportradar",
       "url": ""
+     },
+     {
+      "name": "FOX Sports (Seahawks 36–10 Cowboys)",
+      "url": "https://www.foxsports.com/nfl/week-13-dallas-cowboys-vs-seattle-seahawks-dec-07-2026-game-boxscore-11310"
      }
     ]
    }
@@ -7017,7 +6879,7 @@
      "nfl"
     ],
     "color": "oklch(80% 0.05 245)",
-    "note": "Al cierre de esta edición perdía 30–10 al medio tiempo en Seattle: Dak Prescott abrió el marcador con un pase de 67 yardas a CeeDee Lamb, pero los Seahawks respondieron con cuatro touchdowns por tierra y Dallas cometió siete fueras de lugar en la primera mitad. Llegó con 5–7, así que una derrota lo deja prácticamente fuera de playoffs. Descansa en la Semana 14 y vuelve el domingo 20 ante los Rams."
+    "note": "Perdió 36–10 en Seattle y cae a 5–8, con lo que queda prácticamente fuera de la pelea por playoffs. Dak Prescott lanzó un touchdown pero también dos intercepciones y perdió un balón suelto; CeeDee Lamb (99 yardas) llegó a 100 recepciones en la temporada. Descansa en la Semana 14 y vuelve el domingo 20 ante los Rams."
    }
   ]
  }

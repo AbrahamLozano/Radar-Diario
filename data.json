@@ -23,36 +23,8 @@
  },
  "keyDates": [
   {
-   "date": "2026-12-09",
-   "label": "Cierra la votación del público de The Game Awards, 20:00 h"
-  },
-  {
-   "date": "2026-12-09",
-   "label": "Liverpool vs Porto, 14:00 h (Champions, J6, Anfield)"
-  },
-  {
-   "date": "2026-12-09",
-   "label": "Toluca vs Palmeiras, Copa Intercontinental en Doha"
-  },
-  {
-   "date": "2026-12-09",
-   "label": "Women-Led Games Showcase: The Game Awards Edition"
-  },
-  {
-   "date": "2026-12-09",
-   "label": "Sony revela la lista completa de PS Plus Extra y Premium de diciembre"
-  },
-  {
-   "date": "2026-12-09",
-   "label": "Day of the Devs: The Game Awards Edition"
-  },
-  {
-   "date": "2026-12-09",
-   "label": "Estreno de «Sing: Holiday Dance Off» en Netflix"
-  },
-  {
    "date": "2026-12-10",
-   "label": "The Game Awards 2026, Peacock Theater, Los Ángeles"
+   "label": "The Game Awards 2026, 18:30 h, Peacock Theater, Los Ángeles"
   },
   {
    "date": "2026-12-10",
@@ -73,6 +45,10 @@
   {
    "date": "2026-12-11",
    "label": "Anything apaga su editor de apps con IA (exporta tus proyectos antes del 4 mar)"
+  },
+  {
+   "date": "2026-12-11",
+   "label": "ANIMASIVO: cortos mexicanos animados en Cineclub Julia Carranza y Cine Víctor Manuel Mendoza (CDMX), 16:00 h"
   },
   {
    "date": "2026-12-12",
@@ -139,6 +115,10 @@
    "label": "Estreno de «Ray Gunn», de Brad Bird, en Netflix"
   },
   {
+   "date": "2026-12-18",
+   "label": "Estreno de «Coyote vs. Acme» en Paramount+"
+  },
+  {
    "date": "2026-12-20",
    "label": "Rams vs Vaqueros, 15:25 h (NFL, Semana 15, CBS)"
   },
@@ -173,6 +153,14 @@
    "label": "Sale Stranger Than Heaven (PC, PS5, Xbox Series)"
   },
   {
+   "date": "2027-01-19",
+   "label": "Inter vs Liverpool, 14:00 h (Champions, J7)"
+  },
+  {
+   "date": "2027-01-19",
+   "label": "Estreno de la temporada 2 de «Blue Eye Samurai» en Netflix"
+  },
+  {
    "date": "2027-01-20",
    "label": "Iron Man Direct: gameplay completo de Marvel's Iron Man"
   },
@@ -184,6 +172,10 @@
   {
    "date": "2027-01-21",
    "label": "Broken Sword: The Smoking Mirror – Reforged y Panzer Dragoon II Zwei: Remake"
+  },
+  {
+   "date": "2027-01-27",
+   "label": "Liverpool vs Lens, 14:00 h (Champions, J8 y última de la fase liga)"
   },
   {
    "date": "2027-02-01",
@@ -239,6 +231,165 @@
   }
  ],
  "editions": [
+  {
+   "id": "2026-12-10",
+   "label": "Jueves 10 dic 2026",
+   "summary": "Mal miércoles para Liverpool: ganaba con gol de Wirtz y el Porto le dio la vuelta 1–2 en Anfield con dos goles en los últimos diez minutos; el Real Madrid goleó 2–4 al Arsenal y ya está en octavos. Toluca cayó 2–1 ante Palmeiras en Doha. Hoy es The Game Awards (18:30 h) y la ida de la final Cruz Azul–Chivas (20:00 h). En animación, «Coyote vs. Acme» llega a Paramount+ el 18 de diciembre; en IA, Canva presenta su agente Cora y Meta actualiza su modelo Muse Ember.",
+   "items": [
+    {
+     "topic": "gaming",
+     "date": "2026-12-09",
+     "tag": "Industria",
+     "lead": true,
+     "title": "La demanda antimonopolio contra Valve por Steam irá a juicio con jurado",
+     "summary": "Tras casi seis años de litigio y cientos de documentos presentados, la demanda que acusa a Valve de abusar de su posición con Steam llegará a un juicio con jurado. Es uno de los casos más vigilados por la industria, porque discute la comisión que cobran las tiendas digitales.",
+     "sources": [
+      {
+       "name": "PC Gamer",
+       "url": "https://www.pcgamer.com/gaming-industry/5-years-10-months-and-over-700-documents-later-a-lawsuit-against-valve-will-finally-be-going-to-court-for-a-jury-trial/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-08",
+     "tag": "Ventas",
+     "title": "Onimusha: Way of the Sword supera los 2 millones de copias en tres meses",
+     "summary": "El regreso de la saga de samuráis de Capcom llegó a 2 millones de unidades vendidas en apenas tres meses. Según el equipo, lo que más les sorprende es cuántos jugadores siguen activos.",
+     "sources": [
+      {
+       "name": "PC Gamer",
+       "url": "https://www.pcgamer.com/games/action/onimusha-way-of-the-sword-has-sold-2-million-copies-within-just-3-months-and-the-devs-are-astounded-that-so-many-of-you-are-still-playing/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-08",
+     "tag": "Filtración",
+     "title": "Se filtra Back 4 Blood 2 por una prueba beta en SteamDB",
+     "summary": "Una entrada de prueba beta en la base de datos SteamDB dejó ver la existencia de Back 4 Blood 2, secuela del shooter cooperativo de zombis. Aún no hay anuncio oficial; habrá que ver si aparece en The Game Awards.",
+     "sources": [
+      {
+       "name": "PC Gamer",
+       "url": "https://www.pcgamer.com/games/fps/back-4-blood-2-leaked-by-steamdb-beta-test-listing/"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-08",
+     "tag": "Simulación",
+     "lead": true,
+     "title": "TinyNeDO: simulación de tela en tiempo real con una red neuronal de 22 KB",
+     "summary": "Este proyecto de código abierto entrena una red neuronal diminuta, de unos 22 KB de pesos, para simular tela (y algo de cabello) en tiempo real. Por ahora corre en WebGPU con Three.js y tiene demos en el navegador; versiones para Unreal, Unity y Godot están en camino.",
+     "sources": [
+      {
+       "name": "GameFromScratch",
+       "url": "https://gamefromscratch.com/tinynedo-real-time-cloth-physics-in-22kb/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-09",
+     "tag": "Estreno",
+     "lead": true,
+     "title": "«Coyote vs. Acme» llega a Paramount+ el 18 de diciembre",
+     "summary": "La película de acción real con animación del Coyote, dirigida por Dave Green, se estrenará en exclusiva en Paramount+ el 18 de diciembre en Estados Unidos, Canadá, Reino Unido y otros países. Ganó mejor animada de la crítica de Nueva York y está nominada al Globo de Oro.",
+     "sources": [
+      {
+       "name": "Animation Magazine",
+       "url": "https://www.animationmagazine.net/2026/12/coyote-vs-acme-takes-wile-e-s-case-to-paramount/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-08",
+     "tag": "Tráiler",
+     "title": "Tráiler de la temporada 2 de «Blue Eye Samurai»: estreno el 19 de enero",
+     "summary": "Netflix mostró el avance, nuevas imágenes y elenco de la segunda temporada, que se estrena el 19 de enero de 2027. Maya Erskine vuelve como Mizu, ahora en Londres; la animación sigue a cargo del estudio francés Blue Spirit.",
+     "sources": [
+      {
+       "name": "Animation Magazine",
+       "url": "https://www.animationmagazine.net/2026/12/blue-eye-samurai-season-2-official-trailer-new-stills-cast-revealed/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-09",
+     "tag": "Festivales",
+     "title": "Stop-motion coreano gana lo mejor del Festival de Animación de Los Ángeles",
+     "summary": "«A Man Who Takes Pictures of Flowers», de Yoo Lee, se llevó lo mejor del festival y mejor dirección; «Diplodocus» ganó mejor largometraje. El festival premió 70 obras en 30 categorías.",
+     "sources": [
+      {
+       "name": "Animation Magazine",
+       "url": "https://www.animationmagazine.net/2026/12/los-angeles-animation-film-festival-winners-announced/"
+      }
+     ]
+    },
+    {
+     "topic": "ux",
+     "date": "2026-12-09",
+     "tag": "IA en diseño",
+     "lead": true,
+     "title": "Canva presenta Cora, un agente que arma proyectos editables",
+     "summary": "Cora crea proyectos completos dentro del editor de Canva a partir de una petición, y el resultado se puede seguir editando a mano. Llega a usuarios de Canva Free y Pro en todo el mundo.",
+     "sources": [
+      {
+       "name": "Canva Newsroom",
+       "url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/"
+      },
+      {
+       "name": "The Neuron",
+       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-09",
+     "tag": "Modelos",
+     "lead": true,
+     "title": "Meta lanza Muse Ember 1.1: más barato, pero alucina más",
+     "summary": "La nueva versión obtuvo 41 puntos en el índice de Artificial Analysis y cuesta alrededor de 43 % menos por tarea. A cambio, su tasa de alucinaciones en una prueba de conocimiento subió de 17 % a 24 %, un recordatorio de verificar sus respuestas.",
+     "sources": [
+      {
+       "name": "Artificial Analysis",
+       "url": "https://artificialanalysis.ai/articles/muse-ember-1-1"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-08",
+     "tag": "Educación",
+     "title": "Gemini Notebook convierte tus apuntes en cómics",
+     "summary": "Google rediseñó Gemini Notebook y añadió una opción que usa Nano Banana 3 para transformar notas en historias ilustradas o explicaciones tipo cómic. Está en el panel Studio en web, Android e iOS; puede servir para material de clase.",
+     "sources": [
+      {
+       "name": "9to5Google",
+       "url": "https://9to5google.com/2026/12/08/gemini-notebook-redesign/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-09",
+     "tag": "Ciencia",
+     "title": "Claude encuentra un candidato a planeta enano en datos públicos",
+     "summary": "Un estudiante de doctorado de la Universidad de Toronto le pidió a Claude revisar datos públicos de telescopios y apareció un objeto de unos 700–900 km. Un equipo del MIT lo identificó por separado; por ahora sigue siendo candidato.",
+     "sources": [
+      {
+       "name": "Anthropic",
+       "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-09",
    "label": "Miércoles 9 dic 2026",
@@ -2476,150 +2627,10 @@
      ]
     }
    ]
-  },
-  {
-   "id": "2026-11-26",
-   "label": "Jueves 26 nov 2026",
-   "summary": "Liverpool goleó 3–0 al Brujas en Champions con doblete de Isak y ya suma 12 puntos; en la Liguilla, Toluca le ganó 2–0 al Atlas y Rayados aguantó un 0–0 ante el América con diez hombres desde el minuto 11, así que necesita ganar la vuelta el sábado. Sony reveló los juegos de PS Plus de diciembre, Disney estrenó Hexed en cines y Midjourney lanzó Niji V8. Fue un día tranquilo en diseño UI/UX.",
-   "items": [
-    {
-     "topic": "gaming",
-     "date": "2026-11-25",
-     "tag": "PS Plus",
-     "lead": true,
-     "title": "Tony Hawk 3+4, Dragon Ball Xenoverse 2 y Amnesia: The Bunker llegan a PS Plus en diciembre",
-     "summary": "Sony dio a conocer los juegos mensuales de PlayStation Plus para diciembre: Tony Hawk's Pro Skater 3+4 en su edición para PS5 y PS4, Dragon Ball Xenoverse 2 y el survival horror Amnesia: The Bunker. Se podrán reclamar del 1 de diciembre al 4 de enero, y Amnesia es el que más destaca la crítica.",
-     "sources": [
-      {
-       "name": "Kotaku",
-       "url": "https://kotaku.com/playstation-plus-free-games-for-december-2026-include-one-of-the-best-horror-games-in-years-2001000406"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-11-24",
-     "tag": "Unity",
-     "lead": true,
-     "title": "Unity muestra en Unite Tokyo las mejoras gráficas de URP para Unity 6.7 y Unity 7",
-     "summary": "Unity enseñó lo que viene para su Universal Render Pipeline, incluida una iluminación global dinámica llamada Surface Cache GI para la luz indirecta difusa. Además publicó Atrio, un proyecto de muestra gratuito para probar las novedades.",
-     "sources": [
-      {
-       "name": "GameFromScratch",
-       "url": "https://gamefromscratch.com/unity-urp-graphics-improvements/"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-11-25",
-     "tag": "Estreno",
-     "lead": true,
-     "title": "Disney estrena Hexed, su nueva película original de animación, en Acción de Gracias",
-     "summary": "La cinta de Walt Disney Animation sobre una adolescente que descubre que tiene magia, con su mamá metida en la aventura, llegó a cines el miércoles. Los pronósticos de taquilla la colocan entre 50 y 70 millones de dólares en sus cinco días de feriado en EE. UU., por encima de los estrenos de Encanto, Strange World y Wish.",
-     "sources": [
-      {
-       "name": "Boxoffice Pro",
-       "url": "https://www.boxofficepro.com/?p=46471"
-      },
-      {
-       "name": "Deadline (reseña)",
-       "url": "https://deadline.com/2026/11/hexed-review-disney-fawn-veerasunthorn-jason-hand-1237232517"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-11-25",
-     "tag": "Efectos prácticos",
-     "title": "Wētā Workshop enseña cómo construyó el interior de una ballena para Whalefall",
-     "summary": "Un video de tres minutos recorre el proceso, desde el arte conceptual y los modelos 3D hasta los órganos de espuma pintada y los mecanismos que el equipo movía a mano. Es un buen ejemplo de cómo se combinan diseño digital y efectos físicos.",
-     "sources": [
-      {
-       "name": "VFXwire",
-       "url": "https://vfxwire.com/showcase/weta-workshop-shows-the-process-of-building-the-insides-of-a-whale-for-whalefall"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-11-25",
-     "tag": "Entrevista",
-     "title": "Los directores de The Violinist cuentan cómo armaron su historia de amor entre música y guerra",
-     "summary": "Ervin Han, de Singapur, y Raúl García, de España, explican cómo construyeron la película que ganó el Cristal de Annecy. La conversación se centra en cómo la música guía la narrativa en medio de la guerra.",
-     "sources": [
-      {
-       "name": "Animation Scoop",
-       "url": "https://www.animationscoop.com/creating-the-violinist/"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-11-25",
-     "tag": "Imagen",
-     "lead": true,
-     "title": "Midjourney lanza Niji V8, su modelo de imágenes con estilo anime",
-     "summary": "La nueva versión promete seguir mejor las indicaciones y mantener más consistentes a los personajes entre imágenes. También estrena un modelo de edición propio, útil para quien hace concept art o storyboards.",
-     "sources": [
-      {
-       "name": "Midjourney en X",
-       "url": "https://x.com/midjourney/status/2125328040624521639"
-      },
-      {
-       "name": "The Neuron",
-       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-25-2026/"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-11-25",
-     "tag": "Claude",
-     "title": "Los artifacts de Claude ya se pueden instalar como apps de escritorio",
-     "summary": "Anthropic permite convertir los artifacts en apps para Mac y Windows, con servicios conectados, notificaciones opcionales y acceso desde la barra de menú. En la misma semana anunció Skills sobre MCP y Tasks, por el segundo aniversario del protocolo.",
-     "sources": [
-      {
-       "name": "ClaudeDevs en X",
-       "url": "https://x.com/ClaudeDevs/status/2125315491522650299"
-      },
-      {
-       "name": "ClaudeDevs en X (Skills y Tasks)",
-       "url": "https://x.com/ClaudeDevs/status/2125289794871963935"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-11-24",
-     "tag": "Código",
-     "title": "Cognition presenta SWE-2.1, el nuevo modelo de programación de Devin",
-     "summary": "Según la empresa, el modelo duplica su puntuación en Terminal-Bench 4.1, de 24% a 50%, y tiene una versión ultrarrápida hecha con Cerebras. Devin para escritorio y su CLI se pueden usar gratis hasta el 8 de diciembre.",
-     "sources": [
-      {
-       "name": "Unite.AI",
-       "url": "https://www.unite.ai/cognition-releases-swe-2-1-with-major-coding-and-cybersecurity-gains/"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-11-24",
-     "tag": "Educación",
-     "title": "Emiratos Árabes lanza un asistente de IA que sigue el aprendizaje de los niños",
-     "summary": "La herramienta revisa los expedientes escolares para detectar en qué materias un alumno podría necesitar apoyo extra. Es uno de los primeros despliegues nacionales de IA para seguimiento académico.",
-     "sources": [
-      {
-       "name": "Semafor",
-       "url": "https://www.semafor.com/article/11/24/2026/uae-launches-ai-assistant-to-track-childrens-learning"
-      }
-     ]
-    }
-   ]
   }
  ],
  "sports": {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "intro": "Tabla general y resultados de cada liga. Los resultados se acumulan cada noche y las ligas siguen de una temporada a la siguiente (la Liga MX pasa del Apertura al Clausura). Las jornadas anteriores al 3 de noviembre no están cargadas.",
   "leagues": [
    {
@@ -3076,7 +3087,7 @@
       }
      ]
     },
-    "extra": "Final: ida el jueves 10 a las 20:00 h en el Estadio Banorte y vuelta el domingo 13 a las 20:06 h en el Akron. En la final no cuenta la posición en la tabla: si el global termina empatado hay tiempos extra y penales. Toluca juega la Copa Intercontinental contra Palmeiras el 9 de diciembre en Doha.",
+    "extra": "Final: ida el jueves 10 a las 20:00 h en el Estadio Banorte y vuelta el domingo 13 a las 20:06 h en el Akron. En la final no cuenta la posición en la tabla: si el global termina empatado hay tiempos extra y penales. Toluca se despidió de la Copa Intercontinental al perder 2–1 ante Palmeiras en Doha.",
     "sources": [
      {
       "name": "ESPN (Chivas 1–1 Rayados)",
@@ -3097,6 +3108,10 @@
      {
       "name": "SDP Noticias (Cruz Azul 2–0 Toluca)",
       "url": "https://www.sdpnoticias.com/deportes/cruz-azul-derrota-a-toluca-y-avanza-a-la-final-del-apertura-2026/"
+     },
+     {
+      "name": "ESPN (Palmeiras 2–1 Toluca)",
+      "url": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401931552/toluca-palmeiras"
      }
     ]
    },
@@ -5053,7 +5068,7 @@
     "sport": "soccer",
     "name": "Champions League",
     "season": "2026/27",
-    "phase": "Fase liga · Jornada 6 de 8",
+    "phase": "Fase liga · 6 de 8 jornadas jugadas",
     "zones": [
      {
       "from": 1,
@@ -5077,23 +5092,23 @@
     "standings": [
      {
       "pos": 1,
+      "team": "Real Madrid",
+      "pj": 6,
+      "g": 6,
+      "e": 0,
+      "p": 0,
+      "gf": 22,
+      "gc": 10,
+      "pts": 18
+     },
+     {
+      "pos": 2,
       "team": "FC Barcelona",
       "pj": 6,
       "g": 5,
       "e": 0,
       "p": 1,
       "gf": 20,
-      "gc": 8,
-      "pts": 15
-     },
-     {
-      "pos": 2,
-      "team": "Real Madrid",
-      "pj": 5,
-      "g": 5,
-      "e": 0,
-      "p": 0,
-      "gf": 18,
       "gc": 8,
       "pts": 15
      },
@@ -5111,46 +5126,46 @@
      {
       "pos": 4,
       "team": "Como",
-      "pj": 5,
+      "pj": 6,
       "g": 4,
-      "e": 0,
+      "e": 1,
       "p": 1,
       "gf": 20,
       "gc": 6,
-      "pts": 12
+      "pts": 13
      },
      {
       "pos": 5,
-      "team": "Liverpool",
-      "pj": 5,
-      "g": 4,
-      "e": 0,
-      "p": 1,
-      "gf": 17,
-      "gc": 10,
-      "pts": 12
-     },
-     {
-      "pos": 6,
       "team": "Real Betis",
-      "pj": 5,
+      "pj": 6,
       "g": 4,
-      "e": 0,
+      "e": 1,
       "p": 1,
       "gf": 10,
       "gc": 6,
-      "pts": 12
+      "pts": 13
+     },
+     {
+      "pos": 6,
+      "team": "Dortmund",
+      "pj": 6,
+      "g": 4,
+      "e": 1,
+      "p": 1,
+      "gf": 10,
+      "gc": 7,
+      "pts": 13
      },
      {
       "pos": 7,
-      "team": "Arsenal",
-      "pj": 5,
-      "g": 3,
-      "e": 2,
-      "p": 0,
-      "gf": 9,
-      "gc": 4,
-      "pts": 11
+      "team": "Liverpool",
+      "pj": 6,
+      "g": 4,
+      "e": 0,
+      "p": 2,
+      "gf": 18,
+      "gc": 12,
+      "pts": 12
      },
      {
       "pos": 8,
@@ -5165,6 +5180,17 @@
      },
      {
       "pos": 9,
+      "team": "Arsenal",
+      "pj": 6,
+      "g": 3,
+      "e": 2,
+      "p": 1,
+      "gf": 11,
+      "gc": 8,
+      "pts": 11
+     },
+     {
+      "pos": 10,
       "team": "Aston Villa",
       "pj": 6,
       "g": 3,
@@ -5175,7 +5201,7 @@
       "pts": 10
      },
      {
-      "pos": 10,
+      "pos": 11,
       "team": "Manchester City",
       "pj": 6,
       "g": 3,
@@ -5183,17 +5209,6 @@
       "p": 2,
       "gf": 15,
       "gc": 11,
-      "pts": 10
-     },
-     {
-      "pos": 11,
-      "team": "Dortmund",
-      "pj": 5,
-      "g": 3,
-      "e": 1,
-      "p": 1,
-      "gf": 8,
-      "gc": 6,
       "pts": 10
      },
      {
@@ -5210,16 +5225,27 @@
      {
       "pos": 13,
       "team": "Inter",
-      "pj": 5,
+      "pj": 6,
       "g": 3,
       "e": 0,
-      "p": 2,
-      "gf": 10,
-      "gc": 6,
+      "p": 3,
+      "gf": 11,
+      "gc": 8,
       "pts": 9
      },
      {
       "pos": 14,
+      "team": "FC Porto",
+      "pj": 6,
+      "g": 3,
+      "e": 0,
+      "p": 3,
+      "gf": 9,
+      "gc": 8,
+      "pts": 9
+     },
+     {
+      "pos": 15,
       "team": "Brujas",
       "pj": 6,
       "g": 3,
@@ -5230,7 +5256,7 @@
       "pts": 9
      },
      {
-      "pos": 15,
+      "pos": 16,
       "team": "Villarreal",
       "pj": 6,
       "g": 3,
@@ -5241,7 +5267,18 @@
       "pts": 9
      },
      {
-      "pos": 16,
+      "pos": 17,
+      "team": "Fenerbahçe",
+      "pj": 6,
+      "g": 2,
+      "e": 3,
+      "p": 1,
+      "gf": 9,
+      "gc": 13,
+      "pts": 9
+     },
+     {
+      "pos": 18,
       "team": "Bayern Múnich",
       "pj": 6,
       "g": 2,
@@ -5252,7 +5289,18 @@
       "pts": 8
      },
      {
-      "pos": 17,
+      "pos": 19,
+      "team": "Atlético de Madrid",
+      "pj": 6,
+      "g": 2,
+      "e": 2,
+      "p": 2,
+      "gf": 7,
+      "gc": 6,
+      "pts": 8
+     },
+     {
+      "pos": 20,
       "team": "Manchester United",
       "pj": 6,
       "g": 2,
@@ -5263,40 +5311,40 @@
       "pts": 8
      },
      {
-      "pos": 18,
-      "team": "Fenerbahçe",
-      "pj": 5,
-      "g": 2,
-      "e": 2,
-      "p": 1,
-      "gf": 7,
-      "gc": 11,
-      "pts": 8
-     },
-     {
-      "pos": 19,
-      "team": "VfB Stuttgart",
-      "pj": 5,
+      "pos": 21,
+      "team": "Shakhtar Donetsk",
+      "pj": 6,
       "g": 2,
       "e": 1,
-      "p": 2,
+      "p": 3,
       "gf": 7,
-      "gc": 6,
-      "pts": 7
-     },
-     {
-      "pos": 20,
-      "team": "Atlético de Madrid",
-      "pj": 5,
-      "g": 2,
-      "e": 1,
-      "p": 2,
-      "gf": 6,
       "gc": 5,
       "pts": 7
      },
      {
-      "pos": 21,
+      "pos": 22,
+      "team": "LASK Linz",
+      "pj": 6,
+      "g": 2,
+      "e": 1,
+      "p": 3,
+      "gf": 12,
+      "gc": 12,
+      "pts": 7
+     },
+     {
+      "pos": 23,
+      "team": "VfB Stuttgart",
+      "pj": 6,
+      "g": 2,
+      "e": 1,
+      "p": 3,
+      "gf": 7,
+      "gc": 7,
+      "pts": 7
+     },
+     {
+      "pos": 24,
       "team": "Viking FK",
       "pj": 6,
       "g": 2,
@@ -5307,7 +5355,7 @@
       "pts": 7
      },
      {
-      "pos": 22,
+      "pos": 25,
       "team": "Napoli",
       "pj": 6,
       "g": 2,
@@ -5318,7 +5366,7 @@
       "pts": 7
      },
      {
-      "pos": 23,
+      "pos": 26,
       "team": "RB Leipzig",
       "pj": 6,
       "g": 2,
@@ -5329,18 +5377,29 @@
       "pts": 7
      },
      {
-      "pos": 24,
-      "team": "Bodø/Glimt",
-      "pj": 5,
+      "pos": 27,
+      "team": "Lille",
+      "pj": 6,
       "g": 2,
       "e": 1,
-      "p": 2,
-      "gf": 5,
-      "gc": 9,
+      "p": 3,
+      "gf": 7,
+      "gc": 11,
       "pts": 7
      },
      {
-      "pos": 25,
+      "pos": 28,
+      "team": "Bodø/Glimt",
+      "pj": 6,
+      "g": 2,
+      "e": 1,
+      "p": 3,
+      "gf": 5,
+      "gc": 13,
+      "pts": 7
+     },
+     {
+      "pos": 29,
       "team": "Roma",
       "pj": 6,
       "g": 1,
@@ -5351,40 +5410,29 @@
       "pts": 6
      },
      {
-      "pos": 26,
-      "team": "LASK Linz",
-      "pj": 5,
+      "pos": 30,
+      "team": "Lens",
+      "pj": 6,
       "g": 2,
       "e": 0,
-      "p": 3,
-      "gf": 10,
-      "gc": 10,
+      "p": 4,
+      "gf": 9,
+      "gc": 19,
       "pts": 6
      },
      {
-      "pos": 27,
-      "team": "FC Porto",
-      "pj": 5,
-      "g": 2,
-      "e": 0,
-      "p": 3,
-      "gf": 7,
-      "gc": 7,
-      "pts": 6
-     },
-     {
-      "pos": 28,
-      "team": "Shakhtar Donetsk",
-      "pj": 5,
+      "pos": 31,
+      "team": "PSV Eindhoven",
+      "pj": 6,
       "g": 1,
-      "e": 1,
+      "e": 2,
       "p": 3,
-      "gf": 4,
-      "gc": 5,
-      "pts": 4
+      "gf": 5,
+      "gc": 10,
+      "pts": 5
      },
      {
-      "pos": 29,
+      "pos": 32,
       "team": "Slavia Prague",
       "pj": 6,
       "g": 1,
@@ -5395,29 +5443,7 @@
       "pts": 4
      },
      {
-      "pos": 30,
-      "team": "Lille",
-      "pj": 5,
-      "g": 1,
-      "e": 1,
-      "p": 3,
-      "gf": 6,
-      "gc": 11,
-      "pts": 4
-     },
-     {
-      "pos": 31,
-      "team": "PSV Eindhoven",
-      "pj": 5,
-      "g": 1,
-      "e": 1,
-      "p": 3,
-      "gf": 4,
-      "gc": 9,
-      "pts": 4
-     },
-     {
-      "pos": 32,
+      "pos": 33,
       "team": "AEK Athens",
       "pj": 6,
       "g": 1,
@@ -5428,7 +5454,7 @@
       "pts": 4
      },
      {
-      "pos": 33,
+      "pos": 34,
       "team": "Feyenoord",
       "pj": 6,
       "g": 1,
@@ -5439,7 +5465,7 @@
       "pts": 3
      },
      {
-      "pos": 34,
+      "pos": 35,
       "team": "Sabah Masazir",
       "pj": 6,
       "g": 1,
@@ -5450,25 +5476,14 @@
       "pts": 3
      },
      {
-      "pos": 35,
-      "team": "Lens",
-      "pj": 5,
-      "g": 1,
-      "e": 0,
-      "p": 4,
-      "gf": 5,
-      "gc": 19,
-      "pts": 3
-     },
-     {
       "pos": 36,
       "team": "Slovan Bratislava",
-      "pj": 5,
+      "pj": 6,
       "g": 0,
       "e": 0,
-      "p": 5,
+      "p": 6,
       "gf": 1,
-      "gc": 19,
+      "gc": 22,
       "pts": 0
      }
     ],
@@ -5540,6 +5555,76 @@
         "home": "Napoli",
         "hs": 2,
         "away": "Brujas",
+        "as": 1
+       },
+       {
+        "date": "2026-12-09",
+        "home": "Real Betis",
+        "hs": 0,
+        "away": "Como",
+        "as": 0
+       },
+       {
+        "date": "2026-12-09",
+        "home": "Slovan Bratislava",
+        "hs": 0,
+        "away": "Shakhtar Donetsk",
+        "as": 3,
+        "note": "Alisson Santana, Marlon Gomes y Meirelles; Slovan suma 16 derrotas seguidas"
+       },
+       {
+        "date": "2026-12-09",
+        "home": "Arsenal",
+        "hs": 2,
+        "away": "Real Madrid",
+        "as": 4,
+        "note": "Doblete de Mbappé, Diomande y Bellingham; Ødegaard y Gyökeres. Madrid, a octavos"
+       },
+       {
+        "date": "2026-12-09",
+        "home": "Dortmund",
+        "hs": 2,
+        "away": "Inter",
+        "as": 1,
+        "note": "Dimarco; penal de Guirassy y Beier al 90+5'"
+       },
+       {
+        "date": "2026-12-09",
+        "home": "LASK Linz",
+        "hs": 2,
+        "away": "Fenerbahçe",
+        "as": 2,
+        "note": "Christoph Lang empató al 83'"
+       },
+       {
+        "date": "2026-12-09",
+        "home": "Liverpool",
+        "hs": 1,
+        "away": "FC Porto",
+        "as": 2,
+        "note": "Wirtz (asist. Barcola); Pepe 80' y Borja Sainz 89'"
+       },
+       {
+        "date": "2026-12-09",
+        "home": "Lens",
+        "hs": 4,
+        "away": "Bodø/Glimt",
+        "as": 0,
+        "note": "Doblete de Thauvin"
+       },
+       {
+        "date": "2026-12-09",
+        "home": "PSV Eindhoven",
+        "hs": 1,
+        "away": "Atlético de Madrid",
+        "as": 1,
+        "note": "Penal de Grimaldo 20'; Pepi 86'"
+       },
+       {
+        "date": "2026-12-09",
+        "home": "VfB Stuttgart",
+        "hs": 0,
+        "away": "Lille",
         "as": 1
        }
       ]
@@ -5754,66 +5839,120 @@
      }
     ],
     "next": {
-     "label": "Jornada 6 (miércoles)",
-     "dates": "9 dic",
+     "label": "Jornada 7",
+     "dates": "19–20 ene",
      "games": [
       {
-       "date": "2026-12-09",
+       "date": "2027-01-19",
        "time": "11:45",
-       "home": "Real Betis",
-       "away": "Como"
-      },
-      {
-       "date": "2026-12-09",
-       "time": "11:45",
-       "home": "Slovan Bratislava",
-       "away": "Shakhtar Donetsk"
-      },
-      {
-       "date": "2026-12-09",
-       "time": "14:00",
-       "home": "Arsenal",
-       "away": "Real Madrid"
-      },
-      {
-       "date": "2026-12-09",
-       "time": "14:00",
-       "home": "Dortmund",
-       "away": "Inter"
-      },
-      {
-       "date": "2026-12-09",
-       "time": "14:00",
-       "home": "LASK Linz",
-       "away": "Fenerbahçe"
-      },
-      {
-       "date": "2026-12-09",
-       "time": "14:00",
-       "home": "Liverpool",
-       "away": "FC Porto"
-      },
-      {
-       "date": "2026-12-09",
-       "time": "14:00",
-       "home": "Lens",
-       "away": "Bodø/Glimt"
-      },
-      {
-       "date": "2026-12-09",
-       "time": "14:00",
-       "home": "PSV Eindhoven",
+       "home": "Bodø/Glimt",
        "away": "Atlético de Madrid"
       },
       {
-       "date": "2026-12-09",
+       "date": "2027-01-19",
+       "time": "11:45",
+       "home": "Galatasaray",
+       "away": "Feyenoord"
+      },
+      {
+       "date": "2027-01-19",
+       "time": "14:00",
+       "home": "AEK Athens",
+       "away": "Roma"
+      },
+      {
+       "date": "2027-01-19",
+       "time": "14:00",
+       "home": "Aston Villa",
+       "away": "Dortmund"
+      },
+      {
+       "date": "2027-01-19",
+       "time": "14:00",
+       "home": "Inter",
+       "away": "Liverpool"
+      },
+      {
+       "date": "2027-01-19",
+       "time": "14:00",
+       "home": "FC Porto",
+       "away": "Slavia Prague"
+      },
+      {
+       "date": "2027-01-19",
+       "time": "14:00",
+       "home": "Lille",
+       "away": "Slovan Bratislava"
+      },
+      {
+       "date": "2027-01-19",
+       "time": "14:00",
+       "home": "Real Madrid",
+       "away": "LASK Linz"
+      },
+      {
+       "date": "2027-01-19",
        "time": "14:00",
        "home": "VfB Stuttgart",
-       "away": "Lille"
+       "away": "Brujas"
+      },
+      {
+       "date": "2027-01-20",
+       "time": "11:45",
+       "home": "Fenerbahçe",
+       "away": "Villarreal"
+      },
+      {
+       "date": "2027-01-20",
+       "time": "11:45",
+       "home": "Sabah Masazir",
+       "away": "Napoli"
+      },
+      {
+       "date": "2027-01-20",
+       "time": "14:00",
+       "home": "Como",
+       "away": "PSG"
+      },
+      {
+       "date": "2027-01-20",
+       "time": "14:00",
+       "home": "Manchester United",
+       "away": "Bayern Múnich"
+      },
+      {
+       "date": "2027-01-20",
+       "time": "14:00",
+       "home": "RB Leipzig",
+       "away": "Shakhtar Donetsk"
+      },
+      {
+       "date": "2027-01-20",
+       "time": "14:00",
+       "home": "Lens",
+       "away": "Manchester City"
+      },
+      {
+       "date": "2027-01-20",
+       "time": "14:00",
+       "home": "Real Betis",
+       "away": "Arsenal"
+      },
+      {
+       "date": "2027-01-20",
+       "time": "14:00",
+       "home": "Sporting de Lisboa",
+       "away": "FC Barcelona"
+      },
+      {
+       "date": "2027-01-20",
+       "time": "14:00",
+       "home": "Viking FK",
+       "away": "PSV Eindhoven"
       }
      ]
     },
-    "note": "Martes de la Jornada 6: el Barcelona venció 2–1 al Manchester City y llega a 15 puntos, el Slavia Praga sorprendió 5–3 en Múnich y el PSG rescató un 1–1 en Villa Park con gol de Pacho al 89'. Este miércoles se completa la jornada con Arsenal–Real Madrid y Liverpool–Porto en Anfield (14:00 h). Tabla calculada a partir de los resultados.",
+    "note": "Cierre de la Jornada 6: el Real Madrid ganó 2–4 en el Emirates con doblete de Mbappé, lidera con 18 puntos y ya está en octavos. El Porto remontó 1–2 en Anfield con goles al 80' y 89', y Liverpool cae al lugar 7 con 12 puntos; el Dortmund le ganó 2–1 al Inter en el descuento y el Lens goleó 4–0 al Bodø/Glimt. La fase liga vuelve el 19 y 20 de enero (J7) y termina el 27 de enero (J8). Tabla calculada a partir de los resultados.",
     "sources": [
      {
       "name": "Datos: Sportradar",
@@ -5824,16 +5963,24 @@
       "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-a/"
      },
      {
+      "name": "TBS News / AP (resumen del miércoles, J6)",
+      "url": "https://tbsnews.net/sports/football/champions-league-real-madrid-beat-arsenal-six-goal-thriller-liverpool-stunned-porto"
+     },
+     {
+      "name": "Sky Sports (Liverpool 1–2 Porto)",
+      "url": "https://www.skysports.com/football/liverpool-vs-fc-porto/7984661971928762232"
+     },
+     {
+      "name": "Sky Sports (Arsenal 2–4 Real Madrid)",
+      "url": "https://www.skysports.com/football/arsenal-vs-real-madrid/report/577696"
+     },
+     {
+      "name": "Flashscore (Dortmund 2–1 Inter)",
+      "url": "https://www.flashscoreusa.com/news/soccer-champions-league-dortmund-inter-report-09-12-2026/QPhpNTx9/"
+     },
+     {
       "name": "CBS Sports (resultados del martes, J6)",
       "url": "https://www.cbssports.com/soccer/news/champions-league-matchday-6-tuesday-scores-barca-down-man-city-bayern-munich-upset-man-united-draw-more/live/"
-     },
-     {
-      "name": "Yahoo Sports (resumen J6)",
-      "url": "https://sports.yahoo.com/soccer/live/champions-league-slavia-prague-stuns-bayern-munich-in-8-goal-thriller-barcelona-edges-manchester-city-224138009.html"
-     },
-     {
-      "name": "ESPN (Barcelona 2–1 Man City)",
-      "url": "https://africa.espn.com/football/report/_/gameId/401915285"
      }
     ]
    },
@@ -6869,7 +7016,7 @@
      "champions"
     ],
     "color": "oklch(65% 0.19 25)",
-    "note": "Tras el 3–0 en Stamford Bridge sigue tercero con 25 puntos, ahora a seis del Arsenal, que empató con el Tottenham. El miércoles 9 (14:00 h) recibe al Porto en Anfield por la Champions, sin suspendidos; Gakpo progresa de su lesión en el gemelo y Frimpong es duda menor. Contra el Leeds, el sábado 12, no estarán Mac Allister ni Barcola, y Gravenberch, Leoni, Conor Bradley y Ekitike siguen fuera."
+    "note": "Segunda derrota seguida: le ganaba 1–0 al Porto en Anfield con gol de Wirtz (pase de Barcola), pero Pepe empató al 80' y Borja Sainz lo volteó al 89'. En la Champions se queda con 12 puntos y baja al lugar 7, todavía dentro del top 8, pero por un punto; le quedan Inter (19 ene, visita) y Lens (27 ene, en casa). El sábado 12 (9:00 h) recibe al Leeds en la Premier, donde es tercero, a seis del Arsenal."
    },
    {
     "team": "Dallas Cowboys",

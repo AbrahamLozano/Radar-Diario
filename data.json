@@ -23,22 +23,6 @@
  },
  "keyDates": [
   {
-   "date": "2026-12-10",
-   "label": "The Game Awards 2026, 18:30 h, Peacock Theater, Los Ángeles"
-  },
-  {
-   "date": "2026-12-10",
-   "label": "Salen los lentes Google Intelligent Eyewear (desde 395 dólares)"
-  },
-  {
-   "date": "2026-12-10",
-   "label": "The Game Awards revela «SOUL», la tecnología misteriosa de Keighley"
-  },
-  {
-   "date": "2026-12-10",
-   "label": "Final de ida de la Liga MX: Cruz Azul vs Chivas, 20:00 h (Estadio Banorte)"
-  },
-  {
    "date": "2026-12-11",
    "label": "Hollow Knight: Silksong recibe la expansión gratis Sea of Sorrow"
   },
@@ -73,6 +57,10 @@
   {
    "date": "2026-12-14",
    "label": "Sale Silver Palace (Android, iOS, PC y PS5)"
+  },
+  {
+   "date": "2026-12-14",
+   "label": "Termina la beta abierta de Monster Hunter Wilds: Ascendance"
   },
   {
    "date": "2026-12-15",
@@ -136,6 +124,10 @@
    "label": "Gala de los Critics Choice Awards, Santa Mónica"
   },
   {
+   "date": "2027-01-08",
+   "label": "Estreno de «Dad's House» en Netflix (animación para adultos)"
+  },
+  {
    "date": "2027-01-09",
    "label": "Cena de entrega de los premios de la crítica de Los Ángeles (LAFCA)"
   },
@@ -174,8 +166,16 @@
    "label": "Broken Sword: The Smoking Mirror – Reforged y Panzer Dragoon II Zwei: Remake"
   },
   {
+   "date": "2027-01-24",
+   "label": "Serie animada de Valorant «Operation Nightfall» en YouTube"
+  },
+  {
    "date": "2027-01-27",
    "label": "Liverpool vs Lens, 14:00 h (Champions, J8 y última de la fase liga)"
+  },
+  {
+   "date": "2027-01-28",
+   "label": "Sale Until Dawn 2 (PS5)"
   },
   {
    "date": "2027-02-01",
@@ -198,6 +198,18 @@
    "label": "Estreno en Japón de «ghost – end of night» (Madhouse)"
   },
   {
+   "date": "2027-02-12",
+   "label": "Sale Tomb Raider: Legacy of Atlantis"
+  },
+  {
+   "date": "2027-02-16",
+   "label": "Witchfire 1.0"
+  },
+  {
+   "date": "2027-02-17",
+   "label": "25.ª entrega de los VES Awards (Beverly Hilton)"
+  },
+  {
    "date": "2027-02-19",
    "label": "Estreno de CoComelon: The Movie"
   },
@@ -214,12 +226,32 @@
    "label": "Sale Kirby and the World Beyond (Switch 2)"
   },
   {
+   "date": "2027-03-18",
+   "label": "Sale The Duskbloods (Switch 2)"
+  },
+  {
+   "date": "2027-04-02",
+   "label": "Sale Spyro: A Realm Beyond"
+  },
+  {
+   "date": "2027-04-07",
+   "label": "Sale Exodus (Wizards of the Coast)"
+  },
+  {
+   "date": "2027-04-08",
+   "label": "Sale Final Fantasy VII Revelation"
+  },
+  {
    "date": "2027-04-20",
    "label": "Estreno de «Motel Transylvania» en Netflix"
   },
   {
    "date": "2027-04-22",
    "label": "Sale Kitaria Fables 2"
+  },
+  {
+   "date": "2027-05-20",
+   "label": "Sale God of War: Laufey"
   },
   {
    "date": "2027-06-18",
@@ -231,6 +263,202 @@
   }
  ],
  "editions": [
+  {
+   "id": "2026-12-11",
+   "label": "Viernes 11 dic 2026",
+   "summary": "Noche de The Game Awards: GTA VI dominó narrativa, música y actuación, Mina the Hollower fue el mejor indie y BioShock volvió con juego nuevo y un remake; el misterioso «SOUL» era Judas, de Ken Levine. En desarrollo ya está Unreal Engine 5.9 y Pixar lanzó RenderMan 28; en animación, Kartoon hará 25 series para Prime Video. La ida de la final Cruz Azul–Chivas iba 1–1 al cierre; Liverpool recibe al Leeds el sábado a las 9:00 h.",
+   "items": [
+    {
+     "topic": "gaming",
+     "date": "2026-12-10",
+     "tag": "The Game Awards",
+     "lead": true,
+     "title": "The Game Awards 2026: GTA VI arrasa en narrativa, música y actuación",
+     "summary": "GTA VI se llevó mejor narrativa, mejor música, mejor diseño de audio y mejor actuación (Manni L. Perez como Lucía), aunque perdió dirección de arte frente al remake de Ocarina of Time. Mina the Hollower ganó mejor indie, Orbitals mejor debut indie, The Blood of Dawnwalker mejor RPG, Phantom Blade Zero mejor acción y Pokémon Pokopia mejor juego familiar. Al cierre de esta edición los medios aún no confirmaban el Juego del Año.",
+     "sources": [
+      {
+       "name": "PC Gamer (en vivo)",
+       "url": "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+      },
+      {
+       "name": "Game Rant (ganadores)",
+       "url": "https://gamerant.com/game-awards-2026-winners-list/"
+      },
+      {
+       "name": "Automaton (ganadores)",
+       "url": "https://automaton-media.com/en/news/the-game-awards-2026-all-winners-updated-in-real-time/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-10",
+     "tag": "Anuncio",
+     "title": "Vuelve BioShock: nuevo juego, remake del original y el misterio «SOUL» era Judas",
+     "summary": "La gala abrió con el teaser de BioShock: Memento Mori y el anuncio de un remake completo del primer BioShock para 2028. Además, Ken Levine mostró el tercer tráiler de Judas, que sale en 2027; la campaña misteriosa de «SOUL» que Keighley venía promoviendo resultó ser para este juego.",
+     "sources": [
+      {
+       "name": "PC Gamer (en vivo)",
+       "url": "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+      },
+      {
+       "name": "Tom's Guide (en vivo)",
+       "url": "https://www.tomsguide.com/news/live/game-awards-2026-live-updates"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-10",
+     "tag": "Tráilers",
+     "title": "The Witcher 4, Kingdom Hearts IV y Final Fantasy VII Revelation, entre lo más visto",
+     "summary": "CD Projekt mostró un tráiler cinemático de The Witcher 4 con Geralt confirmado. Square Enix enseñó mundos de Zootopia y la Mansión Embrujada en Kingdom Hearts IV (finales de 2027) y fijó el 8 de abril para Final Fantasy VII Revelation, con Vincent Valentine jugable. También hubo tráileres de Lord of the Rings: Legolas, Armored Core: Prisoner's Vigil (2027) y un spin-off de Resident Evil y Dead Rising para 2028.",
+     "sources": [
+      {
+       "name": "PC Gamer (en vivo)",
+       "url": "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+      },
+      {
+       "name": "Tom's Guide (en vivo)",
+       "url": "https://www.tomsguide.com/news/live/game-awards-2026-live-updates"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-10",
+     "tag": "Fechas",
+     "title": "Fechas nuevas: God of War Laufey, Spyro, Exodus y The Duskbloods",
+     "summary": "God of War: Laufey sale el 20 de mayo de 2027, Spyro: A Realm Beyond el 2 de abril, Exodus (Wizards of the Coast) el 7 de abril con demo ya en Steam, y The Duskbloods de FromSoftware el 18 de marzo en exclusiva para Switch 2. Until Dawn 2 llega a PS5 el 28 de enero.",
+     "sources": [
+      {
+       "name": "Tom's Guide (en vivo)",
+       "url": "https://www.tomsguide.com/news/live/game-awards-2026-live-updates"
+      },
+      {
+       "name": "PC Gamer (en vivo)",
+       "url": "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-10",
+     "tag": "Unreal",
+     "lead": true,
+     "title": "Sale Unreal Engine 5.9: Gaussian splats, web y herramientas para agentes de IA",
+     "summary": "La versión estable trae soporte experimental de Gaussian splats (PLY y SPZ, integrados con Niagara), exportación experimental a web con WebAssembly y WebGPU, y Unreal Canvas para generar assets con tus propias claves de modelos. También suma captura de movimiento sin marcadores (beta, plugin gratis en Fab), un servidor MCP y más Python para automatizar el editor; MetaHuman 5.9 salió el mismo día.",
+     "sources": [
+      {
+       "name": "Epic Games (notas de la versión)",
+       "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-5-9-release-notes"
+      },
+      {
+       "name": "GameDev.net",
+       "url": "https://gamedev.net/news/7678-unreal-engine-59-released"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-09",
+     "tag": "Render",
+     "title": "RenderMan 28: Pixar ya recomienda XPU para todas las producciones nuevas",
+     "summary": "El renderizador de Pixar da el salto a XPU como motor principal (una secuencia completa de Toy Story 5 se hizo así e ILM lo está adoptando), con denoising interactivo por GPU, Gaussian splats nativos y materiales MaterialX acelerados. Se integra con Maya 2027, Houdini 22, Katana 9 y Blender 5.2, y la versión no comercial gratuita para estudiantes ya soporta XPU por completo.",
+     "sources": [
+      {
+       "name": "AWN",
+       "url": "https://www.awn.com/news/pixars-renderman-28-pushes-xpu-toward-production-vfx"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-09",
+     "tag": "Industria",
+     "lead": true,
+     "title": "Kartoon Studios producirá 25 series animadas para Prime Video",
+     "summary": "El acuerdo es por cinco años: al menos cinco series infantiles y familiares nuevas por año, cada una con 39 episodios o más por temporada. La primera será «Hundred Acre Wood», una nueva versión de Winnie Pooh con Linda Woolverton como productora y música de Danny Elfman, que llega en febrero.",
+     "sources": [
+      {
+       "name": "AWN",
+       "url": "https://www.awn.com/news/kartoon-studios-produce-25-animated-series-prime-video"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-10",
+     "tag": "Series",
+     "title": "Netflix anuncia «Night City Stories», antología animada de Cyberpunk",
+     "summary": "Se presentó en The Game Awards: una antología animada ambientada en el universo de Cyberpunk 2077, con Keanu Reeves de regreso como Johnny Silverhand, que llegará a Netflix en 2027. En la misma gala Capcom anunció «Resident Fragments», cortos animados ligados a Resident Evil Requiem, y Riot fijó el 24 de enero para la serie animada de Valorant en YouTube.",
+     "sources": [
+      {
+       "name": "PC Gamer (en vivo)",
+       "url": "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+      },
+      {
+       "name": "Tom's Guide (en vivo)",
+       "url": "https://www.tomsguide.com/news/live/game-awards-2026-live-updates"
+      }
+     ]
+    },
+    {
+     "topic": "ux",
+     "date": "2026-12-03",
+     "tag": "Penpot",
+     "lead": true,
+     "title": "Penpot 2.20: agentes de IA que trabajan en varios archivos y WebGL estable",
+     "summary": "La alternativa abierta a Figma actualizó su servidor MCP para que un agente pueda modificar varios archivos en una misma sesión sin tener la pestaña abierta. Los design tokens ya se pueden leer por API (útil para pipelines de CI) y el render con WebGL sale de beta y queda activado por defecto en cuentas nuevas.",
+     "sources": [
+      {
+       "name": "Art Direction Daily",
+       "url": "https://artdirectiondaily.com/issues/2026-12-09-penpot-ai-works-across-several-files.html"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-08",
+     "tag": "Imagen",
+     "lead": true,
+     "title": "Google lanza Nano Banana 3 en Gemini: edición por objetos y fondos transparentes",
+     "summary": "El nuevo modelo de imagen de Google reconoce cada objeto de la imagen para editarlo por separado, genera PNG con fondo transparente (ideal para stickers e íconos) y permite guardar estilos propios con colores y fuentes para reutilizarlos con @nombre. Está disponible para todos los usuarios de Gemini mayores de 18 años, con límites según el plan; útil para materiales de clase.",
+     "sources": [
+      {
+       "name": "Google (blog)",
+       "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-10",
+     "tag": "Agentes",
+     "title": "Google presenta Gemini Minis, «compañeros» de IA para equipos de trabajo",
+     "summary": "Son agentes de Gemini pensados para encargarse de tareas recurrentes dentro de un equipo; las versiones para equipos entran primero en vista previa y las personales llegarán en las próximas semanas. El mismo día Anthropic abrió en beta una página «Explore» de Claude para planes Team y Enterprise.",
+     "sources": [
+      {
+       "name": "The Neuron",
+       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-10",
+     "tag": "Diseño",
+     "title": "Mazda y OpenAI prueban agentes de IA en diseño automotriz",
+     "summary": "Equipos de agentes exploraron variantes de estructuras de choque y aerodinámica; en simulación hallaron un diseño de CX-5 con una reducción estimada de 9.3 % en arrastre. Son resultados de simulación, no de pruebas físicas, pero muestran cómo se empieza a usar IA en ingeniería y diseño industrial.",
+     "sources": [
+      {
+       "name": "The Neuron",
+       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/"
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-10",
    "label": "Jueves 10 dic 2026",
@@ -2478,159 +2706,10 @@
      ]
     }
    ]
-  },
-  {
-   "id": "2026-11-27",
-   "label": "Viernes 27 nov 2026",
-   "summary": "Acción de Gracias de infarto para los Vaqueros: ganaban por 21 y perdieron 39–38 ante los Eagles con un gol de campo de 59 yardas al final, y quedan 5–7. En la Liguilla, Cruz Azul goleó 4–0 en León y Pachuca le ganó 2–1 a Chivas; Rayados se juega todo el sábado ante el América. Unity y Unreal cambiaron la forma de bajar assets, OpenAI unificará los límites de ChatGPT y Codex, y Dawn of War IV estrenó demo antes de salir el 3 de diciembre. Fue un día tranquilo en animación.",
-   "items": [
-    {
-     "topic": "gaming",
-     "date": "2026-11-26",
-     "tag": "Estreno",
-     "lead": true,
-     "title": "Dawn of War IV abre una demo para pintar ejércitos antes de su estreno del 3 de diciembre",
-     "summary": "Warhammer 40,000: Dawn of War IV estrenó en Steam una demo gratuita centrada en el editor de pintura, donde se pueden personalizar unidades de las cuatro facciones. Lo que se diseñe pasa al juego completo, que sale el jueves 3 de diciembre.",
-     "sources": [
-      {
-       "name": "Simulation Daily",
-       "url": "https://simulationdaily.com/news/today-in-gaming-news-november-26-2026"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-11-26",
-     "tag": "Hitman",
-     "title": "Lenny Kravitz llega a Hitman como objetivo especial",
-     "summary": "Hitman World of Assassination suma una misión Elusive Target protagonizada por Lenny Kravitz en el papel de un rey pirata. IOI también publicó su hoja de ruta con el contenido que viene para el juego.",
-     "sources": [
-      {
-       "name": "WorthPlaying",
-       "url": "https://worthplaying.com/article/2026/11/26/news/151525-hitman-world-of-assassination-adds-lenny-kravitzs-pirate-king-bawma-as-elusive-target-mission-reveals-new-content-roadmap-trailer/"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-11-26",
-     "tag": "Gratis",
-     "title": "Bread & Fred y Firestone, gratis esta semana en la Epic Games Store",
-     "summary": "Epic regala el cooperativo de plataformas Bread & Fred y el RPG idle Firestone durante una semana. El siguiente juego gratuito será Strange Antiquities.",
-     "sources": [
-      {
-       "name": "WorthPlaying",
-       "url": "https://worthplaying.com/article/2026/11/26/news/151524-bread-fred-and-firestone-idle-clicker-online-rpg-free-on-epic-games-store-strange-antiquities-next-week/"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-11-26",
-     "tag": "Assets",
-     "lead": true,
-     "title": "Unity y Unreal cambian la forma de buscar y bajar assets",
-     "summary": "Unity presentó Asset Library, un plugin para Unity 6 y 7 que permite buscar en lenguaje natural y descargar piezas sueltas de un paquete (un solo barril en lugar del pack completo), además de mostrar triángulos y rigging. En paralelo, Unreal Engine 5.9 Preview 2 abre Fab a agentes de IA mediante MCP, con más filtros y búsqueda por vendedor.",
-     "sources": [
-      {
-       "name": "GameFromScratch",
-       "url": "https://gamefromscratch.com/unity-unreal-change-the-way-you-access-assets/"
-      },
-      {
-       "name": "Documentación de Unity",
-       "url": "https://docs.unity.com/en-us/asset-store/asset-library/introduction"
-      }
-     ]
-    },
-    {
-     "topic": "ux",
-     "date": "2026-11-25",
-     "tag": "Voz",
-     "lead": true,
-     "title": "Amazon ayuda a los agentes de voz a saber cuándo terminaste de hablar",
-     "summary": "Transcribe Turbo estrena un sistema de turnos que combina el sentido de la frase, el ritmo del habla y los silencios, en lugar de esperar un tiempo fijo. Se puede ajustar qué tan seguro debe estar antes de responder y prepararse un borrador que se descarta si la persona sigue hablando; por ahora es una vista previa solo en inglés.",
-     "sources": [
-      {
-       "name": "UX News",
-       "url": "https://ux-news.com/amazon-transcribe-turbo-voice-agent-turn-taking/"
-      }
-     ]
-    },
-    {
-     "topic": "ux",
-     "date": "2026-11-25",
-     "tag": "Patrones",
-     "title": "Firefox 161 pone un botón para borrar datos en la barra de herramientas",
-     "summary": "La nueva versión de Firefox agrega un botón Fire que deja elegir qué datos de navegación borrar o empezar una sesión limpia en un clic. También permite reglas de VPN distintas para cada sitio.",
-     "sources": [
-      {
-       "name": "UX News",
-       "url": "https://ux-news.com/firefox-161-fire-button-privacy-controls/"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-11-25",
-     "tag": "OpenAI",
-     "lead": true,
-     "title": "ChatGPT y Codex compartirán un mismo límite de uso desde diciembre",
-     "summary": "OpenAI unificará en un solo cupo el uso de ChatGPT y Codex para los planes Plus, Pro y Business. Las conversaciones en modo Instant no contarán, pero quien use mucho las funciones de trabajo podría llegar antes al tope.",
-     "sources": [
-      {
-       "name": "TechCrunch",
-       "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/"
-      },
-      {
-       "name": "The Verge",
-       "url": "https://www.theverge.com/ai-artificial-intelligence/1042187/openai-is-combining-chatgpt-and-codex-usage-limits"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-11-25",
-     "tag": "Modelo abierto",
-     "title": "Ant Group libera Ling-3.2-air, un modelo multimodal para trabajo de oficina",
-     "summary": "El modelo entiende texto, imagen y video, y se puede descargar y adaptar comercialmente bajo licencia MIT. Ant dice que en su prueba de automatización de oficina completa el 61% de las tareas, frente al 15.7% de su versión anterior.",
-     "sources": [
-      {
-       "name": "TechNode",
-       "url": "https://technode.com/2026/11/25/ant-releases-ling-3-2-air-multimodal-model-under-mit-license/"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-11-26",
-     "tag": "Agentes",
-     "title": "Anthropic reescribió su API en Rust con ayuda de agentes de Claude",
-     "summary": "Anthropic contó cómo migró su Messages API de Python a Rust: los agentes compararon ambas versiones con peticiones reales y corrigieron diferencias bajo revisión humana. Reporta 70% menos uso de procesador por petición y respuestas iniciales 20% más rápidas.",
-     "sources": [
-      {
-       "name": "Anthropic",
-       "url": "https://www.anthropic.com/research/migrating-api-to-rust"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-11-26",
-     "tag": "Educación",
-     "title": "Nueva York prohíbe por cinco años los juguetes con chatbots de IA",
-     "summary": "El estado aprobó una ley que veta la fabricación y venta de juguetes con chatbots integrados durante cinco años. Es un antecedente a seguir para quien enseña sobre IA y niñez.",
-     "sources": [
-      {
-       "name": "NBC News",
-       "url": "https://www.nbcnews.com/tech/tech-news/new-york-governor-kathy-hochul-sign-ai-toy-ban-law-rcna610962"
-      }
-     ]
-    }
-   ]
   }
  ],
  "sports": {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "intro": "Tabla general y resultados de cada liga. Los resultados se acumulan cada noche y las ligas siguen de una temporada a la siguiente (la Liga MX pasa del Apertura al Clausura). Las jornadas anteriores al 3 de noviembre no están cargadas.",
   "leagues": [
    {
@@ -2647,7 +2726,7 @@
       "label": "Liguilla (cuartos de final)"
      }
     ],
-    "note": "Chivas eliminó a Rayados: 1–1 en el Akron (global 1–1) y avanzó por su mejor posición en la tabla. Monterrey se quedó con diez al minuto 5 por la expulsión de Fidel Ambriz tras revisión del VAR; Stefan Medina lo adelantó al 17' y José Castillo empató en el descuento del primer tiempo. La final repite el Cruz Azul–Chivas de hace 40 años.",
+    "note": "Final en marcha: al cierre de esta edición la ida en el Estadio Banorte iba 1–1. José Castillo adelantó a Chivas al minuto 11 y Gabriel Fernández empató para Cruz Azul; el marcador definitivo se cargará en la próxima actualización. La vuelta es el domingo 13 en el Akron.",
     "standings": [
      {
       "pos": 1,
@@ -3076,7 +3155,7 @@
        "time": "20:00",
        "home": "Cruz Azul",
        "away": "Chivas",
-       "note": "ida, Estadio Banorte"
+       "note": "ida, Estadio Banorte · en juego al cierre de esta edición (iba 1–1)"
       },
       {
        "date": "2026-12-13",
@@ -3087,8 +3166,20 @@
       }
      ]
     },
-    "extra": "Final: ida el jueves 10 a las 20:00 h en el Estadio Banorte y vuelta el domingo 13 a las 20:06 h en el Akron. En la final no cuenta la posición en la tabla: si el global termina empatado hay tiempos extra y penales. Toluca se despidió de la Copa Intercontinental al perder 2–1 ante Palmeiras en Doha.",
+    "extra": "Final: vuelta el domingo 13 a las 20:06 h en el Akron. En la final no cuenta la posición en la tabla: si el global termina empatado hay tiempos extra y penales. Rayados quedó eliminado en semifinales y vuelve en el Clausura 2027, en enero.",
     "sources": [
+     {
+      "name": "El Universal (final de ida en vivo)",
+      "url": "https://www.eluniversal.com.mx/deportes/cruz-azul-vs-chivas-en-vivo-sigue-la-final-de-ida-del-apertura-2026/"
+     },
+     {
+      "name": "La Crónica (gol de Castillo)",
+      "url": "https://www.cronica.com.mx/deportes/2026/12/10/cruz-azul-guadalajara-quien-va-ganando-la-final/"
+     },
+     {
+      "name": "Bolavip (empate de Fernández)",
+      "url": "https://bolavip.com/en/soccer/cruz-azul-vs-chivas-live-liga-mx-2026-apertura-final"
+     },
      {
       "name": "ESPN (Chivas 1–1 Rayados)",
       "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17611864/chivas-vs-rayados-semifinal-vuelta-empate-global"
@@ -3100,18 +3191,6 @@
      {
       "name": "Infobae (horarios de la final)",
       "url": "https://www.infobae.com/mexico/2026/12/07/chivas-vs-cruz-azul-horario-confirmado-para-la-gran-final-del-apertura-2026/"
-     },
-     {
-      "name": "Publimetro (horarios de la final)",
-      "url": "https://www.publimetro.com.mx/deportes/2026/12/07/liga-mx-revela-fechas-y-horarios-para-la-gran-final-entre-chivas-y-cruz-azul/"
-     },
-     {
-      "name": "SDP Noticias (Cruz Azul 2–0 Toluca)",
-      "url": "https://www.sdpnoticias.com/deportes/cruz-azul-derrota-a-toluca-y-avanza-a-la-final-del-apertura-2026/"
-     },
-     {
-      "name": "ESPN (Palmeiras 2–1 Toluca)",
-      "url": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401931552/toluca-palmeiras"
      }
     ]
    },
@@ -6857,7 +6936,7 @@
        "time": "19:15",
        "home": "New England Patriots",
        "away": "Minnesota Vikings",
-       "note": "TNF, Prime Video"
+       "note": "TNF, Prime Video · en juego al cierre (Vikings 7–3)"
       },
       {
        "date": "2026-12-13",
@@ -6947,8 +7026,16 @@
       }
      ]
     },
-    "note": "Semana 13 completa: Seattle aplastó 36–10 a Dallas en el Monday Night con 208 yardas por tierra y dos touchdowns de Zach Charbonnet; los Seahawks suben a 7–5 y los Vaqueros caen a 5–8. San Francisco (11–1) sigue con el mejor récord. Las siembras son una estimación por porcentaje: 1–4 líderes de división, 5–7 comodines.",
+    "note": "El jueves arrancó la Semana 14 con un duelo cerrado en Foxborough: los Patriots ganaban 3–0 al medio tiempo y Jordan Mason puso arriba a los Vikings 7–3 en el tercer cuarto; el resultado final se cargará en la próxima actualización. Dallas descansa esta semana.",
     "sources": [
+     {
+      "name": "NBC Sports / PFT (medio tiempo)",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-patriots-lead-vikings-3-0-at-halftime"
+     },
+     {
+      "name": "Touchdown Wire vía Yahoo (TD de Mason)",
+      "url": "https://sports.yahoo.com/nfl/articles/watch-jordan-mason-scores-first-031903668.html"
+     },
      {
       "name": "Fox Sports (Steelers 13–10 Texans)",
       "url": "https://www.foxsports.com/nfl/week-13-houston-texans-vs-pittsburgh-steelers-dec-06-2026-game-boxscore-11309"

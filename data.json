@@ -23,18 +23,6 @@
  },
  "keyDates": [
   {
-   "date": "2026-12-11",
-   "label": "Hollow Knight: Silksong recibe la expansión gratis Sea of Sorrow"
-  },
-  {
-   "date": "2026-12-11",
-   "label": "Anything apaga su editor de apps con IA (exporta tus proyectos antes del 4 mar)"
-  },
-  {
-   "date": "2026-12-11",
-   "label": "ANIMASIVO: cortos mexicanos animados en Cineclub Julia Carranza y Cine Víctor Manuel Mendoza (CDMX), 16:00 h"
-  },
-  {
    "date": "2026-12-12",
    "label": "Liverpool vs Leeds, 9:00 h (Premier, J15)"
   },
@@ -48,7 +36,7 @@
   },
   {
    "date": "2026-12-13",
-   "label": "Final de vuelta de la Liga MX: Chivas vs Cruz Azul, 20:06 h (Estadio Akron)"
+   "label": "Final de vuelta de la Liga MX: Chivas vs Cruz Azul, 20:06 h (Estadio Akron; Cruz Azul gana 2–1 el global)"
   },
   {
    "date": "2026-12-14",
@@ -73,6 +61,10 @@
   {
    "date": "2026-12-15",
    "label": "Sale Sandcastle, anunciado en Wholesome Snack"
+  },
+  {
+   "date": "2026-12-15",
+   "label": "s&box se vuelve gratis"
   },
   {
    "date": "2026-12-16",
@@ -112,11 +104,6 @@
   },
   {
    "date": "2026-12-31",
-   "label": "Godot 4.8 estable (va en RC 2)",
-   "approx": true
-  },
-  {
-   "date": "2026-12-31",
    "label": "Arkheron apaga sus servidores (reembolso completo)"
   },
   {
@@ -126,6 +113,10 @@
   {
    "date": "2027-01-08",
    "label": "Estreno de «Dad's House» en Netflix (animación para adultos)"
+  },
+  {
+   "date": "2027-01-08",
+   "label": "Doctor Doom llega a Marvel Rivals"
   },
   {
    "date": "2027-01-09",
@@ -226,6 +217,18 @@
    "label": "Sale Kirby and the World Beyond (Switch 2)"
   },
   {
+   "date": "2027-03-04",
+   "label": "Windblown 1.0"
+  },
+  {
+   "date": "2027-03-11",
+   "label": "Nautus entra en acceso anticipado"
+  },
+  {
+   "date": "2027-03-16",
+   "label": "Sale Humankind II"
+  },
+  {
    "date": "2027-03-18",
    "label": "Sale The Duskbloods (Switch 2)"
   },
@@ -250,8 +253,16 @@
    "label": "Sale Kitaria Fables 2"
   },
   {
+   "date": "2027-04-29",
+   "label": "Sale Lords of the Fallen II"
+  },
+  {
    "date": "2027-05-20",
    "label": "Sale God of War: Laufey"
+  },
+  {
+   "date": "2027-05-27",
+   "label": "Sale Back 4 Blood 2"
   },
   {
    "date": "2027-06-18",
@@ -263,6 +274,181 @@
   }
  ],
  "editions": [
+  {
+   "id": "2026-12-12",
+   "label": "Sábado 12 dic 2026",
+   "summary": "GTA VI cerró The Game Awards como Juego del Año, con 7 premios, y la gala dejó Persona 6, un remake de The Simpsons: Hit & Run y fecha para Back 4 Blood 2. En desarrollo salieron Godot 4.8 y Unity 6.7 LTS; en IA, OpenAI lanzó GPT-6.3 Astra. Cruz Azul le ganó 2–1 a Chivas en la ida de la final con una chilena de Ibáñez, y hoy a las 9:00 h Liverpool recibe al Leeds. Día tranquilo en UX.",
+   "items": [
+    {
+     "topic": "gaming",
+     "date": "2026-12-10",
+     "tag": "Game Awards",
+     "lead": true,
+     "title": "GTA VI es el Juego del Año en The Game Awards 2026",
+     "summary": "Ya es oficial: Grand Theft Auto VI se llevó el premio mayor y ganó 7 de sus 8 nominaciones, incluida mejor dirección; solo perdió dirección de arte. Entre los demás ganadores, The Witcher 3 fue mejor juego en curso, la serie de Resident Evil de Netflix mejor adaptación y Big Walk ganó mejor multijugador y Games for Impact.",
+     "sources": [
+      {
+       "name": "GameSpot (ganadores)",
+       "url": "https://www.gamespot.com/articles/the-game-awards-2026-winners-nominees/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-10",
+     "tag": "Anuncios",
+     "title": "Persona 6, remake de The Simpsons: Hit & Run y Tales of the Abyss Reprise",
+     "summary": "Atlus enseñó el primer avance de Persona 6, con música y un vistazo a su protagonista. Activision y Beenox rehacen The Simpsons: Hit & Run para el verano de 2027, y Bandai Namco anunció Tales of the Abyss Reprise, también para 2027. Amplitude puso fecha a Humankind II: 16 de marzo.",
+     "sources": [
+      {
+       "name": "GameSpot",
+       "url": "https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-10",
+     "tag": "Fechas",
+     "title": "Back 4 Blood 2 ya es oficial y llega el 27 de mayo de 2027",
+     "summary": "Tras la filtración de la semana, Turtle Rock confirmó Back 4 Blood 2 para el 27 de mayo. En la misma gala se fecharon Windblown 1.0 (4 de marzo), el acceso anticipado de Nautus (11 de marzo) y Lords of the Fallen II (29 de abril).",
+     "sources": [
+      {
+       "name": "GameSpot",
+       "url": "https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/"
+      },
+      {
+       "name": "Dexerto",
+       "url": "https://www.dexerto.com/gaming/everything-announced-at-the-game-awards-2026-3435783/"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-10",
+     "tag": "Godot",
+     "lead": true,
+     "title": "Sale Godot 4.8 estable con streaming de texturas y sombras de contacto",
+     "summary": "La versión estable trae el nodo Trail3D, streaming de mip-maps de texturas, sombras de contacto en espacio de pantalla y un administrador del SDK de Android dentro del editor. También mejora mucho el rendimiento (borrar miles de nodos hijos pasa de segundos a milisegundos) y C# ahora pide .NET 10 y Visual Studio 2026.",
+     "sources": [
+      {
+       "name": "LinuxCompatible",
+       "url": "https://www.linuxcompatible.org/story/godot-48-stable-release-putting-all-the-pieces-together-lands-december-10-2026"
+      },
+      {
+       "name": "GameFromScratch",
+       "url": "https://gamefromscratch.com/"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-09",
+     "tag": "Unity",
+     "title": "Unity 6.7 LTS: iluminación indirecta en tiempo real sin hornear",
+     "summary": "Es la última versión de la familia Unity 6, con dos años de soporte, y sirve de puente hacia Unity 7 (principios de 2027). Destacan Surface Cache GI en URP, compresión neuronal de texturas, una herramienta de línea de comandos pensada para automatizar y para agentes, y Project Auditor para preparar el salto a CoreCLR.",
+     "sources": [
+      {
+       "name": "Unity Blog",
+       "url": "https://unity.com/blog/unity-6.7-lts-is-now-available"
+      },
+      {
+       "name": "80 Level",
+       "url": "https://80.lv/articles/unity-6-7-lts-is-out-now-with-real-time-bounce-lighting-without-baking"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-11",
+     "tag": "Motores",
+     "title": "s&box, el sucesor de Garry's Mod, será gratis desde el 15 de diciembre",
+     "summary": "Facepunch lo vuelve free to play y estrena Borealis, un renderizador nuevo escrito en C# y de código abierto. Es una buena opción para practicar creación de juegos y modos con herramientas tipo Source 2.",
+     "sources": [
+      {
+       "name": "GameFromScratch",
+       "url": "https://gamefromscratch.com/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-11",
+     "tag": "Industria",
+     "lead": true,
+     "title": "Corea del Sur recorta 13% el presupuesto para animación en 2027",
+     "summary": "Aunque el presupuesto de cultura sube más de 22%, la partida de animación baja de 390 a 338 mil millones de wones. La alianza de desarrollo de animación coreana protestó y recordó el éxito global de KPop Demon Hunters como argumento para invertir más, no menos.",
+     "sources": [
+      {
+       "name": "SBS News",
+       "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008888861"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-11",
+     "tag": "Europa",
+     "title": "Productores europeos piden cuotas de inversión a plataformas para la animación",
+     "summary": "En el encuentro Animar de Lille, los productores pidieron a la Unión Europea obligar a los streamings a invertir en animación europea y proteger el presupuesto del programa MEDIA. También quieren que la propiedad intelectual cuente al definir qué es una obra europea.",
+     "sources": [
+      {
+       "name": "Cartoon Brew",
+       "url": "https://www.cartoonbrew.com/business"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-10",
+     "tag": "México",
+     "mx": true,
+     "title": "Radix repasa el detrás de cámaras de la animación iberoamericana de 2026",
+     "summary": "El recuento reúne procesos de producciones de Chile, España, Perú, Colombia, México y otros países. De México aparecen «Desdoblándome», «Mi amigo el Sol» (coproducción con Brasil) y «Vagón de medianoche»; sirve como material de referencia para clase.",
+     "sources": [
+      {
+       "name": "Radix",
+       "url": "https://radixanimacion.com/articulos/recuento-2026-detras-camaras/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-11",
+     "tag": "OpenAI",
+     "lead": true,
+     "title": "OpenAI lanza GPT-6.3 Astra tras las quejas por la versión anterior",
+     "summary": "El modelo busca ser más fácil de usar para programación, diseño visual y trabajo profesional, y OpenAI dice que es cerca de 25% más rápido. Ya llega a ChatGPT Plus, Pro, Business, Edu y Enterprise, con el mismo precio en la API; el modo persistente para tareas largas por ahora solo está en Codex y la API.",
+     "sources": [
+      {
+       "name": "Startup Fortune",
+       "url": "https://startupfortune.com/openai-releases-gpt-63-astra-to-fix-the-usability-complaints-about-gpt-62/"
+      },
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-unveils-new-astra-ai-model-after-backlash-to-prior-update"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-10",
+     "tag": "Imagen",
+     "title": "Black Forest Labs, creadores de FLUX, compra mimic robotics",
+     "summary": "La empresa alemana de generación de imágenes adquirió esta startup de robótica de Zúrich y, según reportes, también presentó Flung 8B, su primer modelo de lenguaje. Es señal de que los laboratorios de imagen quieren ir más allá de los generadores.",
+     "sources": [
+      {
+       "name": "DEV Community (AI Daily Digest)",
+       "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-12-2026-gpt-63-astra-ships-anthropic-slows-the-frontier-nvidia-keeps-5he6"
+      },
+      {
+       "name": "Mike's AI Library",
+       "url": "https://library.mikesailab.com/news/ai-news/ai-news/december-2026/2026-12-11/"
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-11",
    "label": "Viernes 11 dic 2026",
@@ -2570,146 +2756,10 @@
      ]
     }
    ]
-  },
-  {
-   "id": "2026-11-28",
-   "label": "Sábado 28 nov 2026",
-   "summary": "Hoy es la noche de Rayados: visitan al América a las 21:10 h y solo les sirve ganar, con varias bajas. En gaming, Silksong ya tiene fecha para su expansión gratis Sea of Sorrow (11 de diciembre). En el viernes deportivo, Pittsburgh aplastó 27–5 a Denver y Nottingham Forest le ganó 3–2 al Chelsea. Fue un día tranquilo en desarrollo, animación y diseño; en IA hubo modelos abiertos de NVIDIA, Alibaba y Tencent.",
-   "items": [
-    {
-     "topic": "gaming",
-     "date": "2026-11-27",
-     "tag": "Fecha",
-     "lead": true,
-     "title": "Hollow Knight: Silksong recibe Sea of Sorrow el 11 de diciembre",
-     "summary": "Team Cherry fijó para el 11 de diciembre la llegada de Sea of Sorrow, la primera gran expansión de Silksong. Será una actualización gratuita para todos los jugadores y la fecha se dio a conocer en su presentación Cherry Time.",
-     "sources": [
-      {
-       "name": "VideoGamer",
-       "url": "https://www.videogamer.com/news/hollow-knight-silksong-sea-of-sorrow-release-date/"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-11-27",
-     "tag": "Evento",
-     "title": "Pokémon GO y Pokémon Champions se unen en un evento del 8 al 14 de diciembre",
-     "summary": "Los jugadores podrán mandar una captura de GO a Pokémon HOME y de ahí a Champions para recibir un regalo. Las recompensas en Champions incluyen un conjunto de ropa del Profesor Willow y 10 boletos de entrenamiento.",
-     "sources": [
-      {
-       "name": "Nintendo Life",
-       "url": "https://www.nintendolife.com/news/2026/11/pokemon-champions-x-pokemon-go-collab-taking-place-next-month"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-11-26",
-     "tag": "Parche",
-     "title": "Space Marine 2 rehace la clase Vanguard en su parche 16.0",
-     "summary": "La actualización ya está disponible en PC, PS5 y Xbox Series X|S. Además del cambio profundo a Vanguard, completa el mapa Hive del modo Chaos Siege.",
-     "sources": [
-      {
-       "name": "VideoGamer",
-       "url": "https://www.videogamer.com/news/space-marine-2-patch-16-vanguard-rework-chaos-siege/"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-11-26",
-     "tag": "Gratis",
-     "title": "Mechanicus y Little Rocket Lab, gratis en Xbox hasta el domingo",
-     "summary": "Los Free Play Days de este fin de semana corren del 26 al 29 de noviembre para miembros de Game Pass Ultimate, Premium y Essential. Los juegos invitados son Warhammer 40,000: Mechanicus y Little Rocket Lab.",
-     "sources": [
-      {
-       "name": "GamingRoute",
-       "url": "https://gamingroute.com/xbox-free-play-days-mechanicus-little-rocket-lab/"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-11-27",
-     "tag": "Ofertas",
-     "lead": true,
-     "title": "Las ofertas de Black Friday para desarrolladores de juegos, en una sola lista",
-     "summary": "GameFromScratch juntó los descuentos de esta temporada en assets y en software para hacer videojuegos. Sirve para revisar de un vistazo qué herramientas y paquetes bajaron de precio; algunos enlaces son de afiliado.",
-     "sources": [
-      {
-       "name": "GameFromScratch",
-       "url": "https://gamefromscratch.com/black-friday-cyber-monday-for-game-developers-2026/"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-11-27",
-     "tag": "Stop-motion",
-     "lead": true,
-     "title": "LAIKA celebra que Wildwood entra a la carrera del Oscar con funciones gratis",
-     "summary": "Wildwood, la fantasía en stop-motion del estudio de Oregon, quedó entre las cintas elegibles a Mejor Película Animada. LAIKA ofrecerá funciones gratuitas en cines de Portland el domingo 29; las nominaciones se anuncian el 21 de enero.",
-     "sources": [
-      {
-       "name": "Yahoo / KOIN",
-       "url": "https://www.yahoo.com/entertainment/movies/articles/laika-portland-set-wildwood-eligible-211906437.html"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-11-26",
-     "tag": "Open source",
-     "lead": true,
-     "title": "NVIDIA libera datos y receta para afinar Nemotron 3.5 Parse",
-     "summary": "NVIDIA publicó datos abiertos, una guía de ajuste fino y un acelerador para su modelo que extrae información de documentos. Son tres conjuntos sintéticos con cerca de 19 millones de ejemplos, pensados para sistemas de búsqueda sobre documentos y agentes.",
-     "sources": [
-      {
-       "name": "AIToolly (resumen del 27 nov)",
-       "url": "https://aitoolly.com/ai-news/2026-11-27"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-11-27",
-     "tag": "Voz",
-     "title": "Qwen-Audio-3.1 entiende mejor los idiomas y dialectos regionales",
-     "summary": "Alibaba actualizó su modelo de voz para reconocer mejor lenguas regionales, sobre todo dialectos del chino. No publicó cifras de rendimiento con el anuncio.",
-     "sources": [
-      {
-       "name": "Qwen en X",
-       "url": "https://x.com/Alibaba_Qwen/status/2125798914490249411"
-      },
-      {
-       "name": "The Neuron",
-       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-27-2026/"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-11-27",
-     "tag": "Velocidad",
-     "title": "Tencent libera DFly2 para que los modelos respondan más rápido",
-     "summary": "La herramienta adelanta varios tokens en borrador y deja que el modelo principal solo los verifique. Tencent reporta hasta 81% más rendimiento con DeepSeek-V4.1-Flash y tareas de agentes hasta 4.2 veces más rápidas, según sus propias pruebas.",
-     "sources": [
-      {
-       "name": "Tencent AI en X",
-       "url": "https://x.com/TencentAI_News/status/2125968859450802415"
-      },
-      {
-       "name": "The Neuron",
-       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-27-2026/"
-      }
-     ]
-    }
-   ]
   }
  ],
  "sports": {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "intro": "Tabla general y resultados de cada liga. Los resultados se acumulan cada noche y las ligas siguen de una temporada a la siguiente (la Liga MX pasa del Apertura al Clausura). Las jornadas anteriores al 3 de noviembre no están cargadas.",
   "leagues": [
    {
@@ -2726,7 +2776,7 @@
       "label": "Liguilla (cuartos de final)"
      }
     ],
-    "note": "Final en marcha: al cierre de esta edición la ida en el Estadio Banorte iba 1–1. José Castillo adelantó a Chivas al minuto 11 y Gabriel Fernández empató para Cruz Azul; el marcador definitivo se cargará en la próxima actualización. La vuelta es el domingo 13 en el Akron.",
+    "note": "Cruz Azul ganó 2–1 la ida de la final con una chilena de Nicolás Ibáñez al 81' y llega con ventaja a la vuelta del domingo 13 en el Akron.",
     "standings": [
      {
       "pos": 1,
@@ -2888,6 +2938,20 @@
      }
     ],
     "rounds": [
+     {
+      "label": "Final · ida",
+      "dates": "10 dic",
+      "games": [
+       {
+        "date": "2026-12-10",
+        "home": "Cruz Azul",
+        "hs": 2,
+        "away": "Chivas",
+        "as": 1,
+        "note": "Castillo 11' (CHI); Gabriel Fernández 55' y chilena de Nicolás Ibáñez 81'; Govea (CHI) expulsado al 90'"
+       }
+      ]
+     },
      {
       "label": "Semifinales · vuelta",
       "dates": "5–6 dic",
@@ -3148,37 +3212,26 @@
     ],
     "next": {
      "label": "Final",
-     "dates": "10 y 13 dic",
+     "dates": "13 dic",
      "games": [
-      {
-       "date": "2026-12-10",
-       "time": "20:00",
-       "home": "Cruz Azul",
-       "away": "Chivas",
-       "note": "ida, Estadio Banorte · en juego al cierre de esta edición (iba 1–1)"
-      },
       {
        "date": "2026-12-13",
        "time": "20:06",
        "home": "Chivas",
        "away": "Cruz Azul",
-       "note": "vuelta, Estadio Akron (algunas fuentes dicen 20:07)"
+       "note": "vuelta, Estadio Akron · Cruz Azul llega con ventaja de 2–1"
       }
      ]
     },
-    "extra": "Final: vuelta el domingo 13 a las 20:06 h en el Akron. En la final no cuenta la posición en la tabla: si el global termina empatado hay tiempos extra y penales. Rayados quedó eliminado en semifinales y vuelve en el Clausura 2027, en enero.",
+    "extra": "Final: Cruz Azul ganó 2–1 la ida en el Estadio Banorte. José Castillo adelantó a Chivas, Gabriel Fernández empató al 55' y Nicolás Ibáñez lo volteó con una chilena al 81'; Omar Govea se fue expulsado al final, por lo que se perdería la vuelta. La vuelta es el domingo 13 a las 20:06 h en el Akron; en la final no cuenta la posición en la tabla: si el global termina empatado hay tiempos extra y penales. Rayados quedó eliminado en semifinales y vuelve en el Clausura 2027, en enero.",
     "sources": [
      {
-      "name": "El Universal (final de ida en vivo)",
-      "url": "https://www.eluniversal.com.mx/deportes/cruz-azul-vs-chivas-en-vivo-sigue-la-final-de-ida-del-apertura-2026/"
+      "name": "El Financiero (Cruz Azul 2–1 Chivas)",
+      "url": "https://www.elfinanciero.com.mx/deportes/2026/12/10/cruz-azul-vs-chivas-resultado-en-vivo-final-ida-apertura-2026/"
      },
      {
-      "name": "La Crónica (gol de Castillo)",
-      "url": "https://www.cronica.com.mx/deportes/2026/12/10/cruz-azul-guadalajara-quien-va-ganando-la-final/"
-     },
-     {
-      "name": "Bolavip (empate de Fernández)",
-      "url": "https://bolavip.com/en/soccer/cruz-azul-vs-chivas-live-liga-mx-2026-apertura-final"
+      "name": "Claro Sports (crónica de la ida)",
+      "url": "https://www.clarosports.com/futbol/liga-mx/una-chilena-rompe-la-resistencia-de-chivas-cruz-azul-toma-ventaja-en-la-final-del-apertura-2026/"
      },
      {
       "name": "ESPN (Chivas 1–1 Rayados)",
@@ -3957,11 +4010,11 @@
      {
       "pos": 5,
       "team": "Sevilla",
-      "pj": 15,
+      "pj": 16,
       "g": 7,
-      "e": 4,
+      "e": 5,
       "p": 4,
-      "pts": 25
+      "pts": 26
      },
      {
       "pos": 6,
@@ -4083,11 +4136,11 @@
      {
       "pos": 19,
       "team": "Elche",
-      "pj": 15,
+      "pj": 16,
       "g": 2,
-      "e": 5,
+      "e": 6,
       "p": 8,
-      "pts": 11
+      "pts": 12
      },
      {
       "pos": 20,
@@ -4100,6 +4153,20 @@
      }
     ],
     "rounds": [
+     {
+      "label": "Jornada 16",
+      "dates": "11–14 dic",
+      "games": [
+       {
+        "date": "2026-12-11",
+        "home": "Elche",
+        "hs": 0,
+        "away": "Sevilla",
+        "as": 0,
+        "note": "debut de Pepe Contreras como técnico interino del Elche"
+       }
+      ]
+     },
      {
       "label": "Jornada 15",
       "dates": "4–7 dic",
@@ -4422,14 +4489,8 @@
     ],
     "next": {
      "label": "Jornada 16",
-     "dates": "11–14 dic",
+     "dates": "12–14 dic",
      "games": [
-      {
-       "date": "2026-12-11",
-       "time": "14:00",
-       "home": "Elche",
-       "away": "Sevilla"
-      },
       {
        "date": "2026-12-12",
        "time": "7:00",
@@ -4476,6 +4537,10 @@
     },
     "sources": [
      {
+      "name": "Flashscore (Elche 0–0 Sevilla)",
+      "url": "https://www.flashscore.cl/noticias/futbol-laliga-elche-sevilla-cronica-jornada-16/pKEHxQHc/"
+     },
+     {
       "name": "GidStats (Sevilla 6–1 Málaga)",
       "url": "https://gidstats.com/es/futbol/la-liga/2026-12-07-1570481-sevilla-malaga/"
      },
@@ -4508,7 +4573,7 @@
       "url": ""
      }
     ],
-    "note": "El Sevilla cerró la Jornada 15 con una goleada de 6–1 al Málaga, con doblete de Rubén Vargas, y sube al quinto lugar con 25 puntos. El Málaga sigue último y sin ganar. El Barcelona lidera con 42, ocho más que Real Madrid y Atlético; el Betis, que ganó 5–6 en el Metropolitano, es cuarto."
+    "note": "La Jornada 16 arrancó con un 0–0 entre Elche y Sevilla, en el debut de Pepe Contreras como interino del Elche tras la salida de Martín Anselmi. El Sevilla suma 26 puntos y el Elche sigue en zona de descenso. El Barcelona (42) visita al Málaga el sábado."
    },
    {
     "id": "seriea",
@@ -4579,11 +4644,11 @@
      {
       "pos": 6,
       "team": "Frosinone",
-      "pj": 14,
+      "pj": 15,
       "g": 7,
-      "e": 3,
+      "e": 4,
       "p": 4,
-      "pts": 24
+      "pts": 25
      },
      {
       "pos": 7,
@@ -4686,16 +4751,16 @@
      },
      {
       "pos": 18,
-      "team": "Sassuolo",
-      "pj": 14,
+      "team": "Udinese",
+      "pj": 15,
       "g": 2,
-      "e": 3,
+      "e": 4,
       "p": 9,
-      "pts": 9
+      "pts": 10
      },
      {
       "pos": 19,
-      "team": "Udinese",
+      "team": "Sassuolo",
       "pj": 14,
       "g": 2,
       "e": 3,
@@ -4713,6 +4778,20 @@
      }
     ],
     "rounds": [
+     {
+      "label": "Jornada 15",
+      "dates": "11–14 dic",
+      "games": [
+       {
+        "date": "2026-12-11",
+        "home": "Udinese",
+        "hs": 2,
+        "away": "Frosinone",
+        "as": 2,
+        "note": "Ghedjemis 4' y Schmid 11' (FRO); Abankwah 33' y Zaniolo 76'"
+       }
+      ]
+     },
      {
       "label": "Jornada 14",
       "dates": "4–7 dic",
@@ -5037,14 +5116,8 @@
     ],
     "next": {
      "label": "Jornada 15",
-     "dates": "11–14 dic",
+     "dates": "12–14 dic",
      "games": [
-      {
-       "date": "2026-12-11",
-       "time": "13:45",
-       "home": "Udinese",
-       "away": "Frosinone"
-      },
       {
        "date": "2026-12-12",
        "time": "8:00",
@@ -5104,6 +5177,10 @@
     },
     "sources": [
      {
+      "name": "ANSA (Udinese 2–2 Frosinone)",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/11/serie-a-udinese-frosinone-2-2-diretta-e-foto_3727f9f6-7555-4b89-93ec-d011ef56fa69.html"
+     },
+     {
       "name": "Fantacalcio (Fiorentina 3–1 Cagliari)",
       "url": "https://www.fantacalcio.it/serie-a/calendario/14/2026-27/fio-cag/18086"
      },
@@ -5140,7 +5217,7 @@
       "url": ""
      }
     ],
-    "note": "Cierre de la Jornada 14: la Fiorentina remontó 3–1 al Cagliari con doblete de Pellegrino y el Venezia le ganó 2–1 al Sassuolo con dos goles de Adorante; los dos dejan la zona baja un poco más apretada. La Lazio sigue invicta y líder (36) por delante de Roma, Inter y Milan (33). El sábado 13 hay derbi de Roma."
+    "note": "La Jornada 15 abrió con un 2–2 en Udine: el Frosinone ganaba 0–2 a los 11 minutos, pero Abankwah y Zaniolo rescataron el empate. El Frosinone llega a 25 puntos y el Udinese sigue en la zona baja. El sábado 13 hay derbi de Roma y Napoli–Milan."
    },
    {
     "id": "champions",
@@ -6128,17 +6205,17 @@
       "l": 3,
       "t": 0,
       "pct": 0.75,
-      "seed": 5
+      "seed": 6
      },
      {
       "conf": "NFC",
       "div": "NFC North",
       "team": "Minnesota Vikings",
-      "w": 9,
+      "w": 10,
       "l": 3,
       "t": 0,
-      "pct": 0.75,
-      "seed": 6
+      "pct": 0.769,
+      "seed": 5
      },
      {
       "conf": "NFC",
@@ -6245,10 +6322,10 @@
       "div": "AFC East",
       "team": "New England Patriots",
       "w": 7,
-      "l": 5,
+      "l": 6,
       "t": 0,
-      "pct": 0.583,
-      "seed": 7
+      "pct": 0.538,
+      "seed": 8
      },
      {
       "conf": "AFC",
@@ -6298,7 +6375,7 @@
       "l": 5,
       "t": 0,
       "pct": 0.583,
-      "seed": 8
+      "seed": 7
      },
      {
       "conf": "AFC",
@@ -6392,6 +6469,20 @@
      }
     ],
     "rounds": [
+     {
+      "label": "Semana 14",
+      "dates": "10–14 dic",
+      "games": [
+       {
+        "date": "2026-12-10",
+        "home": "New England Patriots",
+        "hs": 9,
+        "away": "Minnesota Vikings",
+        "as": 10,
+        "note": "TNF; único TD de Jordan Mason; Jacob Thomas interceptó a DeVito en el último minuto"
+       }
+      ]
+     },
      {
       "label": "Semana 13",
       "dates": "3–7 dic",
@@ -6929,15 +7020,8 @@
     ],
     "next": {
      "label": "Semana 14",
-     "dates": "10–14 dic",
+     "dates": "13–14 dic",
      "games": [
-      {
-       "date": "2026-12-10",
-       "time": "19:15",
-       "home": "New England Patriots",
-       "away": "Minnesota Vikings",
-       "note": "TNF, Prime Video · en juego al cierre (Vikings 7–3)"
-      },
       {
        "date": "2026-12-13",
        "time": "12:00",
@@ -7026,15 +7110,11 @@
       }
      ]
     },
-    "note": "El jueves arrancó la Semana 14 con un duelo cerrado en Foxborough: los Patriots ganaban 3–0 al medio tiempo y Jordan Mason puso arriba a los Vikings 7–3 en el tercer cuarto; el resultado final se cargará en la próxima actualización. Dallas descansa esta semana.",
+    "note": "Los Vikings ganaron 10–9 en Foxborough, su primer triunfo en la casa de los Patriots: Jordan Mason anotó el único touchdown y Jacob Thomas cerró el partido con una intercepción a Tommy DeVito en el último minuto. Minnesota queda 10–3 y New England 7–6. Dallas descansa esta semana y vuelve el domingo 20 ante los Rams.",
     "sources": [
      {
-      "name": "NBC Sports / PFT (medio tiempo)",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-patriots-lead-vikings-3-0-at-halftime"
-     },
-     {
-      "name": "Touchdown Wire vía Yahoo (TD de Mason)",
-      "url": "https://sports.yahoo.com/nfl/articles/watch-jordan-mason-scores-first-031903668.html"
+      "name": "DAZN (Vikings 10–9 Patriots)",
+      "url": "https://www.dazn.com/en-US/news/football/vikings-patriots-10-9-recap-tnf-nfl-week-14/1qsmhfxi1t52h1f25r1ialyjsk"
      },
      {
       "name": "Fox Sports (Steelers 13–10 Texans)",

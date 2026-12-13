@@ -23,10 +23,6 @@
  },
  "keyDates": [
   {
-   "date": "2026-12-12",
-   "label": "Liverpool vs Leeds, 9:00 h (Premier, J15)"
-  },
-  {
    "date": "2026-12-13",
    "label": "Cierra el Festival de Cine Latinoamericano de La Habana (concurso de animación)"
   },
@@ -97,6 +93,10 @@
   {
    "date": "2026-12-18",
    "label": "Estreno de «Coyote vs. Acme» en Paramount+"
+  },
+  {
+   "date": "2026-12-19",
+   "label": "Liverpool vs Tottenham, 11:30 h (Premier, J16)"
   },
   {
    "date": "2026-12-20",
@@ -274,6 +274,173 @@
   }
  ],
  "editions": [
+  {
+   "id": "2026-12-13",
+   "label": "Domingo 13 dic 2026",
+   "summary": "Día más tranquilo tras The Game Awards: CD Projekt detalló The Witcher 4 y prometió juegos hechos por personas, y Josef Fares confirmó secuela de It Takes Two. En IA, Anthropic abrió Claude Duet en más de 150 países y Midjourney estrenó V9. Liverpool no pasó del 0–0 ante el Leeds y el Barcelona goleó 0–6 al Málaga; hoy a las 20:06 h se define la final de la Liga MX en el Akron.",
+   "items": [
+    {
+     "topic": "gaming",
+     "date": "2026-12-12",
+     "tag": "CD Projekt",
+     "lead": true,
+     "title": "The Witcher 4 toma ideas de Cyberpunk 2077 y CD Projekt promete juegos «hechos por personas»",
+     "summary": "En entrevistas posteriores a The Game Awards, CD Projekt explicó que The Witcher 4 retoma de Cyberpunk 2077 la construcción de personaje y las cinemáticas interactivas, con formas distintas de jugar como Ciri. El estudio también aclaró que trabaja en herramientas de IA para el desarrollo, pero que todo lo que el jugador experimente seguirá siendo creado por personas.",
+     "sources": [
+      {
+       "name": "PC Gamer (Witcher 4 y Cyberpunk)",
+       "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways/"
+      },
+      {
+       "name": "PC Gamer (CD Projekt y la IA)",
+       "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-11",
+     "tag": "Anuncio",
+     "title": "Josef Fares anuncia la secuela de It Takes Two",
+     "summary": "Fiel a su estilo, Josef Fares subió al escenario de The Game Awards y confirmó que Hazelight prepara una secuela de It Takes Two, su cooperativo ganador del GOTY de 2021. No se dio fecha ni plataformas.",
+     "sources": [
+      {
+       "name": "PC Gamer",
+       "url": "https://www.pcgamer.com/games/puzzle/josef-fares-drops-a-couple-f-bombs-announces-it-takes-two-sequel/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-11",
+     "tag": "Steam",
+     "title": "Sea of Sorrow regresa a Hollow Knight: Silksong a lo más alto de Steam",
+     "summary": "La actualización Sea of Sorrow de Silksong superó los 250 mil jugadores simultáneos en Steam el día de su lanzamiento. Es una muestra de lo bien que funciona un contenido gratuito grande para reactivar un juego de un año.",
+     "sources": [
+      {
+       "name": "PC Gamer",
+       "url": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-12",
+     "tag": "Modding",
+     "lead": true,
+     "title": "CD Projekt Red agrega a modders a los créditos de Cyberpunk 2077",
+     "summary": "El estudio incluyó en los créditos del juego a miembros de la comunidad que aportaron bases, herramientas o documentación para modificar Cyberpunk 2077. Es un reconocimiento poco común que muestra cómo las herramientas de la comunidad se vuelven parte del ciclo de vida de un juego.",
+     "sources": [
+      {
+       "name": "PC Gamer",
+       "url": "https://www.pcgamer.com/games/rpg/cd-projekt-red-adds-modders-to-cyberpunk-2077-credits-who-contributed-to-foundations-tooling-or-documentation-of-modding-our-game/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-11",
+     "tag": "Blender",
+     "lead": true,
+     "title": "«Epic Yarn», corto de un veterano de Pixar hecho por completo en Blender, busca el Oscar",
+     "summary": "Andrew Gordon, animador de Pixar por muchos años, dirige este corto basado en el libro infantil «Sis Boom Baa»: un cordero tranquilo que pone límites a dos niños consentidos. Se produjo íntegramente en Blender con Riff Studios de Tailandia y ya calificó para los Oscar con una corrida en cines; buen ejemplo para clase de producción profesional con software libre.",
+     "sources": [
+      {
+       "name": "Cartoon Brew",
+       "url": "https://www.cartoonbrew.com/awards/epic-yarn-director-andrew-gordon-270463.html"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-11",
+     "tag": "Series",
+     "title": "Secret Level temporada 2 revela sus juegos, y esta vez incluye Halo",
+     "summary": "Amazon dio a conocer los videojuegos que inspirarán los episodios de la segunda temporada de la antología animada Secret Level. Entre ellos aparece Halo, una de las ausencias más comentadas de la primera temporada.",
+     "sources": [
+      {
+       "name": "PC Gamer",
+       "url": "https://www.pcgamer.com/movies-tv/the-games-featured-in-secret-level-season-2-have-been-announced-and-i-guess-this-time-microsoft-said-yes-when-they-asked-for-halo/"
+      }
+     ]
+    },
+    {
+     "topic": "ux",
+     "date": "2026-12-11",
+     "tag": "Agentes",
+     "lead": true,
+     "title": "Flora presenta Ivy, un agente creativo que coordina Photoshop y Figma",
+     "summary": "Ivy vive dentro del pizarrón digital de Flora y funciona como capa de coordinación: conecta con herramientas como Photoshop y Figma para mover el trabajo entre ellas. Apunta a equipos de diseño que hoy saltan entre varias apps para un mismo proyecto.",
+     "sources": [
+      {
+       "name": "Wired",
+       "url": "https://www.wired.com/story/flora-ai-ivy-agent/"
+      },
+      {
+       "name": "The Neuron (resumen del 11 dic)",
+       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-11-2026/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-11",
+     "tag": "Agentes",
+     "lead": true,
+     "title": "Anthropic lanza Claude Duet en más de 150 países, sin lista de espera",
+     "summary": "Claude Duet es un agente proactivo que funciona con Claude Opus 5.5, trae navegador en la nube y más de 15 mil integraciones con otras apps. Por ahora no está disponible en el Espacio Económico Europeo, Reino Unido ni Suiza.",
+     "sources": [
+      {
+       "name": "The Decoder",
+       "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-09",
+     "tag": "Imagen",
+     "title": "Midjourney V9: vista previa en vivo, modo de razonamiento y escalado a 4K",
+     "summary": "La nueva versión, ya predeterminada, muestra la imagen mientras escribes el prompt, acepta instrucciones hasta cuatro veces más largas que V8.2 y suma un modo Thinking. También incluye un escalador a 4,096 píxeles; V8.2 sigue disponible.",
+     "sources": [
+      {
+       "name": "The Defiant",
+       "url": "https://thedefiant.io/frontier/ai/midjourney-v9-adds-live-image-previews-and-4k-upscaling"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-11",
+     "tag": "Audio",
+     "title": "Google lanza Gemini Transcribe 1 y Transcribe Live 1",
+     "summary": "Son dos modelos de transcripción: uno en tiempo real y otro para grabaciones de hasta ocho horas, ambos con vocabulario personalizado de hasta mil términos. Google dice que son hasta 36% más baratos que sus antecesores; útiles para transcribir clases y entrevistas.",
+     "sources": [
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+      },
+      {
+       "name": "The Decoder",
+       "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-11",
+     "tag": "Derechos",
+     "title": "Corte de apelación británica: los pesos de un modelo de IA no son una copia ilegal",
+     "summary": "En el caso Getty Images contra Stability AI, el tribunal resolvió por unanimidad que los pesos del modelo no contienen copias del material de entrenamiento. Es un precedente favorable para las empresas de IA en el Reino Unido, aunque no las blinda en general.",
+     "sources": [
+      {
+       "name": "The Decoder",
+       "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/"
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-12",
    "label": "Sábado 12 dic 2026",
@@ -2625,141 +2792,10 @@
      ]
     }
    ]
-  },
-  {
-   "id": "2026-11-29",
-   "label": "Domingo 29 nov 2026",
-   "summary": "¡Rayados a semifinales! Eliminó al América con un 2–0 en el Estadio Banorte gracias a dos penales, y Toluca también avanzó tras empatar 2–2 en Guadalajara. Hoy Liverpool visita al Everton a las 6:00 h en el derbi de Merseyside. En el sábado europeo, el Alavés le ganó 2–1 al Real Madrid y el Brentford goleó 4–0 al Manchester United. En gaming, skate. abandona las temporadas y el Battle Pass; en IA, DeepMind mostró que los mejores modelos aún fallan cuando deben acertar varias veces seguidas. Fue un día tranquilo en desarrollo y en diseño UI/UX.",
-   "items": [
-    {
-     "topic": "gaming",
-     "date": "2026-11-28",
-     "tag": "Cambio",
-     "lead": true,
-     "title": "skate. se despide de las temporadas, el Battle Pass y la moneda Tix",
-     "summary": "EA y Full Circle anunciaron que la Temporada 5 termina el 1 de diciembre y que a partir de ahí skate. recibirá contenido de forma continua, sin temporadas ni pase de batalla. Los Tix que no se hayan gastado se cambiarán por objetos bloqueados y la ropa nueva se ganará con retos; la actualización 0.33.1 también agrega un modo S.K.A.T.E. y chat de proximidad.",
-     "sources": [
-      {
-       "name": "EA (notas de la actualización 0.33)",
-       "url": "https://www.ea.com/de/games/skate/skate/news/update-033-features"
-      },
-      {
-       "name": "Gaming Route",
-       "url": "https://gamingroute.com/gaming-news-today-november-28-2026/"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-11-28",
-     "tag": "Colaboración",
-     "title": "Marvel Rivals se une con ATEEZ para una canción ligada a Avengers: Doomsday",
-     "summary": "El grupo de K-pop ATEEZ tendrá una colaboración con Marvel Rivals en la que participan Seonghwa, Yunho y Yeosang. Su canción «Doomsday» sale el 4 de diciembre, dos semanas antes del estreno de Avengers: Doomsday, y no aparecía en el plan original de la Temporada 11.",
-     "sources": [
-      {
-       "name": "Insider Gaming",
-       "url": "https://insider-gaming.com/marvel-rivals-ateez-collab-season-11/"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-11-28",
-     "tag": "Gratis",
-     "title": "Strange Antiquities será el juego gratis de Epic del 3 de diciembre",
-     "summary": "La Epic Games Store confirmó que Strange Antiquities será su siguiente regalo semanal a partir del 3 de diciembre. Hasta entonces sigue disponible el regalo de esta semana.",
-     "sources": [
-      {
-       "name": "Gaming Route",
-       "url": "https://gamingroute.com/free-games-december-2026/"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-11-28",
-     "tag": "Premios",
-     "lead": true,
-     "title": "Estas son las 20 películas que pelean por el Oscar a mejores efectos visuales",
-     "summary": "Art of VFX reunió a las 20 cintas que siguen en la carrera por el Oscar de efectos visuales de la edición 99, entre superproducciones de Hollywood y producciones internacionales. La Academia dará a conocer la lista corta oficial el 15 de diciembre.",
-     "sources": [
-      {
-       "name": "Art of VFX",
-       "url": "https://www.artofvfx.com/2027-oscars-discover-the-top-20-best-visual-effects-contenders/"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-11-28",
-     "tag": "VFX",
-     "title": "Shirogumi explica cómo creó a King Ghidorah para Godzilla Minus Zero",
-     "summary": "Los artistas Tatsuji Nojima y Takayuki Ueki, del estudio japonés Shirogumi, detallan los efectos de la secuela de Godzilla Minus One. Hablan de cómo construyeron a King Ghidorah, la evolución del diseño de Godzilla, las batallas aéreas y la destrucción a gran escala.",
-     "sources": [
-      {
-       "name": "Art of VFX",
-       "url": "https://www.artofvfx.com/godzilla-minus-zero-tatsuji-nojima-takayuki-ueki-shirogumi/"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-11-28",
-     "tag": "Investigación",
-     "lead": true,
-     "title": "Google DeepMind muestra que los mejores modelos fallan cuando deben acertar varias veces seguidas",
-     "summary": "Con su prueba «Humanity's First Exam», DeepMind evaluó 18 modelos repitiendo cada tarea muchas veces. Los mejores resolvieron casi todos los tipos de tarea al menos una vez, pero fallaron al pedirles 16 respuestas correctas seguidas: un buen recordatorio para revisar lo que entrega la IA antes de usarlo en clase o en el trabajo.",
-     "sources": [
-      {
-       "name": "The Decoder",
-       "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-11-28",
-     "tag": "Modelo abierto",
-     "title": "Ant Group libera LingSante-3.1-flash, un modelo médico con licencia MIT",
-     "summary": "El equipo Afu de Ant Group publicó un modelo de 560 mil millones de parámetros que activa unos 25 mil millones por palabra y maneja un contexto de un millón de tokens. Se puede usar y modificar libremente bajo licencia MIT y encabeza a los modelos abiertos en la prueba médica InclusionMed.",
-     "sources": [
-      {
-       "name": "MarkTechPost",
-       "url": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-11-28",
-     "tag": "Filtración",
-     "title": "ChatGPT para Android podría llamar, mandar mensajes y leer tu pantalla",
-     "summary": "Un análisis del código de la app de ChatGPT para Android encontró funciones para hacer llamadas, leer y enviar mensajes de texto, controlar la música y ver lo que hay en pantalla. Es código que aún no se lanza, así que podría cambiar o no llegar nunca.",
-     "sources": [
-      {
-       "name": "Digital Trends",
-       "url": "https://www.digitaltrends.com/computing/chatgpt-on-android-is-apparently-learning-to-call-text-and-read-your-screen/"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-11-28",
-     "tag": "Modelo abierto",
-     "title": "InternLM libera Sage-Interaction, un modelo que escucha y habla al mismo tiempo",
-     "summary": "El equipo de InternLM, con apoyo del Shanghai AI Laboratory, publicó un modelo multimodal de 9 mil millones de parámetros basado en MiniCPM-o 4.5. Es «full-duplex»: puede escuchar mientras responde, como en una conversación real.",
-     "sources": [
-      {
-       "name": "Pandaily",
-       "url": "https://pandaily.com/internlm-sage-interaction-minicpm-o-45-full-duplex"
-      }
-     ]
-    }
-   ]
   }
  ],
  "sports": {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "intro": "Tabla general y resultados de cada liga. Los resultados se acumulan cada noche y las ligas siguen de una temporada a la siguiente (la Liga MX pasa del Apertura al Clausura). Las jornadas anteriores al 3 de noviembre no están cargadas.",
   "leagues": [
    {
@@ -3280,23 +3316,32 @@
      {
       "pos": 2,
       "team": "Manchester City",
-      "pj": 14,
+      "pj": 15,
       "g": 8,
-      "e": 3,
+      "e": 4,
       "p": 3,
-      "pts": 27
+      "pts": 28
      },
      {
       "pos": 3,
       "team": "Liverpool",
-      "pj": 14,
+      "pj": 15,
       "g": 7,
-      "e": 4,
+      "e": 5,
       "p": 3,
-      "pts": 25
+      "pts": 26
      },
      {
       "pos": 4,
+      "team": "Brentford",
+      "pj": 15,
+      "g": 6,
+      "e": 7,
+      "p": 2,
+      "pts": 25
+     },
+     {
+      "pos": 5,
       "team": "Brighton",
       "pj": 14,
       "g": 7,
@@ -3305,16 +3350,25 @@
       "pts": 24
      },
      {
-      "pos": 5,
+      "pos": 6,
       "team": "Leeds United",
-      "pj": 14,
+      "pj": 15,
       "g": 6,
-      "e": 5,
+      "e": 6,
       "p": 3,
+      "pts": 24
+     },
+     {
+      "pos": 7,
+      "team": "Chelsea",
+      "pj": 15,
+      "g": 7,
+      "e": 2,
+      "p": 6,
       "pts": 23
      },
      {
-      "pos": 6,
+      "pos": 8,
       "team": "Bournemouth",
       "pj": 14,
       "g": 6,
@@ -3323,25 +3377,16 @@
       "pts": 22
      },
      {
-      "pos": 7,
-      "team": "Brentford",
-      "pj": 14,
-      "g": 5,
-      "e": 7,
-      "p": 2,
-      "pts": 22
-     },
-     {
-      "pos": 8,
-      "team": "Chelsea",
-      "pj": 14,
-      "g": 7,
-      "e": 1,
-      "p": 6,
-      "pts": 22
-     },
-     {
       "pos": 9,
+      "team": "Newcastle United",
+      "pj": 15,
+      "g": 6,
+      "e": 4,
+      "p": 5,
+      "pts": 22
+     },
+     {
+      "pos": 10,
       "team": "Hull City",
       "pj": 14,
       "g": 5,
@@ -3350,22 +3395,13 @@
       "pts": 21
      },
      {
-      "pos": 10,
+      "pos": 11,
       "team": "Tottenham Hotspur",
       "pj": 14,
       "g": 5,
       "e": 5,
       "p": 4,
       "pts": 20
-     },
-     {
-      "pos": 11,
-      "team": "Newcastle United",
-      "pj": 14,
-      "g": 5,
-      "e": 4,
-      "p": 5,
-      "pts": 19
      },
      {
       "pos": 12,
@@ -3406,15 +3442,15 @@
      {
       "pos": 16,
       "team": "Fulham",
-      "pj": 14,
+      "pj": 15,
       "g": 2,
       "e": 7,
-      "p": 5,
+      "p": 6,
       "pts": 13
      },
      {
       "pos": 17,
-      "team": "Ipswich Town",
+      "team": "Sunderland",
       "pj": 14,
       "g": 3,
       "e": 3,
@@ -3423,11 +3459,11 @@
      },
      {
       "pos": 18,
-      "team": "Sunderland",
-      "pj": 14,
+      "team": "Ipswich Town",
+      "pj": 15,
       "g": 3,
       "e": 3,
-      "p": 8,
+      "p": 9,
       "pts": 12
      },
      {
@@ -3450,6 +3486,44 @@
      }
     ],
     "rounds": [
+     {
+      "label": "Jornada 15",
+      "dates": "12–14 dic",
+      "games": [
+       {
+        "date": "2026-12-12",
+        "home": "Fulham",
+        "hs": 0,
+        "away": "Brentford",
+        "as": 2,
+        "note": "Jaidon Anthony y Keane Lewis-Potter en los primeros 12 minutos"
+       },
+       {
+        "date": "2026-12-12",
+        "home": "Ipswich Town",
+        "hs": 0,
+        "away": "Newcastle United",
+        "as": 3,
+        "note": "Doblete de Fernández-Pardo (1' y ~7') y autogol de O'Shea"
+       },
+       {
+        "date": "2026-12-12",
+        "home": "Liverpool",
+        "hs": 0,
+        "away": "Leeds United",
+        "as": 0,
+        "note": "Sin Van Dijk (rodilla); Trafford le atajó a Wirtz y a Liverpool le negaron un penal al 39'"
+       },
+       {
+        "date": "2026-12-12",
+        "home": "Manchester City",
+        "hs": 3,
+        "away": "Chelsea",
+        "as": 3,
+        "note": "Colwill 20', Rogers 74', Palmer 78' (CHE); Haaland 52', Ndiaye 62', autogol de Colwill 84'"
+       }
+      ]
+     },
      {
       "label": "Jornada 14",
       "dates": "5–6 dic",
@@ -3858,32 +3932,8 @@
     ],
     "next": {
      "label": "Jornada 15",
-     "dates": "12–14 dic",
+     "dates": "13–14 dic",
      "games": [
-      {
-       "date": "2026-12-12",
-       "time": "9:00",
-       "home": "Fulham",
-       "away": "Brentford"
-      },
-      {
-       "date": "2026-12-12",
-       "time": "9:00",
-       "home": "Ipswich Town",
-       "away": "Newcastle United"
-      },
-      {
-       "date": "2026-12-12",
-       "time": "9:00",
-       "home": "Liverpool",
-       "away": "Leeds United"
-      },
-      {
-       "date": "2026-12-12",
-       "time": "11:30",
-       "home": "Manchester City",
-       "away": "Chelsea"
-      },
       {
        "date": "2026-12-13",
        "time": "8:00",
@@ -3924,6 +3974,18 @@
     },
     "sources": [
      {
+      "name": "AsiaOne / Reuters (resultados del sábado, J15)",
+      "url": "https://www.asiaone.com/sports/man-city-vs-chelsea-liverpool-vs-leeds-premier-league-results"
+     },
+     {
+      "name": "Dave Sport (goles y minutos, J15)",
+      "url": "https://dave.sport/news/premier-league-news-today-12-december-2026/"
+     },
+     {
+      "name": "Twenty Clubs (calendario J16)",
+      "url": "https://twentyclubs.com/matchweek/16"
+     },
+     {
       "name": "beIN Sports (Tottenham 1–1 Arsenal)",
       "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/all-goals-tottenham-vs-arsenal-premier-league-2026-12-06"
      },
@@ -3948,7 +4010,7 @@
       "url": ""
      }
     ],
-    "note": "El Arsenal no pasó del 1–1 en el derbi del norte de Londres (Kudus y Gabriel) y queda con 31 puntos, cuatro por encima del City. El Sunderland ganó 0–1 en Newcastle con penal de Trai Hume en el descuento del primer tiempo, y Everton y Fulham empataron 2–2. Liverpool sigue tercero con 25. Tabla calculada a partir de los resultados."
+    "note": "Sábado de la Jornada 15: Liverpool no pasó del 0–0 con el Leeds en Anfield y el City empató 3–3 con el Chelsea, que le remontó y le dejó ir el triunfo con un autogol de Colwill al 84'. El Brentford ganó 0–2 en Fulham y es cuarto, a un punto de Liverpool; el Newcastle goleó 0–3 en Ipswich. El Arsenal (31) recibe al Bournemouth el domingo. Tabla calculada a partir de los resultados."
    },
    {
     "id": "laliga",
@@ -3974,38 +4036,46 @@
      {
       "pos": 1,
       "team": "FC Barcelona",
-      "pj": 15,
-      "g": 14,
+      "pj": 17,
+      "g": 16,
       "e": 0,
       "p": 1,
-      "pts": 42
+      "gf": 68,
+      "gc": 18,
+      "pts": 48
      },
      {
       "pos": 2,
-      "team": "Atlético de Madrid",
-      "pj": 15,
-      "g": 11,
+      "team": "Real Madrid",
+      "pj": 16,
+      "g": 12,
       "e": 1,
       "p": 3,
-      "pts": 34
+      "gf": 39,
+      "gc": 14,
+      "pts": 37
      },
      {
       "pos": 3,
-      "team": "Real Madrid",
-      "pj": 15,
+      "team": "Atlético de Madrid",
+      "pj": 16,
       "g": 11,
       "e": 1,
-      "p": 3,
+      "p": 4,
+      "gf": 35,
+      "gc": 20,
       "pts": 34
      },
      {
       "pos": 4,
       "team": "Real Betis",
-      "pj": 15,
+      "pj": 16,
       "g": 9,
-      "e": 3,
+      "e": 4,
       "p": 3,
-      "pts": 30
+      "gf": 28,
+      "gc": 23,
+      "pts": 31
      },
      {
       "pos": 5,
@@ -4014,52 +4084,64 @@
       "g": 7,
       "e": 5,
       "p": 4,
+      "gf": 28,
+      "gc": 23,
       "pts": 26
      },
      {
       "pos": 6,
-      "team": "Real Sociedad",
-      "pj": 15,
+      "team": "Villarreal",
+      "pj": 16,
       "g": 7,
-      "e": 1,
-      "p": 7,
-      "pts": 22
+      "e": 3,
+      "p": 6,
+      "gf": 26,
+      "gc": 20,
+      "pts": 24
      },
      {
       "pos": 7,
-      "team": "Villarreal",
+      "team": "Athletic Club",
       "pj": 15,
       "g": 6,
-      "e": 3,
-      "p": 6,
-      "pts": 21
+      "e": 5,
+      "p": 4,
+      "gf": 25,
+      "gc": 16,
+      "pts": 23
      },
      {
       "pos": 8,
-      "team": "Racing Santander",
-      "pj": 15,
-      "g": 6,
-      "e": 2,
-      "p": 7,
-      "pts": 20
+      "team": "Real Sociedad",
+      "pj": 16,
+      "g": 7,
+      "e": 1,
+      "p": 8,
+      "gf": 26,
+      "gc": 34,
+      "pts": 22
      },
      {
       "pos": 9,
       "team": "Alavés",
-      "pj": 15,
+      "pj": 16,
       "g": 5,
-      "e": 5,
+      "e": 6,
       "p": 5,
-      "pts": 20
+      "gf": 25,
+      "gc": 24,
+      "pts": 21
      },
      {
       "pos": 10,
-      "team": "Athletic Club",
-      "pj": 14,
-      "g": 5,
-      "e": 5,
-      "p": 4,
-      "pts": 20
+      "team": "Racing Santander",
+      "pj": 16,
+      "g": 6,
+      "e": 3,
+      "p": 7,
+      "gf": 25,
+      "gc": 36,
+      "pts": 21
      },
      {
       "pos": 11,
@@ -4068,24 +4150,30 @@
       "g": 5,
       "e": 4,
       "p": 6,
+      "gf": 16,
+      "gc": 24,
       "pts": 19
      },
      {
       "pos": 12,
-      "team": "Rayo Vallecano",
-      "pj": 14,
-      "g": 5,
-      "e": 3,
-      "p": 6,
-      "pts": 18
-     },
-     {
-      "pos": 13,
       "team": "Deportivo La Coruña",
       "pj": 15,
       "g": 4,
       "e": 6,
       "p": 5,
+      "gf": 19,
+      "gc": 23,
+      "pts": 18
+     },
+     {
+      "pos": 13,
+      "team": "Rayo Vallecano",
+      "pj": 16,
+      "g": 5,
+      "e": 3,
+      "p": 8,
+      "gf": 18,
+      "gc": 30,
       "pts": 18
      },
      {
@@ -4095,6 +4183,8 @@
       "g": 4,
       "e": 5,
       "p": 6,
+      "gf": 16,
+      "gc": 16,
       "pts": 17
      },
      {
@@ -4104,6 +4194,8 @@
       "g": 4,
       "e": 4,
       "p": 7,
+      "gf": 13,
+      "gc": 21,
       "pts": 16
      },
      {
@@ -4113,25 +4205,31 @@
       "g": 2,
       "e": 7,
       "p": 6,
+      "gf": 13,
+      "gc": 18,
       "pts": 13
      },
      {
       "pos": 17,
+      "team": "Levante",
+      "pj": 16,
+      "g": 2,
+      "e": 7,
+      "p": 7,
+      "gf": 22,
+      "gc": 30,
+      "pts": 13
+     },
+     {
+      "pos": 18,
       "team": "Getafe",
       "pj": 15,
       "g": 3,
       "e": 4,
       "p": 8,
+      "gf": 8,
+      "gc": 24,
       "pts": 13
-     },
-     {
-      "pos": 18,
-      "team": "Levante",
-      "pj": 15,
-      "g": 2,
-      "e": 6,
-      "p": 7,
-      "pts": 12
      },
      {
       "pos": 19,
@@ -4140,15 +4238,19 @@
       "g": 2,
       "e": 6,
       "p": 8,
+      "gf": 17,
+      "gc": 26,
       "pts": 12
      },
      {
       "pos": 20,
       "team": "Málaga",
-      "pj": 15,
+      "pj": 16,
       "g": 0,
       "e": 5,
-      "p": 10,
+      "p": 11,
+      "gf": 13,
+      "gc": 40,
       "pts": 5
      }
     ],
@@ -4164,6 +4266,38 @@
         "away": "Sevilla",
         "as": 0,
         "note": "debut de Pepe Contreras como técnico interino del Elche"
+       },
+       {
+        "date": "2026-12-12",
+        "home": "Levante",
+        "hs": 3,
+        "away": "Alavés",
+        "as": 3,
+        "note": "Triplete de Ratkov (5', 18', 51'); Martínez 56', 65' (pen) y 90+12' (pen)"
+       },
+       {
+        "date": "2026-12-12",
+        "home": "Villarreal",
+        "hs": 2,
+        "away": "Rayo Vallecano",
+        "as": 0,
+        "note": "Pépé 18', Gueye 90+1'; Pedro Díaz (RAY) expulsado al final"
+       },
+       {
+        "date": "2026-12-12",
+        "home": "Málaga",
+        "hs": 0,
+        "away": "FC Barcelona",
+        "as": 6,
+        "note": "Fermín 15' y 33', Raphinha 45+4' (pen), Gabriel Jesus 77' y 80', Adeyemi 85'"
+       },
+       {
+        "date": "2026-12-12",
+        "home": "Real Betis",
+        "hs": 1,
+        "away": "Racing Santander",
+        "as": 1,
+        "note": "Zabiri 30' (RAC); Isco 66'"
        }
       ]
      },
@@ -4489,32 +4623,8 @@
     ],
     "next": {
      "label": "Jornada 16",
-     "dates": "12–14 dic",
+     "dates": "13–14 dic",
      "games": [
-      {
-       "date": "2026-12-12",
-       "time": "7:00",
-       "home": "Levante",
-       "away": "Alavés"
-      },
-      {
-       "date": "2026-12-12",
-       "time": "9:15",
-       "home": "Villarreal",
-       "away": "Rayo Vallecano"
-      },
-      {
-       "date": "2026-12-12",
-       "time": "11:30",
-       "home": "Málaga",
-       "away": "FC Barcelona"
-      },
-      {
-       "date": "2026-12-12",
-       "time": "14:00",
-       "home": "Real Betis",
-       "away": "Racing Santander"
-      },
       {
        "date": "2026-12-13",
        "time": "7:00",
@@ -4536,6 +4646,18 @@
      ]
     },
     "sources": [
+     {
+      "name": "Unitel / AFP (resultados y clasificación)",
+      "url": "https://unitel.bo/noticias/agencias/resultados-y-clasificacion-de-laliga-espanola-FL25482575"
+     },
+     {
+      "name": "La Grada (crónicas del sábado, J16)",
+      "url": "https://lagrada.org/laliga-26-27-jornada-16-resultados-clasificacion-cronica-resumen-partidos-espanyol-celta-sabado/"
+     },
+     {
+      "name": "Claro Sports (Málaga 0–6 Barcelona)",
+      "url": "https://www.clarosports.com/futbol/laliga/malaga-vs-barcelona-en-vivo-laliga-2026-resultado-y-goles-de-la-jornada-16/"
+     },
      {
       "name": "Flashscore (Elche 0–0 Sevilla)",
       "url": "https://www.flashscore.cl/noticias/futbol-laliga-elche-sevilla-cronica-jornada-16/pKEHxQHc/"
@@ -4573,7 +4695,7 @@
       "url": ""
      }
     ],
-    "note": "La Jornada 16 arrancó con un 0–0 entre Elche y Sevilla, en el debut de Pepe Contreras como interino del Elche tras la salida de Martín Anselmi. El Sevilla suma 26 puntos y el Elche sigue en zona de descenso. El Barcelona (42) visita al Málaga el sábado."
+    "note": "El Barcelona goleó 0–6 en Málaga con dobletes de Fermín y Gabriel Jesus, llega a 48 puntos y saca 11 al Real Madrid, que recibe al Osasuna el domingo. Levante y Alavés empataron 3–3 con dos penales de Martínez para el visitante, el último al 90+12'; el Villarreal le ganó 2–0 al Rayo y Betis y Racing empataron 1–1. Tabla de la agencia AFP."
    },
    {
     "id": "seriea",
@@ -4635,11 +4757,11 @@
      {
       "pos": 5,
       "team": "Como",
-      "pj": 14,
-      "g": 9,
+      "pj": 15,
+      "g": 10,
       "e": 2,
       "p": 3,
-      "pts": 29
+      "pts": 32
      },
      {
       "pos": 6,
@@ -4662,10 +4784,10 @@
      {
       "pos": 8,
       "team": "Bologna",
-      "pj": 14,
+      "pj": 15,
       "g": 6,
       "e": 4,
-      "p": 4,
+      "p": 5,
       "pts": 22
      },
      {
@@ -4698,11 +4820,11 @@
      {
       "pos": 12,
       "team": "Cagliari",
-      "pj": 14,
+      "pj": 15,
       "g": 5,
-      "e": 1,
+      "e": 2,
       "p": 8,
-      "pts": 16
+      "pts": 17
      },
      {
       "pos": 13,
@@ -4725,10 +4847,10 @@
      {
       "pos": 15,
       "team": "Lecce",
-      "pj": 14,
+      "pj": 15,
       "g": 4,
       "e": 1,
-      "p": 9,
+      "p": 10,
       "pts": 13
      },
      {
@@ -4742,30 +4864,30 @@
      },
      {
       "pos": 17,
-      "team": "Venezia",
-      "pj": 14,
+      "team": "Sassuolo",
+      "pj": 15,
       "g": 3,
-      "e": 1,
-      "p": 10,
-      "pts": 10
+      "e": 3,
+      "p": 9,
+      "pts": 12
      },
      {
       "pos": 18,
+      "team": "Venezia",
+      "pj": 15,
+      "g": 3,
+      "e": 2,
+      "p": 10,
+      "pts": 11
+     },
+     {
+      "pos": 19,
       "team": "Udinese",
       "pj": 15,
       "g": 2,
       "e": 4,
       "p": 9,
       "pts": 10
-     },
-     {
-      "pos": 19,
-      "team": "Sassuolo",
-      "pj": 14,
-      "g": 2,
-      "e": 3,
-      "p": 9,
-      "pts": 9
      },
      {
       "pos": 20,
@@ -4789,6 +4911,29 @@
         "away": "Frosinone",
         "as": 2,
         "note": "Ghedjemis 4' y Schmid 11' (FRO); Abankwah 33' y Zaniolo 76'"
+       },
+       {
+        "date": "2026-12-12",
+        "home": "Cagliari",
+        "hs": 0,
+        "away": "Venezia",
+        "as": 0
+       },
+       {
+        "date": "2026-12-12",
+        "home": "Lecce",
+        "hs": 0,
+        "away": "Sassuolo",
+        "as": 1,
+        "note": "Thorstvedt 34'; a Laurienté le anularon un gol por fuera de lugar"
+       },
+       {
+        "date": "2026-12-12",
+        "home": "Como",
+        "hs": 2,
+        "away": "Bologna",
+        "as": 1,
+        "note": "Ferguson (BOL) tras la media hora; Ramón 70' y Valle 76'"
        }
       ]
      },
@@ -5116,26 +5261,8 @@
     ],
     "next": {
      "label": "Jornada 15",
-     "dates": "12–14 dic",
+     "dates": "13–14 dic",
      "games": [
-      {
-       "date": "2026-12-12",
-       "time": "8:00",
-       "home": "Cagliari",
-       "away": "Venezia"
-      },
-      {
-       "date": "2026-12-12",
-       "time": "11:00",
-       "home": "Lecce",
-       "away": "Sassuolo"
-      },
-      {
-       "date": "2026-12-12",
-       "time": "13:45",
-       "home": "Como",
-       "away": "Bologna"
-      },
       {
        "date": "2026-12-13",
        "time": "5:30",
@@ -5177,6 +5304,14 @@
     },
     "sources": [
      {
+      "name": "RTL 102.5 (resultados del sábado, J15)",
+      "url": "https://www.rtl.it/notizie/sport/calcio/serie-a-cagliari-venezia-0-0-lecce-sassuolo-0-1-como-bologna-2-1"
+     },
+     {
+      "name": "Sky TG24 (Cagliari 0–0 Venezia)",
+      "url": "https://tg24.sky.it/sport/2026/12/12/serie-a-partite-oggi-risultati-gol-highlights-video"
+     },
+     {
       "name": "ANSA (Udinese 2–2 Frosinone)",
       "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/11/serie-a-udinese-frosinone-2-2-diretta-e-foto_3727f9f6-7555-4b89-93ec-d011ef56fa69.html"
      },
@@ -5217,7 +5352,7 @@
       "url": ""
      }
     ],
-    "note": "La Jornada 15 abrió con un 2–2 en Udine: el Frosinone ganaba 0–2 a los 11 minutos, pero Abankwah y Zaniolo rescataron el empate. El Frosinone llega a 25 puntos y el Udinese sigue en la zona baja. El sábado 13 hay derbi de Roma y Napoli–Milan."
+    "note": "El Como remontó 2–1 al Bologna con goles de Ramón y Valle y se acerca al grupo de arriba con 32 puntos. El Sassuolo ganó 0–1 en Lecce y salió de la zona de descenso; Cagliari y Venezia empataron 0–0. El domingo 13 hay derbi de Roma (Lazio–Roma, 5:30 h) y Napoli–Milan. Tabla calculada a partir de los resultados."
    },
    {
     "id": "champions",
@@ -7183,7 +7318,7 @@
      "champions"
     ],
     "color": "oklch(65% 0.19 25)",
-    "note": "Segunda derrota seguida: le ganaba 1–0 al Porto en Anfield con gol de Wirtz (pase de Barcola), pero Pepe empató al 80' y Borja Sainz lo volteó al 89'. En la Champions se queda con 12 puntos y baja al lugar 7, todavía dentro del top 8, pero por un punto; le quedan Inter (19 ene, visita) y Lens (27 ene, en casa). El sábado 12 (9:00 h) recibe al Leeds en la Premier, donde es tercero, a seis del Arsenal."
+    "note": "Empató 0–0 con el Leeds en Anfield sin Virgil van Dijk, lesionado de la rodilla; James Trafford le atajó a Wirtz y al alemán le negaron un penal al 39'. Corta la racha de dos derrotas, pero es su cuarto partido de liga en casa sin anotar: sigue tercero con 26 puntos, cinco detrás del Arsenal y uno arriba del Brentford. Recibe al Tottenham el sábado 19 a las 11:30 h."
    },
    {
     "team": "Dallas Cowboys",

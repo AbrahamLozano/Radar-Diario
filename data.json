@@ -23,22 +23,6 @@
  },
  "keyDates": [
   {
-   "date": "2026-12-14",
-   "label": "Nuevo episodio de «Tacubaya» en el YouTube de Cartoon Network Latinoamérica"
-  },
-  {
-   "date": "2026-12-14",
-   "label": "Sale Silver Palace (Android, iOS, PC y PS5)"
-  },
-  {
-   "date": "2026-12-14",
-   "label": "Termina la beta abierta de Monster Hunter Wilds: Ascendance"
-  },
-  {
-   "date": "2026-12-14",
-   "label": "Steelers en Jaguars, 19:15 h (Monday Night Football)"
-  },
-  {
    "date": "2026-12-15",
    "label": "Academia: listas preliminares (shortlists) del Oscar"
   },
@@ -73,6 +57,10 @@
   {
    "date": "2026-12-17",
    "label": "49ers en Chargers, 19:15 h (Thursday Night Football, Semana 15)"
+  },
+  {
+   "date": "2026-12-17",
+   "label": "Sale PaperPop, app web de animación a mano de Aaron Blaise"
   },
   {
    "date": "2026-12-18",
@@ -286,6 +274,159 @@
   }
  ],
  "editions": [
+  {
+   "id": "2026-12-15",
+   "label": "Martes 15 dic 2026",
+   "summary": "Cruz Azul es bicampeón de la Liga MX: perdió 2–1 en tiempo extra en el Akron, pero le ganó 5–4 a Chivas en penales tras el 3–3 global. Los Bills remontaron 17 puntos para ganar 40–37 en Green Bay, el Hull le pegó 2–0 al Tottenham (próximo rival de Liverpool) y el Monza sorprendió a la Juventus. En noticias, Epic dejó de cobrar licencias de Unreal para render y cine, AMC prepara un anime de The Walking Dead y Corea del Sur estrena su IA gratuita para todos. Día sin novedades en diseño UI/UX.",
+   "items": [
+    {
+     "topic": "gaming",
+     "date": "2026-12-14",
+     "tag": "Seguridad",
+     "lead": true,
+     "title": "Filtración en EVE Online expone datos de cuentas de jugadores",
+     "summary": "Fenris Creations, el estudio de EVE Online, confirmó que un tercero obtuvo una credencial interna de su servicio de inicio de sesión y la usó para extraer datos de cuentas el 5 de diciembre. Se expusieron correos, usuarios y nombres de personajes, y en algunas cuentas creadas antes de 2019 también nombres completos y fechas de nacimiento. No hubo contraseñas ni datos de pago comprometidos.",
+     "sources": [
+      {
+       "name": "This Week in Videogames",
+       "url": "https://thisweekinvideogames.com/news/eve-online-player-identities-compromised-in-data-breach/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-14",
+     "tag": "Xbox",
+     "title": "Xbox admite suspensiones por error tras un logro de GTA VI",
+     "summary": "Microsoft reconoció que varios usuarios recibieron suspensiones de dos días de forma equivocada después de desbloquear y compartir automáticamente un logro del capítulo 2 de GTA VI. La compañía dijo que las sanciones no correspondían.",
+     "sources": [
+      {
+       "name": "This Week in Videogames",
+       "url": "https://thisweekinvideogames.com/news/xbox-confirms-users-were-incorrectly-suspended-for-unlocking-gta-vi-achievement/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-14",
+     "tag": "PS Plus",
+     "title": "Astro Bot y Mass Effect Legendary encabezan PS Plus Extra de diciembre",
+     "summary": "Desde el 15 de diciembre llegan al catálogo de Extra Astro Bot, Dynasty Warriors: Origins y Mass Effect Legendary Edition; LEGO Party!, Marvel Cosmic Invasion y Tales of the Shire entran el 22 en algunas regiones. Premium suma Ratchet & Clank de PS2 y Tetris Forever.",
+     "sources": [
+      {
+       "name": "PlayStation LifeStyle",
+       "url": "https://www.playstationlifestyle.net/2026/12/14/ps-plus-extra-premium-december-2026-games-out-now"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-14",
+     "tag": "Unreal",
+     "lead": true,
+     "title": "Unreal Engine 5.9: renders, cine y series ya no pagan licencia por puesto",
+     "summary": "Con el nuevo EULA, vigente desde el 10 de diciembre, Epic dejó de cobrar asientos para películas, series, tráilers, cortos e imágenes fijas hechas en Unreal, sin importar el tamaño de la empresa, y subió a 10 millones de dólares el umbral de ingresos para uso gratuito. Quienes compraron o renovaron una suscripción desde el 10 de noviembre reciben reembolso completo; además, ya se pueden publicar forks del código del motor bajo ciertas condiciones.",
+     "sources": [
+      {
+       "name": "RenderU",
+       "url": "https://renderu.com/en/news/post/29079"
+      },
+      {
+       "name": "Epic Games (cambios al EULA)",
+       "url": "https://www.unrealengine.com/news/whats-changing-in-the-unreal-engine-eula-with-5-9"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-12",
+     "tag": "Houdini",
+     "title": "ZibraGDS 1.0 conecta Houdini con Unreal sin paso de exportación",
+     "summary": "Zibra AI lanzó la primera versión LTS de su plugin que comprime geometría animada (líquidos, destrucción, tela) y la descomprime en la GPU al renderizar. Ahora trabaja directo desde nodos de Houdini y es hasta cinco veces más rápido al comprimir que la 0.7. Solo Windows; la licencia personal cuesta 49 dólares al año.",
+     "sources": [
+      {
+       "name": "RenderU",
+       "url": "https://renderu.com/en/news/post/29070"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-14",
+     "tag": "Anime",
+     "lead": true,
+     "title": "AMC encarga dos temporadas de un anime de The Walking Dead hecho en Japón",
+     "summary": "El presidente de AMC Studios, Dan McDermott, contó que la serie se producirá en Japón, ocurrirá en Tokio durante la pandemia zombi y apunta a un público más joven. Aún no hay título ni estudio de animación anunciados.",
+     "sources": [
+      {
+       "name": "Animation Magazine",
+       "url": "https://www.animationmagazine.net/2026/12/the-walking-dead-anime-offshoot-underway/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-14",
+     "tag": "Herramientas",
+     "title": "Aaron Blaise lanza PaperPop, animación tradicional cuadro por cuadro en el navegador",
+     "summary": "El animador de Disney y su escuela Creature Art Teacher estrenan el 17 de diciembre una app web para animar a mano, con papel cebolla, pruebas de lápiz y stop motion, sin IA generativa. Tiene versión gratuita sin límite de tiempo y una Pro de pago único de 25 dólares que exporta en 4K; útil para clase porque corre en computadora, tableta o celular.",
+     "sources": [
+      {
+       "name": "Animation Magazine",
+       "url": "https://www.animationmagazine.net/2026/12/aaron-blaise-brings-hand-drawn-animation-to-browsers-with-paperpop-app/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-14",
+     "tag": "Series",
+     "title": "Pac-Man estrena serie de animación con fieltro en YouTube",
+     "summary": "Bandai Namco prepara «Pac-Man: Fluffy Friends», cortos animados con muñecos de fieltro donde Pac-Man y los fantasmas atienden una estética. Llegará en enero de 2027 al canal oficial japonés de Pac-Man, con cameos de Mr. Driller, Mappy y Xevious.",
+     "sources": [
+      {
+       "name": "Animation Magazine",
+       "url": "https://www.animationmagazine.net/2026/12/pac-man-gets-a-fluffy-felt-makeover-for-new-youtube-toon/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-14",
+     "tag": "Políticas",
+     "lead": true,
+     "title": "Corea del Sur estrena un servicio de IA gratuito para toda la población",
+     "summary": "El programa «IA para todos» arranca el 15 de diciembre a través de SK Telecom, KT y Kakao, con modelos coreanos como Kanana y EXAONE, y se usa desde mensajería o SMS para trámites como impuestos o constancias. El gobierno asegura que rinde cerca del 90% de los servicios de pago extranjeros.",
+     "sources": [
+      {
+       "name": "Inside (Taiwán)",
+       "url": "https://www.inside.com.tw/article/43064-south-korea-free-public-ai-service-december-15-skt-kt-kakao"
+      },
+      {
+       "name": "AI Weekly (resumen del 14 dic)",
+       "url": "https://aiweekly.co/es/ai-news-today/edition/2026-12-14"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-13",
+     "tag": "Anthropic",
+     "title": "Amodei, en 60 Minutes: Anthropic no tiene un modelo demasiado peligroso para lanzarlo",
+     "summary": "En la entrevista transmitida el domingo, el director de Anthropic dijo que ninguno de sus modelos actuales se considera demasiado riesgoso para publicarse. Fue una de las conversaciones del fin de semana sobre cómo regular la carrera de la IA.",
+     "sources": [
+      {
+       "name": "AI Weekly (resumen del 14 dic)",
+       "url": "https://aiweekly.co/es/ai-news-today/edition/2026-12-14"
+      },
+      {
+       "name": "The Neuron",
+       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026/"
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-14",
    "label": "Lunes 14 dic 2026",
@@ -2566,209 +2707,10 @@
      ]
     }
    ]
-  },
-  {
-   "id": "2026-12-01",
-   "label": "Martes 1 dic 2026",
-   "summary": "Ya hay horarios: Rayados recibe a Chivas el jueves 3 a las 21:00 h en el BBVA en la ida de semifinales, pero llega sin Orbelín, el Toro Guzmán, Andrada, Cuypers ni Aguirre; Cruz Azul empató 2–2 con León y enfrentará a Toluca. En gaming, Valve canceló el Steam Next Fest de febrero por la avalancha de juegos y el disco de GTA VI llegó al n.º 1 del Billboard 200. En animación, Cartoon Network estrenó el piloto de «Tacubaya», ambientado en el Metro de la CDMX; en IA, Amazon presentó su propia suite de oficina con agentes en re:Invent y Anthropic retrasó su próximo modelo.",
-   "items": [
-    {
-     "topic": "gaming",
-     "date": "2026-11-30",
-     "tag": "Steam",
-     "lead": true,
-     "title": "Valve cancela el Steam Next Fest de febrero de 2027 por la avalancha de juegos",
-     "summary": "Valve suspendió la edición de febrero (22 de febrero al 1 de marzo) del festival de demos porque el aumento de lanzamientos y de nuevos socios en Steam saturó su fila de revisión, al grado de retrasar estrenos. No habrá fecha de reemplazo: la empresa contratará más personal y alista cambios, como recomendaciones personalizadas desde el primer día y algo de azar para dar visibilidad a juegos nuevos, con la meta de tenerlos listos para el Next Fest de junio. Según GameDiscoverCo, en noviembre llegaron a Steam 2.7 veces más juegos que hace un año, en parte por títulos hechos con IA.",
-     "sources": [
-      {
-       "name": "Kotaku",
-       "url": "https://kotaku.com/valve-is-so-overwhelmed-right-now-its-canceling-the-february-2027-steam-next-fest-2001001983"
-      },
-      {
-       "name": "Steamworks (aviso oficial)",
-       "url": "https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/feb_2027"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-11-30",
-     "tag": "GTA VI",
-     "title": "El disco de GTA VI es la primera banda sonora de videojuego en llegar al número 1 del Billboard 200",
-     "summary": "«Grand Theft Auto VI: The Album» debutó en el primer lugar de la lista de álbumes de Estados Unidos con 165,000 unidades equivalentes en su primera semana, de las cuales 57,000 fueron vinilos repartidos en 11 variantes. Es la mejor semana registrada para una banda sonora de videojuego en ventas, unidades y streams (casi 81 millones de reproducciones). El álbum reúne a artistas como Lana Del Rey, Dua Lipa, Travis Scott y SZA.",
-     "sources": [
-      {
-       "name": "Music Business Worldwide",
-       "url": "https://www.musicbusinessworldwide.com/gta-vi-album-becomes-the-first-video-game-soundtrack-to-top-the-billboard-200-with-57000-vinyl-sales-in-week-one/"
-      },
-      {
-       "name": "GamesRadar+",
-       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-soundtrack-becomes-first-video-game-album-to-ever-top-billboard-200-adding-to-rockstars-growing-record-collection/"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-11-30",
-     "tag": "Arc Raiders",
-     "title": "Arc Raiders tendrá modo sin combate entre jugadores de forma permanente desde el 8 de diciembre",
-     "summary": "Embark Studios anunció Ceasefire, una condición de mapa que estará activa en al menos un escenario de forma rotativa y elimina el PvP para quienes solo quieren enfrentar a las máquinas. El botín será algo mejor que en la prueba de octubre, aunque menor que en las zonas normales, y los enemigos ARC serán más resistentes. El estudio dijo que ajustará el modo según la respuesta de los jugadores.",
-     "sources": [
-      {
-       "name": "Shacknews",
-       "url": "https://www.shacknews.com/article/151511/arc-raiders-ceasefire-pve-release-date"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-11-30",
-     "tag": "Blender",
-     "lead": true,
-     "title": "Un add-on gratuito lleva los MetaHuman de Epic a Blender con rig facial en vivo",
-     "summary": "«MetaHuman for Blender» es un proyecto independiente y de código abierto (GPL) que arma cabeza, cuerpo, texturas, LOD y rig a partir de personajes exportados desde Unreal Engine 5.6 o superior. Incluye el tablero facial de MetaHuman para animar en vivo, editores de expresiones y de poses correctivas, exportación de pelo como groom y envío de vuelta a Unreal. Funciona desde Blender 4.2 y no está afiliado a Epic ni a la Blender Foundation; los MetaHuman siguen bajo la licencia de Epic.",
-     "sources": [
-      {
-       "name": "BlenderNation",
-       "url": "https://www.blendernation.com/2026/11/30/metahuman-for-blender-a-free-add-on-with-a-live-metahuman-face-and-body-rig/"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-11-30",
-     "tag": "Godot",
-     "title": "Así funciona la nieve que se deforma con cada paso en Frost Kin, hecho en Godot",
-     "summary": "El desarrollador solitario de Studio Flugmaschine explicó cómo resolvió la nieve en terrenos enormes con Godot 4.3: en lugar de deformar un terreno de muchos polígonos, coloca una malla densa solo alrededor del jugador y guarda las huellas en una textura que se rellena con el tiempo y más rápido durante tormentas. El artículo detalla trucos de rendimiento, como repartir el trabajo entre cuadros y limitar los pasos de física.",
-     "sources": [
-      {
-       "name": "80 Level",
-       "url": "https://80.lv/articles/creating-snow-deformation-system-for-large-terrains-in-godot"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-11-30",
-     "tag": "Cartoon Network",
-     "lead": true,
-     "mx": true,
-     "title": "Tacubaya, el corto de Cartoon Network ambientado en el Metro de la CDMX, ya está en YouTube",
-     "summary": "Cartoon Network Latinoamérica publicó el piloto de «Tacubaya», creado por la mexicana Karen Acosta, sobre una nieta y su abuela que custodian el paso de seres mágicos entre líneas del Metro. El proyecto ganó el concurso Pitch Me The Future de Pixelatl en 2024, que financió el piloto, y el canal ya programó un nuevo episodio para el 14 de diciembre.",
-     "sources": [
-      {
-       "name": "TierraGamer",
-       "url": "https://tierragamer.com/noticias/geek/cartoon-network-le-rinde-un-tributo-al-metro-de-la-ciudad-de-mexico-con-una-grata-animacion"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-11-30",
-     "tag": "México",
-     "mx": true,
-     "title": "2026, año récord para la animación mexicana con siete películas en cines",
-     "summary": "Excélsior hace el recuento de un año inédito: siete largometrajes animados mexicanos llegaron a salas, encabezados por «La venganza del charro negro», que recaudó 285.4 millones de pesos. La lista incluye «BEM, un lémur en fuga», «Un reino para todos nosotros», «Mi amigo el Sol», «Gungo y los juegos cavernícolas» y la coproducción «La marca del jaguar».",
-     "sources": [
-      {
-       "name": "Excélsior",
-       "url": "https://www.excelsior.com.mx/espectaculos/top-7-ano-historico-para-animaicon-mexicana"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-11-30",
-     "tag": "Estrenos 2027",
-     "title": "Las 27 películas animadas a seguir en 2027, según Animation Magazine",
-     "summary": "La revista armó su lista de estrenos para el próximo año, que arranca con «Ice Age: Boiling Point» el 5 de febrero y «CoComelon: The Movie» el 19 de febrero. A mitad de año destacan «Spider-Man: Beyond the Spider-Verse» (18 de junio) y «Shrek 5» (30 de junio), seguidas de «The Bluey Movie» y una nueva película de Los Simpson en septiembre.",
-     "sources": [
-      {
-       "name": "Animation Magazine",
-       "url": "https://www.animationmagazine.net/2026/11/coming-attractions-27-animated-movies-to-track-in-27/"
-      }
-     ]
-    },
-    {
-     "topic": "ux",
-     "date": "2026-11-30",
-     "tag": "Figma Weave",
-     "lead": true,
-     "title": "Figma Weave retira ChatGPT Image 1.5 antes de que OpenAI lo apague",
-     "summary": "Figma Weave, el lienzo de flujos de IA de Figma, dejó de ofrecer el modelo ChatGPT Image 1.5 porque OpenAI lo retira el 1 de diciembre. Como reemplazo sugiere GPT Image 2.6, disponible solo en planes de pago, así que conviene revisar los flujos y plantillas que dependían del modelo anterior. Días antes, Weave también abrió su catálogo de herramientas para consultarlo sin iniciar sesión.",
-     "sources": [
-      {
-       "name": "Figma Weave (registro de cambios)",
-       "url": "https://weave.figma.com/change-log"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-11-30",
-     "tag": "AWS",
-     "lead": true,
-     "title": "Amazon lanza Quick Docs, Sheets y Slides, su propia suite de oficina con agentes de IA",
-     "summary": "En el arranque de re:Invent, AWS presentó tres apps para su espacio de trabajo Quick: documentos, hojas de cálculo y presentaciones pensadas desde el inicio para trabajar con agentes. Los agentes pueden editar, comentar y proponer cambios con control de versiones, y cada uno tiene su propio cursor visible en el archivo. Quick Docs entra en vista previa en diciembre y Sheets y Slides en enero de 2027; Quick cuesta desde 20 dólares por usuario al mes.",
-     "sources": [
-      {
-       "name": "TechCrunch",
-       "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
-      },
-      {
-       "name": "Fox News (blog en vivo de IA)",
-       "url": "https://foxnews.com/live-news/ai-news-amazon-nvidida-microsoft-google-11-30-26"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-11-30",
-     "tag": "Anthropic",
-     "title": "Anthropic retrasa su próximo modelo y Amodei pide leyes para frenar la carrera de la IA",
-     "summary": "Dario Amodei anunció en un ensayo que Anthropic pospone al menos seis semanas, hasta enero, el preentrenamiento de su siguiente modelo para reforzar la seguridad y el trabajo de alineación, y que movió a más de 100 ingenieros a esas áreas. También propuso que la ley obligue a esperar entre 60 y 90 días antes de usar un modelo de frontera para crear uno más capaz; la empresa aplicará por su cuenta una pausa de dos semanas. Críticos señalan contradicciones con el historial de cabildeo de la compañía.",
-     "sources": [
-      {
-       "name": "TechCrunch",
-       "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-11-30",
-     "tag": "Mistral",
-     "title": "Mistral abre en vista previa sus agentes administrados y un SDK para crearlos",
-     "summary": "Mistral habilitó en vista previa pública Managed Agents y su Agents SDK para Python, pensados para agentes que trabajan durante horas, guardan el historial de cada sesión y se recuperan si algo falla. Se pueden ejecutar en la propia computadora, en servidores propios o en la nube de Mistral. Ojo: por defecto las herramientas se ejecutan sin pedir aprobación, así que hay que configurar permisos.",
-     "sources": [
-      {
-       "name": "AI Weekly",
-       "url": "https://aiweekly.co/alerts/mistral-opens-managed-agents-and-agents-sdk-to-public-preview"
-      },
-      {
-       "name": "Mistral (documentación)",
-       "url": "https://docs.mistral.ai/studio/agents"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-11-30",
-     "tag": "OpenAI",
-     "title": "OpenAI apaga Agent Builder, su plataforma de evaluaciones y la API de prompts",
-     "summary": "Este 30 de noviembre dejaron de funcionar Agent Builder, el panel y la API de Evals y la API de prompts reutilizables de OpenAI, tal como se había anunciado. Quien tenía agentes ahí debe pasarse al Agents SDK o a los agentes de ChatGPT Workspace, y las integraciones de ChatKit que apuntaban a flujos de Agent Builder también se rompen.",
-     "sources": [
-      {
-       "name": "Comunidad de desarrolladores de OpenAI",
-       "url": "https://community.openai.com/t/nov-30-shutdown-checklist-agent-builder-evals-prompt-objects-evals-go-read-only-oct-31/1411075"
-      }
-     ]
-    }
-   ]
   }
  ],
  "sports": {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "intro": "Tabla general y resultados de cada liga. Los resultados se acumulan cada noche y las ligas siguen de una temporada a la siguiente (la Liga MX pasa del Apertura al Clausura). Las jornadas anteriores al 3 de noviembre no están cargadas.",
   "leagues": [
    {
@@ -2776,7 +2718,7 @@
     "sport": "soccer",
     "name": "Liga MX",
     "season": "Apertura 2026",
-    "phase": "Liguilla · Final",
+    "phase": "Temporada terminada · inicia el 8 de enero (Clausura 2027)",
     "zones": [
      {
       "from": 1,
@@ -2785,7 +2727,7 @@
       "label": "Liguilla (cuartos de final)"
      }
     ],
-    "note": "La vuelta de la final seguía en juego al cierre de esta edición: José Castillo puso el 1–0 para Chivas al 50' y empató el global 2–2. Si termina igualado hay tiempos extra y penales. El resultado definitivo se carga en la siguiente edición. El Clausura 2027 arranca el viernes 8 de enero y termina el 30 de mayo.",
+    "note": "Final del Apertura 2026: Chivas ganaba 1–0 en los 90 minutos, Paradela empató en el alargue y Alvarado puso el 2–1 al 107', pero el global quedó 3–3 y Cruz Azul ganó la tanda de penales 5–4. El Clausura 2027 arranca el viernes 8 de enero y termina el 30 de mayo; el calendario de la J1 está por confirmarse.",
     "standings": [
      {
       "pos": 1,
@@ -2947,6 +2889,20 @@
      }
     ],
     "rounds": [
+     {
+      "label": "Final · vuelta",
+      "dates": "13 dic",
+      "games": [
+       {
+        "date": "2026-12-13",
+        "home": "Chivas",
+        "hs": 2,
+        "away": "Cruz Azul",
+        "as": 1,
+        "note": "Tiempo extra: Castillo 50' y Alvarado 107'; Paradela 93'. Global 3–3; Cruz Azul campeón 5–4 en penales"
+       }
+      ]
+     },
      {
       "label": "Final · ida",
       "dates": "10 dic",
@@ -3220,20 +3176,16 @@
      }
     ],
     "next": {
-     "label": "Final",
-     "dates": "13 dic",
-     "games": [
-      {
-       "date": "2026-12-13",
-       "time": "20:06",
-       "home": "Chivas",
-       "away": "Cruz Azul",
-       "note": "vuelta, Estadio Akron · en juego al cierre de esta edición: Chivas ganaba 1–0 al 57' (gol de José Castillo al 50') y el global iba 2–2"
-      }
-     ]
+     "label": "Clausura 2027 · Jornada 1",
+     "dates": "8–11 ene",
+     "games": []
     },
-    "extra": "Final: Cruz Azul ganó 2–1 la ida en el Estadio Banorte. José Castillo adelantó a Chivas, Gabriel Fernández empató al 55' y Nicolás Ibáñez lo volteó con una chilena al 81'; Omar Govea se fue expulsado al final, por lo que se perdería la vuelta. La vuelta es el domingo 13 a las 20:06 h en el Akron; en la final no cuenta la posición en la tabla: si el global termina empatado hay tiempos extra y penales. Rayados quedó eliminado en semifinales y vuelve en el Clausura 2027, en enero.",
+    "extra": "Cruz Azul es bicampeón: ganó 2–1 la ida en el Banorte, perdió 2–1 la vuelta en tiempo extra en el Akron (Castillo y Alvarado; Paradela) y se impuso 5–4 en penales, con el disparo decisivo de Christian Ebere. Chivas, líder general, se quedó con el subcampeonato. Rayados cayó en semifinales y vuelve en el Clausura 2027.",
     "sources": [
+     {
+      "name": "TUDN (Chivas 2–1 Cruz Azul, penales 4–5)",
+      "url": "https://www.tudn.com/futbol/liga-mx/guadalajara-vs-cruz-azul-liga-mx-ap-2026-12-13"
+     },
      {
       "name": "El Financiero (Cruz Azul 2–1 Chivas)",
       "url": "https://www.elfinanciero.com.mx/deportes/2026/12/10/cruz-azul-vs-chivas-resultado-en-vivo-final-ida-apertura-2026/"
@@ -3269,7 +3221,7 @@
     "sport": "soccer",
     "name": "Premier League",
     "season": "2026/27",
-    "phase": "Jornada 15 de 38",
+    "phase": "Jornada 15 de 38 (completa)",
     "zones": [
      {
       "from": 1,
@@ -3341,6 +3293,15 @@
      },
      {
       "pos": 7,
+      "team": "Hull City",
+      "pj": 15,
+      "g": 6,
+      "e": 6,
+      "p": 3,
+      "pts": 24
+     },
+     {
+      "pos": 8,
       "team": "Chelsea",
       "pj": 15,
       "g": 7,
@@ -3349,7 +3310,7 @@
       "pts": 23
      },
      {
-      "pos": 8,
+      "pos": 9,
       "team": "Aston Villa",
       "pj": 15,
       "g": 5,
@@ -3358,7 +3319,7 @@
       "pts": 22
      },
      {
-      "pos": 9,
+      "pos": 10,
       "team": "Newcastle United",
       "pj": 15,
       "g": 6,
@@ -3367,7 +3328,7 @@
       "pts": 22
      },
      {
-      "pos": 10,
+      "pos": 11,
       "team": "Bournemouth",
       "pj": 15,
       "g": 6,
@@ -3376,21 +3337,12 @@
       "pts": 22
      },
      {
-      "pos": 11,
-      "team": "Hull City",
-      "pj": 14,
-      "g": 5,
-      "e": 6,
-      "p": 3,
-      "pts": 21
-     },
-     {
       "pos": 12,
       "team": "Tottenham Hotspur",
-      "pj": 14,
+      "pj": 15,
       "g": 5,
       "e": 5,
-      "p": 4,
+      "p": 5,
       "pts": 20
      },
      {
@@ -3542,6 +3494,14 @@
         "away": "Manchester United",
         "as": 1,
         "note": "Doblete de Mateta (35' y al inicio del 2T); Mbeumo descontó"
+       },
+       {
+        "date": "2026-12-14",
+        "home": "Hull City",
+        "hs": 2,
+        "away": "Tottenham Hotspur",
+        "as": 0,
+        "note": "Autogol de Kinsky 10' y penal de McBurnie 21'; el Tottenham tuvo casi 80% de posesión"
        }
       ]
      },
@@ -3952,21 +3912,14 @@
      }
     ],
     "next": {
-     "label": "Cierre de la J15 y Jornada 16",
-     "dates": "14–19 dic",
+     "label": "Jornada 16",
+     "dates": "19–21 dic",
      "games": [
-      {
-       "date": "2026-12-14",
-       "time": "14:00",
-       "home": "Hull City",
-       "away": "Tottenham Hotspur"
-      },
       {
        "date": "2026-12-19",
        "time": "11:30",
        "home": "Liverpool",
-       "away": "Tottenham Hotspur",
-       "note": "Jornada 16"
+       "away": "Tottenham Hotspur"
       }
      ]
     },
@@ -4018,16 +3971,20 @@
      {
       "name": "Al Jazeera (Palace 2–1 United)",
       "url": "https://www.aljazeera.com/sports/2026/12/13/crystal-palace-beat-manchester-united-2-1-in-premier-league-relegation-spar"
+     },
+     {
+      "name": "NerdSports (Hull 2–0 Tottenham)",
+      "url": "https://nerdsports.com/2026/12/14/hull-city-tottenham-premier-league-report/"
      }
     ],
-    "note": "Domingo de la Jornada 15: el Arsenal cortó su racha sin ganar con un 4–1 al Bournemouth (doblete de Ødegaard) y le saca seis puntos al City y ocho al Liverpool. El Brighton venció 2–1 al Everton y le quitó el tercer lugar a Liverpool; el Aston Villa goleó 0–6 en Coventry con triplete de Nicolas Jackson y el Crystal Palace le ganó 2–1 al Manchester United. El lunes cierra Hull–Tottenham. Tabla calculada a partir de los resultados."
+    "note": "Cierre de la Jornada 15: el Hull le ganó 2–0 al Tottenham con un autogol de Kinsky y un penal de McBurnie, y queda con 24 puntos, a dos de la zona de Champions. El Arsenal lidera con seis puntos sobre el City y ocho sobre el Liverpool, cuarto. Tabla calculada a partir de los resultados."
    },
    {
     "id": "laliga",
     "sport": "soccer",
     "name": "LaLiga",
     "season": "2026/27",
-    "phase": "Jornada 16 de 38",
+    "phase": "Jornada 16 de 38 (completa)",
     "zones": [
      {
       "from": 1,
@@ -4177,6 +4134,17 @@
      },
      {
       "pos": 13,
+      "team": "Espanyol",
+      "pj": 16,
+      "g": 4,
+      "e": 6,
+      "p": 6,
+      "gf": 17,
+      "gc": 17,
+      "pts": 18
+     },
+     {
+      "pos": 14,
       "team": "Rayo Vallecano",
       "pj": 16,
       "g": 5,
@@ -4185,17 +4153,6 @@
       "gf": 18,
       "gc": 30,
       "pts": 18
-     },
-     {
-      "pos": 14,
-      "team": "Espanyol",
-      "pj": 15,
-      "g": 4,
-      "e": 5,
-      "p": 6,
-      "gf": 16,
-      "gc": 16,
-      "pts": 17
      },
      {
       "pos": 15,
@@ -4211,13 +4168,13 @@
      {
       "pos": 16,
       "team": "Celta de Vigo",
-      "pj": 15,
+      "pj": 16,
       "g": 2,
-      "e": 7,
+      "e": 8,
       "p": 6,
-      "gf": 13,
-      "gc": 18,
-      "pts": 13
+      "gf": 14,
+      "gc": 19,
+      "pts": 14
      },
      {
       "pos": 17,
@@ -4340,6 +4297,14 @@
         "away": "Osasuna",
         "as": 0,
         "note": "Mbappé 23' (pen), Bernardo Silva 51', Arda Güler 69', Vinícius 77', Carlos Espí 87'"
+       },
+       {
+        "date": "2026-12-14",
+        "home": "Espanyol",
+        "hs": 1,
+        "away": "Celta de Vigo",
+        "as": 1,
+        "note": "Javi Hernández 16'; Ilaix Moriba 84'. Febas (CEL) expulsado y Puado falló un penal en el descuento"
        }
       ]
      },
@@ -4664,21 +4629,14 @@
      }
     ],
     "next": {
-     "label": "Cierre de la J16 y Jornada 17",
-     "dates": "14–20 dic",
+     "label": "Jornada 17",
+     "dates": "18–21 dic",
      "games": [
-      {
-       "date": "2026-12-14",
-       "time": "14:00",
-       "home": "Espanyol",
-       "away": "Celta de Vigo"
-      },
       {
        "date": "2026-12-20",
        "time": "14:00",
        "home": "Deportivo La Coruña",
-       "away": "Real Madrid",
-       "note": "Jornada 17"
+       "away": "Real Madrid"
       }
      ]
     },
@@ -4746,16 +4704,24 @@
      {
       "name": "LaLiga (Deportivo–Real Madrid, J17)",
       "url": "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-rc-deportivo-real-madrid-17"
+     },
+     {
+      "name": "Futeros (Espanyol 1–1 Celta)",
+      "url": "https://futeros.com/espanyol-1-1-celta-puado-deja-escapar-la-victoria-en-un-final-de-autentica-locura/"
+     },
+     {
+      "name": "La Grada (clasificación J16)",
+      "url": "https://lagrada.org/laliga-26-27-jornada-16-resultados-clasificacion-cronica-resumen-partidos-espanyol-celta-lunes/"
      }
     ],
-    "note": "El Real Madrid goleó 5–0 al Osasuna con goles de Mbappé, Bernardo Silva, Güler, Vinícius y el canterano Carlos Espí, y queda a ocho puntos del Barcelona. El Atlético no pasó del 2–2 con el Valencia, la Real Sociedad le ganó 2–0 al Getafe y Deportivo y Athletic empataron 1–1 en Riazor. El lunes cierra Espanyol–Celta. Tabla calculada a partir de los resultados."
+    "note": "Cierre de la Jornada 16: Espanyol y Celta empataron 1–1 en un final caótico, con expulsión de Febas y un penal que Puado repitió y mandó por encima del travesaño. El Barcelona lidera con ocho puntos sobre el Real Madrid. Tabla de La Grada."
    },
    {
     "id": "seriea",
     "sport": "soccer",
     "name": "Serie A",
     "season": "2026/27",
-    "phase": "Jornada 15 de 38",
+    "phase": "Jornada 15 de 38 (completa)",
     "zones": [
      {
       "from": 1,
@@ -4828,10 +4794,10 @@
      {
       "pos": 7,
       "team": "Juventus",
-      "pj": 14,
+      "pj": 15,
       "g": 7,
       "e": 3,
-      "p": 4,
+      "p": 5,
       "pts": 24
      },
      {
@@ -4845,6 +4811,15 @@
      },
      {
       "pos": 9,
+      "team": "Atalanta",
+      "pj": 15,
+      "g": 6,
+      "e": 4,
+      "p": 5,
+      "pts": 22
+     },
+     {
+      "pos": 10,
       "team": "Napoli",
       "pj": 15,
       "g": 5,
@@ -4853,21 +4828,12 @@
       "pts": 20
      },
      {
-      "pos": 10,
-      "team": "Atalanta",
-      "pj": 14,
-      "g": 5,
-      "e": 4,
-      "p": 5,
-      "pts": 19
-     },
-     {
       "pos": 11,
       "team": "Genoa",
-      "pj": 14,
+      "pj": 15,
       "g": 5,
       "e": 2,
-      "p": 7,
+      "p": 8,
       "pts": 17
      },
      {
@@ -4891,11 +4857,11 @@
      {
       "pos": 14,
       "team": "Monza",
-      "pj": 14,
-      "g": 4,
+      "pj": 15,
+      "g": 5,
       "e": 1,
       "p": 9,
-      "pts": 13
+      "pts": 16
      },
      {
       "pos": 15,
@@ -5019,6 +4985,22 @@
         "away": "Milan",
         "as": 1,
         "note": "Pulisic y McTominay al inicio del segundo tiempo"
+       },
+       {
+        "date": "2026-12-14",
+        "home": "Atalanta",
+        "hs": 3,
+        "away": "Genoa",
+        "as": 0,
+        "note": "Elmas 27', Krstovic 56', Scamacca 90+2'"
+       },
+       {
+        "date": "2026-12-14",
+        "home": "Juventus",
+        "hs": 1,
+        "away": "Monza",
+        "as": 2,
+        "note": "Woltemade 35'; Touré 77' y autogol de Gatti 87'. Abucheos en el Allianz"
        }
       ]
      },
@@ -5345,27 +5327,14 @@
      }
     ],
     "next": {
-     "label": "Cierre de la J15 y Jornada 16",
-     "dates": "14–19 dic",
+     "label": "Jornada 16",
+     "dates": "19–21 dic",
      "games": [
-      {
-       "date": "2026-12-14",
-       "time": "11:30",
-       "home": "Atalanta",
-       "away": "Genoa"
-      },
-      {
-       "date": "2026-12-14",
-       "time": "13:45",
-       "home": "Juventus",
-       "away": "Monza"
-      },
       {
        "date": "2026-12-19",
        "time": "13:45",
        "home": "Roma",
-       "away": "Juventus",
-       "note": "Jornada 16"
+       "away": "Juventus"
       }
      ]
     },
@@ -5425,9 +5394,17 @@
      {
       "name": "Juventus (calendario J13–J19)",
       "url": "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19"
+     },
+     {
+      "name": "ANSA (Juventus 1–2 Monza)",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/serie-a-la-juventus-cade-di-nuovo-impresa-del-monza-e-lo-stadium-fischia_9ca52bd4-cb5c-421c-8149-b3cf0bdcd550.html"
+     },
+     {
+      "name": "Giornale RossoBlu (Atalanta 3–0 Genoa)",
+      "url": "https://giornalerossoblu.it/serie-a-juventus-al-tappeto-contro-il-monza-gatti-condanna-spalletti-latalanta-travolge-il-genoa-e-rilancia-le-ambizioni-europee/"
      }
     ],
-    "note": "La Lazio ganó 2–1 el derbi de Roma con goles de Noslin y Zaccagni (penal) y sigue invicta, ahora cinco puntos arriba del Inter y el Milan. El Inter empató 3–3 con el Torino tras ir abajo tres veces y Napoli y Milan igualaron 1–1; el Parma le ganó 1–0 a la Fiorentina. Se corrigió el Udinese–Frosinone del viernes: terminó 2–3. Tabla de Tuttomercatoweb."
+    "note": "Cierre de la Jornada 15: el Monza le ganó 1–2 a la Juventus en Turín con un autogol de Gatti al 87', y la Juve se queda séptima, lejos de la zona de Champions. El Atalanta goleó 3–0 al Genoa y suma ocho partidos sin perder. La Lazio, invicta, lidera con cinco puntos de ventaja."
    },
    {
     "id": "champions",
@@ -6432,9 +6409,9 @@
       "div": "NFC North",
       "team": "Green Bay Packers",
       "w": 7,
-      "l": 5,
+      "l": 6,
       "t": 0,
-      "pct": 0.583,
+      "pct": 0.538,
       "seed": 8
      },
      {
@@ -6521,10 +6498,10 @@
       "conf": "AFC",
       "div": "AFC East",
       "team": "Buffalo Bills",
-      "w": 10,
+      "w": 11,
       "l": 2,
       "t": 0,
-      "pct": 0.833,
+      "pct": 0.846,
       "seed": 1
      },
      {
@@ -6779,6 +6756,14 @@
         "away": "New York Giants",
         "as": 10,
         "note": "Darnold y Smith-Njigba dominaron"
+       },
+       {
+        "date": "2026-12-13",
+        "home": "Green Bay Packers",
+        "hs": 37,
+        "away": "Buffalo Bills",
+        "as": 40,
+        "note": "SNF; Josh Allen remontó 17 puntos y metió el TD de la victoria a 21 segundos del final"
        }
       ]
      },
@@ -7319,21 +7304,14 @@
     ],
     "next": {
      "label": "Cierre de la Semana 14 y Semana 15",
-     "dates": "13–20 dic",
+     "dates": "14–20 dic",
      "games": [
-      {
-       "date": "2026-12-13",
-       "time": "19:20",
-       "home": "Green Bay Packers",
-       "away": "Buffalo Bills",
-       "note": "SNF · en juego al cierre de esta edición (Green Bay ganaba 17–7)"
-      },
       {
        "date": "2026-12-14",
        "time": "19:15",
        "home": "Jacksonville Jaguars",
        "away": "Pittsburgh Steelers",
-       "note": "MNF, ESPN"
+       "note": "MNF · en juego al cierre de esta edición (Jacksonville ganaba 17–6 al medio tiempo)"
       },
       {
        "date": "2026-12-17",
@@ -7351,7 +7329,7 @@
       }
      ]
     },
-    "note": "Los 49ers (12–1) aseguraron el Oeste de la NFC con un 27–12 sobre los Rams, y Seattle aplastó 38–10 a los Giants. Los Bengals le ganaron 30–20 a los Chiefs, los Colts blanquearon 27–0 a los Eagles y los Chargers anotaron 41 ante los Raiders tras despedir a Mike McDaniel. Washington venció en tiempo extra a Houston y deja a Dallas, que descansó, más abajo en el Este. Siembras aproximadas por porcentaje.",
+    "note": "Los Bills (11–2) remontaron 17 puntos para ganar 40–37 en Green Bay: Josh Allen lanzó cuatro touchdowns y anotó el de la victoria con un acarreo a 21 segundos del final, y James Cook igualó el récord de 12 partidos seguidos con TD por tierra. Los 49ers ya amarraron el Oeste de la NFC. El Steelers–Jaguars del lunes seguía en juego al cierre. Siembras aproximadas por porcentaje.",
     "sources": [
      {
       "name": "DAZN (Vikings 10–9 Patriots)",
@@ -7392,6 +7370,18 @@
      {
       "name": "CBS Sports (calendario TNF 2026)",
       "url": "https://www.cbssports.com/nfl/news/2026-nfl-thursday-night-football-schedule/"
+     },
+     {
+      "name": "Buffalo Bills (Bills 40–37 Packers)",
+      "url": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights"
+     },
+     {
+      "name": "AP vía ClickOnDetroit (remontada de Allen)",
+      "url": "https://www.clickondetroit.com/sports/2026/12/14/josh-allen-rallies-bills-from-17-point-deficit-for-40-37-win-over-packers"
+     },
+     {
+      "name": "NBC Sports (Jaguars 17–6 al medio)",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jaguars-run-by-steelers-in-first-half-lead-17-6"
      }
     ]
    }
@@ -7416,7 +7406,7 @@
      "champions"
     ],
     "color": "oklch(65% 0.19 25)",
-    "note": "No jugó el domingo, pero el Brighton le ganó al Everton y lo bajó al cuarto lugar con 26 puntos; el Arsenal, que goleó 4–1 al Bournemouth, ya le saca ocho. Viene de empatar 0–0 con el Leeds sin Van Dijk, lesionado de la rodilla, y suma cuatro partidos de liga en casa sin anotar. Recibe al Tottenham el sábado 19 a las 11:30 h."
+    "note": "Sigue cuarto con 26 puntos, a ocho del Arsenal, y viene de empatar 0–0 con el Leeds sin Van Dijk, lesionado de la rodilla. Su próximo rival, el Tottenham, llega golpeado tras perder 2–0 en Hull el lunes y está en el lugar 12. Lo recibe en Anfield el sábado 19 a las 11:30 h."
    },
    {
     "team": "Dallas Cowboys",

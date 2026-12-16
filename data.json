@@ -23,22 +23,6 @@
  },
  "keyDates": [
   {
-   "date": "2026-12-15",
-   "label": "Academia: listas preliminares (shortlists) del Oscar"
-  },
-  {
-   "date": "2026-12-15",
-   "label": "Último día para los assets gratis de Fab de la primera quincena"
-  },
-  {
-   "date": "2026-12-15",
-   "label": "Sale Sandcastle, anunciado en Wholesome Snack"
-  },
-  {
-   "date": "2026-12-15",
-   "label": "s&box se vuelve gratis"
-  },
-  {
    "date": "2026-12-16",
    "label": "Entran en vigor los términos de Etsy sobre entrenamiento de IA"
   },
@@ -91,12 +75,24 @@
    "label": "Rams vs Vaqueros, 15:25 h (NFL, Semana 15, CBS)"
   },
   {
+   "date": "2026-12-29",
+   "label": "Último día para los assets gratis de Fab de la segunda quincena"
+  },
+  {
    "date": "2026-12-31",
    "label": "Arkheron apaga sus servidores (reembolso completo)"
   },
   {
    "date": "2027-01-03",
    "label": "Gala de los Critics Choice Awards, Santa Mónica"
+  },
+  {
+   "date": "2027-01-06",
+   "label": "Entran en vigor las nuevas reglas de la eShop de Nintendo"
+  },
+  {
+   "date": "2027-01-07",
+   "label": "Nintendo Direct de Metroid Ravenous, 8:00 h"
   },
   {
    "date": "2027-01-08",
@@ -118,6 +114,10 @@
   {
    "date": "2027-01-10",
    "label": "Gala de los Globos de Oro (Beverly Hilton, conduce Nikki Glaser)"
+  },
+  {
+   "date": "2027-01-13",
+   "label": "Temporada 2 de «Your Friendly Neighborhood Spider-Man» en Disney+"
   },
   {
    "date": "2027-01-15",
@@ -145,6 +145,10 @@
    "label": "Broken Sword: The Smoking Mirror – Reforged y Panzer Dragoon II Zwei: Remake"
   },
   {
+   "date": "2027-01-21",
+   "label": "Nominaciones al Oscar"
+  },
+  {
    "date": "2027-01-24",
    "label": "Serie animada de Valorant «Operation Nightfall» en YouTube"
   },
@@ -155,6 +159,10 @@
   {
    "date": "2027-01-28",
    "label": "Sale Until Dawn 2 (PS5)"
+  },
+  {
+   "date": "2027-01-28",
+   "label": "Sale Metroid Ravenous (Switch 2)"
   },
   {
    "date": "2027-02-01",
@@ -213,6 +221,10 @@
    "label": "Nautus entra en acceso anticipado"
   },
   {
+   "date": "2027-03-14",
+   "label": "Ceremonia de los Oscar"
+  },
+  {
    "date": "2027-03-16",
    "label": "Sale Humankind II"
   },
@@ -249,6 +261,10 @@
    "label": "Sale Kitaria Fables 2"
   },
   {
+   "date": "2027-04-22",
+   "label": "Primer gameplay de Divinity en PAX East (del 22 al 25 de abril)"
+  },
+  {
    "date": "2027-04-29",
    "label": "Sale Lords of the Fallen II"
   },
@@ -274,6 +290,234 @@
   }
  ],
  "editions": [
+  {
+   "id": "2026-12-16",
+   "label": "Miércoles 16 dic 2026",
+   "summary": "La Academia publicó sus listas preliminares del Oscar: «Paper Trail» de Don Hertzfeldt está entre los 15 cortos animados y «Dune: Part Three» entre los 10 de efectos visuales. Path of Exile 2 rozó el millón de jugadores simultáneos, salió la beta de Unity 7 y Google lanzó Lyria 4 para crear música editable por secciones. En deportes, Jacksonville aplastó 27–9 a Pittsburgh en el Monday Night, y los Vaqueros preparan su visita a unos Rams golpeados por lesiones.",
+   "items": [
+    {
+     "topic": "gaming",
+     "date": "2026-12-15",
+     "tag": "Récord",
+     "lead": true,
+     "title": "Path of Exile 2 roza el millón de jugadores simultáneos tras su versión 1.0",
+     "summary": "Grinding Gear Games informó que el juego superó los 958 mil jugadores al mismo tiempo sumando todas las plataformas, después de salir del acceso anticipado y volverse gratuito el 11 de diciembre. Solo en Steam marcó un récord de 682 mil el día 13.",
+     "sources": [
+      {
+       "name": "This Week in Videogames",
+       "url": "https://thisweekinvideogames.com/news/path-of-exile-2-sees-over-958000-concurrent-players-following-1-0-launch/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-15",
+     "tag": "Nintendo",
+     "title": "Nintendo endurece las reglas de la eShop contra juegos de relleno y anuncios engañosos",
+     "summary": "Según una captura del portal de desarrolladores compartida por Simon Carless (GameDiscoverCo), Nintendo prohibirá juegos con assets repetidos o reciclados, clones de otras franquicias y marketing que no refleje el juego real. Las reglas aplican desde el 6 de enero de 2027 en Switch y Switch 2.",
+     "sources": [
+      {
+       "name": "This Week in Videogames",
+       "url": "https://thisweekinvideogames.com/news/nintendo-appears-to-issue-new-eshop-guidelines-banning-low-effort-misleading-titles/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-15",
+     "tag": "Direct",
+     "title": "Metroid Ravenous tendrá su propio Nintendo Direct el 7 de enero",
+     "summary": "Será una transmisión de unos 15 minutos en YouTube, a las 8:00 h del centro de México. El nuevo Metroid en 2D de MercurySteam sale el 28 de enero de 2027, exclusivo de Switch 2.",
+     "sources": [
+      {
+       "name": "Instant Gaming News",
+       "url": "https://news.instant-gaming.com/en/articles/23593-metroid-ravenous-will-have-its-own-direct-on-january-7-2027"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-14",
+     "tag": "Larian",
+     "title": "Larian mostrará más de una hora de Divinity en vivo en PAX East 2027",
+     "summary": "Swen Vincke confirmó que el primer gameplay de Divinity, ausente en The Game Awards de este año, se verá en PAX East (Boston, 22 al 25 de abril). Será una sesión sin editar en la que el público decidirá qué hacen los personajes, transmitida también en YouTube y Twitch.",
+     "sources": [
+      {
+       "name": "Instant Gaming News",
+       "url": "https://news.instant-gaming.com/en/articles/23572-larian-studios-will-show-a-first-gameplay-from-divinity-at-pax-east-2027-taking-place-april-22-25"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-14",
+     "tag": "Unity",
+     "lead": true,
+     "title": "Llega la beta de Unity 7: el editor ya corre sobre CoreCLR",
+     "summary": "Dos meses después de la alfa, Unity publicó la versión preliminar de Unity 7 (aparece como Beta en Unity Hub). Es la primera en la que el editor usa CoreCLR y admite C# 14, lo que promete mejoras de rendimiento generales; también trae ajustes en URP, nuevas APIs de componentes y actualiza el SDK de DirectX 12.",
+     "sources": [
+      {
+       "name": "GameFromScratch",
+       "url": "https://gamefromscratch.com/unity-7-beta-preview-is-here/"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-15",
+     "tag": "Animación 3D",
+     "title": "ML Motion Inbetweener genera caminados entre poses clave en Blender y Maya",
+     "summary": "La herramienta de código abierto de Mauro Lopez usa un modelo de aprendizaje automático local para crear locomoción humanoide entre keyposes, y entrega llaves editables. Funciona en Blender 3.6 a 5.0 y Maya 2022 a 2026; el código es GPLv3, pero los pesos entrenados son solo para uso no comercial.",
+     "sources": [
+      {
+       "name": "Digital Production",
+       "url": "https://digitalproduction.com/2026/12/15/ml-motion-inbetweener-maya-blender/"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-15",
+     "tag": "Assets gratis",
+     "title": "Nueva tanda de assets gratis: Fab, Unity, Kenney y Godot",
+     "summary": "El regalo quincenal de Fab trae tres paquetes para Unreal: Frostscape, Inspection System Pro y un framework de plataformas 2D. La recopilación también incluye efectos de sonido de terror para Unity, el Road Block Kit de Kenney, 50 personajes anime en VRM/GLB/FBX y tilesets pixel art para Godot.",
+     "sources": [
+      {
+       "name": "GameFromScratch",
+       "url": "https://gamefromscratch.com/december-free-gamedev-assets-round-up-2/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-15",
+     "tag": "Oscar",
+     "lead": true,
+     "title": "La Academia publica sus listas preliminares: 15 cortos animados y 10 películas de efectos visuales",
+     "summary": "En corto animado avanzan, entre otros, «Paper Trail» de Don Hertzfeldt, «The End» de Niki Lindroth von Bahr y «Danse Macabre» de Hisko Hulsing; no hay títulos mexicanos ni latinoamericanos. En efectos visuales siguen «Dune: Part Three», «Godzilla Minus Zero», «Project Hail Mary» y «Wildwood», entre otras. Las nominaciones se anuncian el 21 de enero.",
+     "sources": [
+      {
+       "name": "Animation Magazine",
+       "url": "https://www.animationmagazine.net/2026/12/99th-oscars-shortlists-animated-shorts-vfx-achievements-that-made-the-cut/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-14",
+     "tag": "Series",
+     "title": "Tráiler de la temporada 2 de «Your Friendly Neighborhood Spider-Man»",
+     "summary": "Marvel Animation mostró los diez episodios nuevos, que introducen la amenaza de un simbionte alienígena. La temporada llega a Disney+ el 13 de enero de 2027.",
+     "sources": [
+      {
+       "name": "AWN",
+       "url": "https://www.awn.com/news/marvel-drops-your-friendly-neighborhood-spider-man-season-2-trailer"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-15",
+     "tag": "Industria VFX",
+     "title": "VFX Voice: la industria de efectos busca equilibrio entre IA, presupuestos y cierres",
+     "summary": "El reportaje de invierno reúne a ILM, BOT VFX, Milk y Crafty Apes, entre otros: la IA aún no ahorra lo suficiente como para bajar cotizaciones y vuelven los presupuestos cerrados. Más de 20 casas de efectos han cerrado desde 2022, y hoy se buscan artistas que dominen IA, tiempo real, OpenUSD y producción virtual.",
+     "sources": [
+      {
+       "name": "VFX Voice",
+       "url": "https://vfxvoice.com/the-state-of-the-vfx-industry-2027-in-search-of-a-new-balance/"
+      }
+     ]
+    },
+    {
+     "topic": "ux",
+     "date": "2026-12-15",
+     "tag": "Figma",
+     "lead": true,
+     "title": "FigJam, Figma Specs y Slides ya funcionan dentro de ChatGPT",
+     "summary": "Figma amplió su integración con ChatGPT para que los equipos puedan trabajar pizarrones, especificaciones y presentaciones desde el chat. El mismo día anunció nuevos flujos de trabajo para el agente de Figma.",
+     "sources": [
+      {
+       "name": "releases.sh (notas de Figma)",
+       "url": "https://releases.sh/figma/releases"
+      },
+      {
+       "name": "Figma Release Notes",
+       "url": "https://figma.com/release-notes"
+      }
+     ]
+    },
+    {
+     "topic": "ux",
+     "date": "2026-12-14",
+     "tag": "Figma",
+     "title": "Los conectores del agente de Figma ya se pueden buscar en la Comunidad",
+     "summary": "Los conectores destacados, que traen contexto de herramientas externas como investigación, tickets o pull requests, ahora aparecen en Figma Community y se agregan desde ahí o desde el chat del agente. Además, Figma publicó sus rangos de IP de salida para que empresas con accesos restringidos permitan sus conexiones a GitHub Enterprise o servidores MCP propios.",
+     "sources": [
+      {
+       "name": "Releasebot (notas de Figma)",
+       "url": "https://releasebot.io/updates/figma"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-15",
+     "tag": "Música",
+     "lead": true,
+     "title": "Google lanza Lyria 4: música con IA que se puede editar por secciones",
+     "summary": "El modelo planea primero la estructura de la canción (tempo, instrumentos, letra por sección) y luego genera el audio, así que se puede cambiar una parte sin rehacer todo. Crea pistas de 45 segundos a cinco minutos y ya está en Flow Music, la API de Gemini y AI Studio; en la API cuesta 10 centavos de dólar por canción y todo lleva marca de agua SynthID.",
+     "sources": [
+      {
+       "name": "SiliconANGLE",
+       "url": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-14",
+     "tag": "Agentes",
+     "title": "OpenAI presenta Skydive: ChatGPT controla tu Mac viendo la pantalla en video",
+     "summary": "La nueva interfaz de ChatGPT para macOS ejecuta tareas en el escritorio por voz o texto a partir de un video en vivo de la pantalla, no de capturas sueltas. También puede señalar en pantalla dónde dar clic, útil para tutoriales, y el usuario puede retomar el control en cualquier momento; por ahora es para planes Pro y Business Premium.",
+     "sources": [
+      {
+       "name": "The Neuron",
+       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-14",
+     "tag": "Gemini",
+     "title": "Google estrena un agente de Gemini que trabaja en segundo plano",
+     "summary": "El agente se conecta a las apps de Google, realiza tareas mientras haces otra cosa y envía resúmenes proactivos por la mañana; empieza gratis en Estados Unidos, Canadá, Australia y Corea del Sur. Gemini Live también recibió mejoras en más de 190 países y 70 idiomas.",
+     "sources": [
+      {
+       "name": "The Neuron",
+       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/"
+      },
+      {
+       "name": "AI News Digest",
+       "url": "https://aienews.org/digest/2026-12-15/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-15",
+     "tag": "Doblaje",
+     "title": "ElevenLabs Dubbing v2.5 ya dobla canciones",
+     "summary": "ElevenLabs presentó la versión 2.5 de su modelo de doblaje, que traduce videos y también canciones a más de 90 idiomas conservando la voz y la interpretación originales. Puede servir para localizar material de clase o proyectos creativos.",
+     "sources": [
+      {
+       "name": "AI News Digest",
+       "url": "https://aienews.org/digest/2026-12-15/"
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-15",
    "label": "Martes 15 dic 2026",
@@ -2483,234 +2727,10 @@
      ]
     }
    ]
-  },
-  {
-   "id": "2026-12-02",
-   "label": "Miércoles 2 dic 2026",
-   "summary": "Día de previa: hoy Liverpool recibe al Sunderland (13:30 h) sin Gakpo ni Gravenberch, y arrancan las semifinales con Toluca–Cruz Azul (20:00 h); Rayados juega mañana ante Chivas con hasta ocho bajas posibles. En gaming, Kirby and the World Beyond ya tiene fecha (4 de marzo) y The Game Awards abrió la votación del público. Amazon lanzó Ergo, su primer modelo abierto, en re:Invent, y Adobe estrena director general. Coventry le ganó 2–0 al Ipswich y Carolina aplastó 38–20 a Tampa Bay.",
-   "items": [
-    {
-     "topic": "gaming",
-     "date": "2026-12-01",
-     "tag": "Lanzamiento",
-     "lead": true,
-     "title": "Kirby and the World Beyond llega el 4 de marzo de 2027 y trae Joy-Con rosas",
-     "summary": "Nintendo puso fecha a la nueva aventura 3D de Kirby, de exploración libre y exclusiva de Switch 2: saldrá el 4 de marzo de 2027 y ya está en preventa. Ese mismo día llegarán unos Joy-Con 2 rosas inspirados en el personaje. El tráiler nuevo presenta a Thelecia, su compañera de viaje, y habilidades de copia potenciadas con Star Energy.",
-     "sources": [
-      {
-       "name": "Game Informer",
-       "url": "https://gameinformer.com/2026/12/01/kirby-and-the-world-beyond-launches-in-march-alongside-adorable-new-pink-joy-con-for"
-      },
-      {
-       "name": "Kotaku",
-       "url": "https://kotaku.com/kirby-and-the-world-beyond-gets-its-2027-release-date-2001002063"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-01",
-     "tag": "TGA",
-     "title": "The Game Awards abre la votación del Players' Voice con 30 candidatos",
-     "summary": "El único premio de The Game Awards que decide por completo el público arrancó con 30 juegos, entre ellos GTA VI, Resident Evil Requiem, Crimson Desert, 007 First Light, Pokémon Pokopia y Arc Raiders. Habrá varias rondas eliminatorias y el ganador se anunciará en la gala del 10 de diciembre en Los Ángeles.",
-     "sources": [
-      {
-       "name": "80 Level",
-       "url": "https://80.lv/articles/the-game-awards-invites-players-to-choose-their-game-of-the-year"
-      },
-      {
-       "name": "KitGuru",
-       "url": "https://www.kitguru.net/gaming/mustafa-mahmoud/the-game-awards-players-voice-nominees-officially-announced/"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-01",
-     "tag": "Desarrollo",
-     "title": "Metro 2039 ya es gold y mantiene su estreno del 4 de febrero",
-     "summary": "4A Games confirmó que Metro 2039 está terminado en todas sus plataformas, con dos meses de margen antes de su salida el 4 de febrero de 2027, algo poco común en lanzamientos grandes. En PS5, PS5 Pro y Xbox Series X tendrá un modo de rendimiento a 60 FPS con trazado de rayos.",
-     "sources": [
-      {
-       "name": "Playfront",
-       "url": "https://playfront.de/en/metro-2039-ist-gold-zwei-monate-puffer-bis-zum-tunnel-start/"
-      },
-      {
-       "name": "UNN",
-       "url": "https://unn.ua/en/news/metro-2039-has-gone-gold-the-shooter-will-be-released-on-time"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-01",
-     "tag": "Polémica",
-     "title": "El estudio de MindsEye habría demandado a un youtuber por casi 200 millones de dólares",
-     "summary": "El creador de contenido Cyber Boi asegura que Build a Rocket Boy lo demandó por unos 150 millones de libras, acusándolo de filtrar información confidencial como parte de una supuesta campaña para sabotear el juego. El estudio no ha confirmado nada y no se han mostrado pruebas del sabotaje; MindsEye ya cargaba con una recepción muy negativa.",
-     "sources": [
-      {
-       "name": "PC Gamer",
-       "url": "https://www.pcgamer.com/games/action/mindseye-studio-reportedly-sues-youtuber-for-nearly-usd200-million-over-sabotage-allegations/"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-12-01",
-     "tag": "Assets gratis",
-     "lead": true,
-     "title": "Fab regala un taller de juguetes, visión para NPC y túneles de metro hasta el 15 de diciembre",
-     "summary": "La tienda de Epic abrió su tanda gratuita de la primera quincena de diciembre con el entorno Toy Maker's Workshop, el sistema NPC Eyes Sight System PRO (los NPC ven según luz y sombra) y el kit Modular Subway Tunnels, que sirve para Unreal, Unity y FBX. El regalo semanal de Unity Publisher se pausa por Black Friday y vuelve el 10 de diciembre.",
-     "sources": [
-      {
-       "name": "GameFromScratch",
-       "url": "https://gamefromscratch.com/december-free-gamedev-assets-round-up/"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-11-30",
-     "tag": "Add-on Blender",
-     "title": "Makeflow CAD trae modelado sólido tipo CAD gratis a Blender 5.2",
-     "summary": "Esta extensión en beta gratuita usa el núcleo OpenCASCADE para modelar sólidos B-Rep dentro de Blender, sin los artefactos de los booleanos poligonales. Trabaja en milímetros, tiene push-pull, chaflanes, roscas reales y agujeros ISO, y exporta a STEP: ideal para piezas de impresión 3D. Por ahora solo funciona en Windows de 64 bits.",
-     "sources": [
-      {
-       "name": "BlenderNation",
-       "url": "https://www.blendernation.com/2026/11/30/makeflow-cad-v1-19-3-free-opencascade-b-rep-solid-modeling-beta-for-blender-5-2/"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-11-30",
-     "tag": "Industria",
-     "lead": true,
-     "title": "Ejecutivos europeos debaten qué le da el cine a la animación que YouTube no puede",
-     "summary": "En Cartoon Business, en Bruselas, directivos de France Télévisions, Studio 100, Mediawan y la BBC compartieron cómo se adaptan a los nuevos hábitos de los niños: atraer a los papás, construir franquicias con eventos y productos todo el año y seguir apostando por largometrajes en salas, mientras usan YouTube para llegar a los más pequeños. La idea que repitieron es que el cine crea «momentos» que lo digital no logra.",
-     "sources": [
-      {
-       "name": "Cartoon Brew",
-       "url": "https://www.cartoonbrew.com/events/european-animation-execs-theaters-youtube-269814.html"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-11-30",
-     "tag": "Del Toro",
-     "mx": true,
-     "title": "Guillermo del Toro recomienda «Le Corset», la cinta animada de Louis Clichy",
-     "summary": "El director tapatío elogió en redes esta coproducción franco-belga, que ya había destacado en Cannes y Annecy, y la comparó con «La tortuga roja». No es la primera vez que impulsa animación poco vista: antes respaldó «Robot Dreams», «Flow» y la mexicana «Soy Frankelda».",
-     "sources": [
-      {
-       "name": "Radix Animación",
-       "url": "https://radixanimacion.com/noticias/guillermo-del-toro-le-corset/"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-01",
-     "tag": "Latinoamérica",
-     "mx": true,
-     "title": "Un libro sobre la música en la animación cubana se presentará en el Festival de La Habana",
-     "summary": "El compositor José Loyola Fernández publica con Ediciones ICAIC «Sonido, imagen y fantasía», que une un método para componer música de cine con la historia de la animación cubana e incluye entrevistas con Juan Padrón y otros creadores. Se presentará en el 47 Festival del Nuevo Cine Latinoamericano, del 3 al 13 de diciembre.",
-     "sources": [
-      {
-       "name": "Radix Animación",
-       "url": "https://radixanimacion.com/noticias/icaic-libro-musica-animacion-cuba/"
-      }
-     ]
-    },
-    {
-     "topic": "ux",
-     "date": "2026-12-01",
-     "tag": "Adobe",
-     "lead": true,
-     "title": "Anil Chakravarthy toma hoy el mando de Adobe con Canva y Figma pisándole los talones",
-     "summary": "Chakravarthy releva a Shantanu Narayen, que dirigió Adobe 18 años y pasa a presidir el consejo. Llega con inversionistas inquietos por el gasto en IA y la competencia de Canva y Figma: la acción cae cerca de 26% en el año, aunque los ingresos recurrentes de Firefly crecieron 40% en el último trimestre.",
-     "sources": [
-      {
-       "name": "Business Today",
-       "url": "https://businesstoday.in/technology/news/story/adobe-gets-a-new-ceo-the-challenges-and-burdens-anil-chakravarthy-must-carry-to-drive-growth-570523-2026-12-01"
-      },
-      {
-       "name": "Adobe (anuncio de septiembre)",
-       "url": "https://news.adobe.com/news/2026/09/adobe-announces-anil-chakravarthy-to-become-president-and-ceo"
-      }
-     ]
-    },
-    {
-     "topic": "ux",
-     "date": "2026-12-01",
-     "tag": "Herramientas",
-     "title": "remove.bg deja de existir como sitio propio y se integra a Canva",
-     "summary": "Desde hoy el popular quitafondos redirige a la herramienta equivalente de Canva, que compró a su creadora Kaleido en 2021; los créditos sin usar vencen y los planes anuales reciben reembolso proporcional. Si lo usabas en clase o en tu flujo de trabajo, toca migrar a Canva o buscar otra alternativa.",
-     "sources": [
-      {
-       "name": "Wisevoter",
-       "url": "https://wisevoter.com/world/2026/12/01/canva-shuts-down-removebg-cuts-jobs"
-      },
-      {
-       "name": "AlternativeTo",
-       "url": "https://alternativeto.net/news/2026/9/end-of-an-era-remove-bg-shuts-down-standalone-service-and-moves-to-the-canva-ecosystem/"
-      }
-     ]
-    },
-    {
-     "topic": "ux",
-     "date": "2026-12-01",
-     "tag": "Evento",
-     "title": "SmashingConf dedica una jornada en línea a la IA en el diseño",
-     "summary": "Smashing Magazine organizó una conferencia online de media jornada sobre sistemas de diseño preparados para IA, IA dentro de Figma y patrones de UX para agentes, con ponentes como Brad Frost y Vitaly Friedman. Quien compre el pase recibe después las grabaciones.",
-     "sources": [
-      {
-       "name": "Smashing Magazine",
-       "url": "https://www.smashingmagazine.com/2026/11/online-smashingconf-ai-2027/"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-01",
-     "tag": "Modelos abiertos",
-     "lead": true,
-     "title": "Amazon lanza Ergo, su primer modelo de IA de pesos abiertos",
-     "summary": "En la keynote de re:Invent, Amazon presentó Ergo, un modelo de 1.1 billones de parámetros pensado para agentes, programación y tareas largas. Se puede descargar, ajustar y redistribuir con una licencia propia, y también está en Bedrock y en el editor Kiro. Amazon lo vende como alternativa estadounidense a los modelos abiertos chinos; la prensa lo ve fuerte en código, aunque por debajo de los mejores modelos cerrados.",
-     "sources": [
-      {
-       "name": "TechCrunch",
-       "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
-      },
-      {
-       "name": "PYMNTS",
-       "url": "https://www.pymnts.com/news/artificial-intelligence/2026/amazon-releases-open-weight-ergo-model-for-autonomous-business-tasks/"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-01",
-     "tag": "re:Invent",
-     "title": "Sam Altman sube al escenario de AWS: GPT-6 Cyber llega a Amazon Bedrock",
-     "summary": "Altman acompañó a Matt Garman para anunciar que el modelo de ciberseguridad de OpenAI ya está en Bedrock para clientes aprobados y que la próxima versión llegará ahí el día de su lanzamiento. Las dos empresas pondrán ingenieros conjuntos con los clientes y darán hasta 25 millones de dólares en créditos. En la misma keynote, AWS anunció la compra de DuckDB, que seguirá siendo de código abierto.",
-     "sources": [
-      {
-       "name": "GeekWire",
-       "url": "https://www.geekwire.com/2026/sam-altman-makes-aws-cameo-as-amazon-and-openai-expand-cybersecurity-partnership/"
-      },
-      {
-       "name": "ITPro (en vivo)",
-       "url": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote"
-      }
-     ]
-    }
-   ]
   }
  ],
  "sports": {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "intro": "Tabla general y resultados de cada liga. Los resultados se acumulan cada noche y las ligas siguen de una temporada a la siguiente (la Liga MX pasa del Apertura al Clausura). Las jornadas anteriores al 3 de noviembre no están cargadas.",
   "leagues": [
    {
@@ -6332,7 +6352,7 @@
     "sport": "nfl",
     "name": "NFL",
     "season": "Temporada 2026",
-    "phase": "Semana 14 de 18",
+    "phase": "Semana 14 de 18 (completa)",
     "standings": [
      {
       "conf": "NFC",
@@ -6549,9 +6569,9 @@
       "div": "AFC North",
       "team": "Pittsburgh Steelers",
       "w": 8,
-      "l": 4,
+      "l": 5,
       "t": 0,
-      "pct": 0.667,
+      "pct": 0.615,
       "seed": 6
      },
      {
@@ -6578,10 +6598,10 @@
       "conf": "AFC",
       "div": "AFC South",
       "team": "Jacksonville Jaguars",
-      "w": 8,
+      "w": 9,
       "l": 4,
       "t": 0,
-      "pct": 0.667,
+      "pct": 0.692,
       "seed": 4
      },
      {
@@ -6764,6 +6784,14 @@
         "away": "Buffalo Bills",
         "as": 40,
         "note": "SNF; Josh Allen remontó 17 puntos y metió el TD de la victoria a 21 segundos del final"
+       },
+       {
+        "date": "2026-12-14",
+        "home": "Jacksonville Jaguars",
+        "hs": 27,
+        "away": "Pittsburgh Steelers",
+        "as": 9,
+        "note": "MNF bajo la lluvia; TD de Tuten y de J. K. Dobbins en su debut; intercepción de Travis Hunter"
        }
       ]
      },
@@ -7303,16 +7331,9 @@
      }
     ],
     "next": {
-     "label": "Cierre de la Semana 14 y Semana 15",
-     "dates": "14–20 dic",
+     "label": "Semana 15",
+     "dates": "17–21 dic",
      "games": [
-      {
-       "date": "2026-12-14",
-       "time": "19:15",
-       "home": "Jacksonville Jaguars",
-       "away": "Pittsburgh Steelers",
-       "note": "MNF · en juego al cierre de esta edición (Jacksonville ganaba 17–6 al medio tiempo)"
-      },
       {
        "date": "2026-12-17",
        "time": "19:15",
@@ -7329,8 +7350,24 @@
       }
      ]
     },
-    "note": "Los Bills (11–2) remontaron 17 puntos para ganar 40–37 en Green Bay: Josh Allen lanzó cuatro touchdowns y anotó el de la victoria con un acarreo a 21 segundos del final, y James Cook igualó el récord de 12 partidos seguidos con TD por tierra. Los 49ers ya amarraron el Oeste de la NFC. El Steelers–Jaguars del lunes seguía en juego al cierre. Siembras aproximadas por porcentaje.",
+    "note": "Jacksonville (9–4) cerró la Semana 14 con un 27–9 sobre Pittsburgh en el Monday Night: corrió bien con Bhayshul Tuten y J. K. Dobbins, y su defensa le negó touchdowns a los Steelers, que solo anotaron goles de campo. Los Jaguars pueden amarrar el Sur de la AFC si ganan en Houston el domingo. Los Bills (11–2) y los 49ers (12–1) siguen al frente de cada conferencia. Siembras aproximadas por porcentaje.",
     "sources": [
+     {
+      "name": "ESPN (Jaguars 27–9 Steelers)",
+      "url": "https://www.espn.com/nfl/recap/_/gameId/401873123"
+     },
+     {
+      "name": "NBC Sports (Jaguars 27–9 Steelers)",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jaguars-beat-up-steelers-27-9"
+     },
+     {
+      "name": "Athlon (Cowboys rumbo a la Semana 15)",
+      "url": "https://athlonsports.com/nfl/dallas-cowboys/5-biggest-storylines-for-cowboys-heading-into-week-15-matchup-against-rams"
+     },
+     {
+      "name": "SI (lesiones de los Rams)",
+      "url": "https://www.si.com/nfl/cowboys/onsi/dallas-cowboys-defense-matchup-reeling-rams-offense-key-injuries"
+     },
      {
       "name": "DAZN (Vikings 10–9 Patriots)",
       "url": "https://www.dazn.com/en-US/news/football/vikings-patriots-10-9-recap-tnf-nfl-week-14/1qsmhfxi1t52h1f25r1ialyjsk"
@@ -7416,7 +7453,7 @@
      "nfl"
     ],
     "color": "oklch(80% 0.05 245)",
-    "note": "Descansó en la Semana 14 con marca de 5–8, y Washington lo rebasó en el Este al ganarle en tiempo extra a Houston. Viene de perder 36–10 en Seattle, con dos intercepciones de Dak Prescott, y está prácticamente fuera de la pelea por playoffs. Visita a los Rams el domingo 20 a las 15:25 h."
+    "note": "Con 5–8, necesita ganar sus cuatro partidos restantes y ayuda de otros para soñar con playoffs. Visita el domingo 20 (15:25 h) a unos Rams que perdieron dos seguidos, con Stafford jugando con el codo lastimado y Puka Nacua fuera; Jake Ferguson ya hizo trabajo ligero con rodillera, pero su regreso no está confirmado."
    }
   ]
  }

@@ -23,14 +23,6 @@
  },
  "keyDates": [
   {
-   "date": "2026-12-16",
-   "label": "Entran en vigor los términos de Etsy sobre entrenamiento de IA"
-  },
-  {
-   "date": "2026-12-16",
-   "label": "Genshin Impact 7.3"
-  },
-  {
    "date": "2026-12-17",
    "label": "Rebajas de invierno de Steam y votación final de los Steam Awards"
   },
@@ -181,6 +173,10 @@
    "label": "Estreno de Ice Age: Boiling Point"
   },
   {
+   "date": "2027-02-09",
+   "label": "Sale Rideshare Stimulator (PS5, Xbox Series y PC)"
+  },
+  {
    "date": "2027-02-11",
    "label": "Estreno en Japón de «ghost – end of night» (Madhouse)"
   },
@@ -285,11 +281,159 @@
    "label": "Estreno de «Spider-Man: Beyond the Spider-Verse» en cines e IMAX"
   },
   {
+   "date": "2027-06-30",
+   "label": "Sale Squadron 42 en PC"
+  },
+  {
    "date": "2027-07-22",
    "label": "Sale Corpse Party II: Darkness Distortion"
   }
  ],
  "editions": [
+  {
+   "id": "2026-12-17",
+   "label": "Jueves 17 dic 2026",
+   "summary": "Día movido en negocios: el fondo saudí PIF confirmó que EA se fusionará con Savvy Games Group para formar «Savvy Entertainment», con Andrew Wilson al frente. Squadron 42 por fin tiene fecha (30 de junio de 2027), The Witcher 4 pasó los 2 millones de listas de deseos y NVIDIA abrió Nemotron 3.5 Decision para agentes de IA. En animación no hubo novedades relevantes y en deportes fue jornada de descanso: el jueves arranca la Semana 15 de la NFL.",
+   "items": [
+    {
+     "topic": "gaming",
+     "date": "2026-12-16",
+     "tag": "Industria",
+     "lead": true,
+     "title": "EA y Savvy Games Group se fusionarán en «Savvy Entertainment»",
+     "summary": "El Fondo de Inversión Pública de Arabia Saudita confirmó que Electronic Arts y Savvy Games Group se unirán en una sola empresa dirigida por Andrew Wilson, actual CEO de EA; la marca EA seguirá existiendo dentro del nuevo grupo. La operación todavía necesita aprobación de los reguladores.",
+     "sources": [
+      {
+       "name": "Game Developer",
+       "url": "https://www.gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts"
+      },
+      {
+       "name": "Instant Gaming News",
+       "url": "https://news.instant-gaming.com/en/articles/23620-electronic-arts-is-set-to-be-integrated-into-savvy-games-to-form-savvy-entertainment"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-16",
+     "tag": "Fecha",
+     "title": "Squadron 42 sale el 30 de junio de 2027 en PC",
+     "summary": "Cloud Imperium anunció la fecha de la campaña para un jugador de Star Citizen con un tráiler nuevo; se podrá jugar en realidad virtual desde el lanzamiento y en el reparto están Mark Hamill, Gary Oldman y Henry Cavill. Ojo: el titular de la fuente dice 2026, pero el texto del anuncio indica 2027.",
+     "sources": [
+      {
+       "name": "Instant Gaming News",
+       "url": "https://news.instant-gaming.com/en/articles/23626-squadron-42-will-finally-be-released-on-june-30-2026"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-16",
+     "tag": "Récord",
+     "title": "The Witcher 4 supera los 2 millones de listas de deseos",
+     "summary": "CD Projekt RED duplicó en pocos días el millón que había anunciado tras su presentación en The Game Awards. El juego está previsto para 2028 en PS5, Xbox Series y PC.",
+     "sources": [
+      {
+       "name": "Instant Gaming News",
+       "url": "https://news.instant-gaming.com/en/articles/23549-upd-the-witcher-4-has-been-added-to-over-2-million-wish-lists-in-less-than-24-hours"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-16",
+     "tag": "Hardware",
+     "title": "Panic baja el precio de Playdate a 199 dólares",
+     "summary": "La consola portátil con manivela pasa de 229 a 199 dólares gracias a un acuerdo con Teenage Engineering, según Cabel Sasser. Por ahora el descuento solo aplica en Estados Unidos; Europa vendrá después.",
+     "sources": [
+      {
+       "name": "Game Developer",
+       "url": "https://www.gamedeveloper.com/console/panic-lowers-price-of-playdate-to-199"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-16",
+     "tag": "Blender",
+     "lead": true,
+     "title": "Animo, el kit gratuito de animación de Maya, llega a Blender",
+     "summary": "Ehsan Bayat portó casi todas las herramientas de Animo a Blender, incluida una herramienta de capas de animación que Blender no trae de fábrica, además del selector Pickify. Es gratis incluso para uso comercial y se descarga desde Gumroad.",
+     "sources": [
+      {
+       "name": "80 Level",
+       "url": "https://80.lv/articles/make-blender-animation-easier-with-these-free-tools"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-16",
+     "tag": "Add-on",
+     "title": "UVPackmaster 4 empaca miles de islas UV usando CPU y todas las GPU",
+     "summary": "La nueva versión del add-on para Blender agrega grupos de UV con densidad de texel por isla, apilado, orden por tiles UDIM y scripts en Python. Funciona en Windows, Linux y Mac desde Blender 2.93 y se vende en tres licencias (individual, estudio pequeño y equipo).",
+     "sources": [
+      {
+       "name": "80 Level",
+       "url": "https://80.lv/articles/pack-thousands-of-uv-islands-in-seconds-with-this-engine-accelerated-blender-add-on"
+      }
+     ]
+    },
+    {
+     "topic": "ux",
+     "date": "2026-12-15",
+     "tag": "Figma",
+     "lead": true,
+     "title": "El agente de Figma suma memoria por archivo, control de modelo y menciones en comentarios",
+     "summary": "Figma agrupó sus novedades de diciembre para el agente: elegir modelo y nivel de esfuerzo, descubrir skills y plugins, poner prompts en cola, importar skills de terceros vía su servidor MCP, adjuntar video y llamar a @Figma desde un comentario. La memoria entre chats del mismo archivo y los comentarios llegan de forma gradual en las próximas semanas.",
+     "sources": [
+      {
+       "name": "Releasebot (notas de Figma)",
+       "url": "https://releasebot.io/updates/figma"
+      },
+      {
+       "name": "Figma Release Notes",
+       "url": "https://www.figma.com/release-notes/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-16",
+     "tag": "NVIDIA",
+     "lead": true,
+     "title": "NVIDIA lanza Nemotron 3.5 Decision, un modelo abierto para que los agentes decidan",
+     "summary": "Es un modelo de 8 mil millones de parámetros que en vez de redactar texto da una probabilidad para cada opción, útil para revisar si una llamada a herramienta es segura o para enrutar tareas entre modelos. NVIDIA habla de unos 18 ms de latencia, aunque aún no hay pruebas independientes.",
+     "sources": [
+      {
+       "name": "Creati.ai",
+       "url": "https://creati.ai/ai-news/2026-12-16/nvidia-releases-nemotron-3-5-decision-model-for-faster-ai-agent-routing-and-safety-checks/"
+      },
+      {
+       "name": "NVIDIA Developer Blog",
+       "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-15",
+     "tag": "Gemini",
+     "title": "El agente de Gemini que usa la computadora pasa al plan gratuito",
+     "summary": "Google abrió sin costo, en inglés, su agente que navega y opera apps en una ventana virtual para usuarios de Estados Unidos, India, Japón y Corea del Sur. Además, Gemini para Mac ya se conecta con Calendario, Mail, Mensajes, Notas y Recordatorios, y pide confirmación antes de enviar o guardar.",
+     "sources": [
+      {
+       "name": "AI Weekly",
+       "url": "https://aiweekly.co/alerts/gemini-computer-use-goes-free-in-us-india-japan-south-korea"
+      },
+      {
+       "name": "9to5Google",
+       "url": "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/"
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-16",
    "label": "Miércoles 16 dic 2026",
@@ -2600,137 +2744,10 @@
      ]
     }
    ]
-  },
-  {
-   "id": "2026-12-03",
-   "label": "Jueves 3 dic 2026",
-   "summary": "Liverpool se salvó en el descuento: Barcola le dio el 2–1 ante el Sunderland al 95' y los Reds suben al tercer lugar; hoy Rayados recibe a Chivas (21:00 h) en la ida de semifinales, y en Toluca–Cruz Azul los Diablos ganaban 2–0 al medio tiempo. En gaming, State of Decay 3 ya tiene fecha de acceso anticipado y TIME eligió a GTA VI como juego del año. Google presentó Gemini 4 Live y «Wildwood» ganó en el National Board of Review. Día tranquilo en diseño UI/UX.",
-   "items": [
-    {
-     "topic": "gaming",
-     "date": "2026-12-02",
-     "tag": "Fecha",
-     "lead": true,
-     "title": "State of Decay 3 entra en acceso anticipado el 2 de marzo de 2027, ya sin Xbox",
-     "summary": "Seis años después de su anuncio, el juego de zombis de Undead Labs tendrá acceso anticipado en PC (Steam y Microsoft Store) el 2 de marzo. Tras la separación del estudio de Xbox, ahora lo publica Secret Mode; las versiones de PS5 y Xbox Series llegarán con el lanzamiento completo.",
-     "sources": [
-      {
-       "name": "Gematsu",
-       "url": "https://www.gematsu.com/2026/12/state-of-decay-3-launches-in-early-access-for-pc-on-march-2-2027"
-      },
-      {
-       "name": "Pure Xbox",
-       "url": "https://www.purexbox.com/news/2026/12/state-of-decay-3-gets-early-access-release-date-and-new-publisher-following-xbox-split"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-01",
-     "tag": "Listas GOTY",
-     "title": "TIME elige a GTA VI como el mejor juego de 2026",
-     "summary": "La revista coronó a Grand Theft Auto VI, seguido de 007 First Light y Cairn. En su top 10 también aparecen The Blood of Dawnwalker, Control Resonant, Castlevania: Belmont's Curse, Marvel Tokon, Resident Evil Requiem, Marvel's Wolverine y Lego Batman: Legacy of the Dark Knight.",
-     "sources": [
-      {
-       "name": "TIME",
-       "url": "https://time.com/article/2026/12/01/the-10-best-video-games-of-2026/"
-      },
-      {
-       "name": "My Nintendo News",
-       "url": "https://mynintendonews.com/2026/12/02/time-magazines-top-10-games-of-2026/"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-02",
-     "tag": "Tráiler",
-     "title": "El juego de Iron Man de Motive estrena su primer tráiler hoy jueves",
-     "summary": "EA y Motive mostrarán el tráiler de presentación de Marvel's Iron Man este jueves 3 a las 10:00 h (centro de México), tras un adelanto de Tony Stark poniéndose la armadura. Es un juego para un jugador hecho en Unreal Engine 5 y todavía no tiene fecha de salida.",
-     "sources": [
-      {
-       "name": "Game Informer",
-       "url": "https://gameinformer.com/2026/12/02/reveal-trailer-for-motives-iron-man-game-debuts-tomorrow"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-12-01",
-     "tag": "Blender",
-     "lead": true,
-     "title": "Flo-Dynamics: un add-on de Blender con nueve simuladores físicos en GPU",
-     "summary": "El supervisor de VFX Theodor Flo-Groneboom lanzó un add-on nodal que reúne partículas, tela, cuerpos blandos, líquidos, arena y nieve, destrucción y humo o fuego, y exporta a USD u OpenVDB. Funciona con Blender 5.2 en Windows y Linux, pide una tarjeta NVIDIA RTX 30 o superior y cuesta 99 dólares la licencia individual.",
-     "sources": [
-      {
-       "name": "CG Channel",
-       "url": "https://www.cgchannel.com/2026/12/check-out-neat-new-blender-multiphysics-add-on-flo-dynamics/"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-02",
-     "tag": "Premios",
-     "lead": true,
-     "title": "«Wildwood», de LAIKA, gana el premio a mejor película animada del National Board of Review",
-     "summary": "La cinta en stop-motion dirigida por Travis Knight se suma a la carrera de premios con este primer reconocimiento de la temporada. El NBR eligió Project Hail Mary como mejor película del año; la gala será el 12 de enero.",
-     "sources": [
-      {
-       "name": "Animation Magazine",
-       "url": "https://www.animationmagazine.net/2026/12/national-board-of-review-names-wildwood-2026s-best-animated-feature/"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-02",
-     "tag": "Anime",
-     "title": "«The One Piece», el nuevo anime de WIT Studio, llega a Netflix el 4 de febrero",
-     "summary": "Netflix publicó el tráiler principal de esta nueva adaptación, dirigida por Masashi Koizuka, cuya primera temporada cubre unos 50 capítulos del manga en siete episodios que se estrenan juntos. Llega con el nuevo apartado de anime de la plataforma, que además empezó a publicar listas mensuales de lo más visto.",
-     "sources": [
-      {
-       "name": "Animation Magazine",
-       "url": "https://www.animationmagazine.net/2026/12/the-one-piece-sets-sail-for-netflixs-new-anime-hub-with-date-trailer-reveal/"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-02",
-     "tag": "Voz y traducción",
-     "lead": true,
-     "title": "Google lanza Gemini 4 Live y un traductor de voz más rápido antes de sus lentes inteligentes",
-     "summary": "Gemini 4 Live empieza a responder en unos 0.4 segundos, y un nuevo modelo de traducción hablada, que llegará a Google Translate y Meet, arranca en menos de 2 segundos. Ambos preparan el terreno para los lentes Intelligent Eyewear, con bocinas y sin pantalla, que salen el 10 de diciembre desde 395 dólares.",
-     "sources": [
-      {
-       "name": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/technology/article/google-rolls-out-faster-voice-and-translation-models-ahead-of-smart-glasses-launch-190719860.html"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-02",
-     "tag": "Agentes",
-     "title": "AWS presenta Context y Greenlight para que los agentes entiendan los datos y respeten reglas",
-     "summary": "En la keynote de datos e IA de re:Invent, Swami Sivasubramanian mostró AWS Context, que traduce el significado de los datos de una empresa a un grafo que los agentes consultan por MCP, y Greenlight, en vista previa, que convierte reglas escritas en lenguaje natural en candados verificables que bloquean acciones prohibidas.",
-     "sources": [
-      {
-       "name": "DEV Community (AWS Builders)",
-       "url": "https://dev.to/aws-builders/aws-reinvent-2026-day-3-what-aws-context-and-greenlight-mean-for-business-3i4a"
-      },
-      {
-       "name": "SiliconANGLE",
-       "url": "https://siliconangle.com/2026/12/02/proof-beats-promises-five-takeaways-from-matt-garmans-aws-reinvent-keynote/"
-      }
-     ]
-    }
-   ]
   }
  ],
  "sports": {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "intro": "Tabla general y resultados de cada liga. Los resultados se acumulan cada noche y las ligas siguen de una temporada a la siguiente (la Liga MX pasa del Apertura al Clausura). Las jornadas anteriores al 3 de noviembre no están cargadas.",
   "leagues": [
    {

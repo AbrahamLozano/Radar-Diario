@@ -23,22 +23,6 @@
  },
  "keyDates": [
   {
-   "date": "2026-12-17",
-   "label": "Rebajas de invierno de Steam y votación final de los Steam Awards"
-  },
-  {
-   "date": "2026-12-17",
-   "label": "Reina, de Tekken, llega a Fatal Fury: City of the Wolves"
-  },
-  {
-   "date": "2026-12-17",
-   "label": "49ers en Chargers, 19:15 h (Thursday Night Football, Semana 15)"
-  },
-  {
-   "date": "2026-12-17",
-   "label": "Sale PaperPop, app web de animación a mano de Aaron Blaise"
-  },
-  {
    "date": "2026-12-18",
    "label": "ArtStation Marketplace deja de aceptar pedidos"
   },
@@ -79,6 +63,10 @@
    "label": "Gala de los Critics Choice Awards, Santa Mónica"
   },
   {
+   "date": "2027-01-04",
+   "label": "Terminan las rebajas de invierno de Steam"
+  },
+  {
    "date": "2027-01-06",
    "label": "Entran en vigor las nuevas reglas de la eShop de Nintendo"
   },
@@ -96,8 +84,7 @@
   },
   {
    "date": "2027-01-08",
-   "label": "Arranca el Clausura 2027; rival y horario de Rayados en la J1 por confirmar",
-   "approx": true
+   "label": "Arranca el Clausura 2027 de la Liga MX"
   },
   {
    "date": "2027-01-09",
@@ -106,6 +93,10 @@
   {
    "date": "2027-01-10",
    "label": "Gala de los Globos de Oro (Beverly Hilton, conduce Nikki Glaser)"
+  },
+  {
+   "date": "2027-01-10",
+   "label": "Pachuca vs Rayados, 20:00 h (Liga MX, Clausura 2027 J1, Estadio Hidalgo)"
   },
   {
    "date": "2027-01-13",
@@ -193,6 +184,10 @@
    "label": "25.ª entrega de los VES Awards (Beverly Hilton)"
   },
   {
+   "date": "2027-02-18",
+   "label": "Sale Persona 4 Revival"
+  },
+  {
    "date": "2027-02-19",
    "label": "Estreno de CoComelon: The Movie"
   },
@@ -261,6 +256,10 @@
    "label": "Primer gameplay de Divinity en PAX East (del 22 al 25 de abril)"
   },
   {
+   "date": "2027-04-23",
+   "label": "Sale Mega Man: Dual Override"
+  },
+  {
    "date": "2027-04-29",
    "label": "Sale Lords of the Fallen II"
   },
@@ -290,6 +289,211 @@
   }
  ],
  "editions": [
+  {
+   "id": "2026-12-18",
+   "label": "Viernes 18 dic 2026",
+   "summary": "GTA VI ya tiene el mejor lanzamiento de la historia en EE. UU. según Circana, y Makoto Shinkai reveló su nueva película, «Window between us», para 2027. Figma llevó su agente a Slack y Google lanzó Gemini Live 1 para conversaciones de voz. En desarrollo 3D no hubo novedades relevantes; en deportes, Rayados ya conoce su debut del Clausura 2027 (en Pachuca, el 10 de enero) y Jake Ferguson volvió a entrenar con los Vaqueros.",
+   "items": [
+    {
+     "topic": "gaming",
+     "date": "2026-12-17",
+     "tag": "Ventas",
+     "lead": true,
+     "title": "GTA VI firma el mejor lanzamiento de la historia en Estados Unidos",
+     "summary": "Según Mat Piscatella, de Circana, GTA VI ya es el juego más vendido de 2026 en EE. UU. y el más vendido de todos los tiempos en PS5 y Xbox Series en su primer mes. El gasto en videojuegos de noviembre llegó a 7,140 millones de dólares, 31 % más que hace un año y por encima del récord de noviembre de 2020.",
+     "sources": [
+      {
+       "name": "Instant Gaming News (datos de Circana)",
+       "url": "https://news.instant-gaming.com/en/articles/23645-gta-vi-is-the-best-launch-in-history-in-the-u-s"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-16",
+     "tag": "The Game Awards",
+     "title": "Bloomberg: Keighley le pidió a Saber pagar para mantener el tráiler filtrado de KOTOR Remake",
+     "summary": "De acuerdo con Bloomberg, el tráiler de Star Wars: KOTOR Remake iba a cerrar The Game Awards, pero tras filtrarse se movió y a Saber le habrían pedido pagar por el penúltimo lugar. El director de Saber dijo que «hasta ahora» no han pagado nada; el tráiler sí salió y el remake ya superó el millón de listas de deseos.",
+     "sources": [
+      {
+       "name": "This Week in Videogames",
+       "url": "https://thisweekinvideogames.com/news/geoff-keighley-reportedly-asked-saber-to-pay-to-keep-leaked-star-wars-knights-of-the-old-republic-kotor-remake-trailer-in-the-2026-game-awards/"
+      },
+      {
+       "name": "Instant Gaming News (1 millón de wishlists)",
+       "url": "https://news.instant-gaming.com/en/articles/23644-star-wars-knights-of-the-old-republic-remake-has-been-added-to-a-million-wishlists"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-17",
+     "tag": "Anuncio",
+     "title": "Falcom anuncia Trails beyond the Horizon II y remakes de Sky the 3rd y Trails from Zero",
+     "summary": "Nihon Falcom presentó la secuela de Trails beyond the Horizon para PS5, Switch 2 y PC. También confirmó remakes completos de Trails in the Sky the 3rd y Trails from Zero, todavía sin plataformas ni fechas.",
+     "sources": [
+      {
+       "name": "Gematsu (Trails beyond the Horizon II)",
+       "url": "https://gematsu.com/2026/12/the-legend-of-heroes-trails-beyond-the-horizon-ii-announced-for-ps5-switch-2-and-pc"
+      },
+      {
+       "name": "Gematsu (remakes)",
+       "url": "https://gematsu.com/2026/12/the-legend-of-heroes-trails-in-the-sky-the-3rd-and-the-legend-of-heroes-trails-from-zero-remakes-announced"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-17",
+     "tag": "Demo",
+     "title": "Stranger Than Heaven estrena demo gratuita en PS5 y Xbox Series",
+     "summary": "SEGA y RGG Studio publicaron una «Prologue Demo» gratis del nuevo juego de los creadores de Yakuza; en Steam llegará más adelante. El juego completo sale el 15 de enero de 2027.",
+     "sources": [
+      {
+       "name": "Gematsu",
+       "url": "https://gematsu.com/2026/12/stranger-than-heaven-prologue-demo-now-available-for-ps5-xbox-series"
+      },
+      {
+       "name": "Instant Gaming News",
+       "url": "https://news.instant-gaming.com/en/articles/23642-stranger-than-heaven-gets-a-free-prologue-demo-on-consoles"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-17",
+     "tag": "Anime",
+     "lead": true,
+     "title": "Makoto Shinkai revela su nueva película: «Window between us»",
+     "summary": "El director de Your Name y Suzume presentó su octavo largometraje, que llegará a los cines de Japón en 2027 con CoMix Wave Films y TOHO. La protagonista, Inaho, una chica que vive sola con su padre, tendrá la voz de Kurumi Inagaki, elegida entre unas 1,400 audiciones. Crunchyroll y Sony la distribuirán fuera de Asia.",
+     "sources": [
+      {
+       "name": "AWN",
+       "url": "https://www.awn.com/news/makoto-shinkai-goes-200-million-kilometers-home-window-between-us"
+      },
+      {
+       "name": "Anime Corner (contexto del anuncio)",
+       "url": "https://animecorner.me/makoto-shinkais-new-anime-movie-to-be-revealed-on-december-17/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-17",
+     "tag": "Premios",
+     "title": "PETA nombra a Pixar su empresa del año 2026",
+     "summary": "La organización reconoció a Pixar por «Hoppers», «Toy Story 5» (con el cerdito Jimmy Dean) y el corto «Mother's Nature». Destaca a «Hoppers», cuya protagonista lucha por liberar animales enjaulados y salvar un hábitat silvestre.",
+     "sources": [
+      {
+       "name": "Animation Magazine",
+       "url": "https://www.animationmagazine.net/2026/12/pixar-named-petas-2026-company-of-the-year/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-16",
+     "tag": "IA",
+     "title": "Llegan a Roku tres especiales navideños hechos con ayuda de IA",
+     "summary": "MASSIVE y CapCut produjeron tres especiales con el modelo Seedance de ByteDance y más de 50 artistas. Se estrenan gratis el 24 de diciembre en Fairground TV, un ejemplo de hacia dónde empuja la IA a la producción animada de bajo costo.",
+     "sources": [
+      {
+       "name": "AWN",
+       "url": "https://www.awn.com/news/3-free-ai-assisted-christmas-specials-massive-capcut-hit-roku"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-16",
+     "tag": "Iberoamérica",
+     "mx": true,
+     "title": "Los Premios Quirino estrenan área de industria y abren su 10.º foro en Tenerife",
+     "summary": "Los premios de la animación iberoamericana, donde compiten producciones de México y Latinoamérica, recibieron una cifra récord de 276 obras. Además lanzan un brazo de industria y abren el registro anticipado de su foro hasta el 13 de enero.",
+     "sources": [
+      {
+       "name": "AWN",
+       "url": "https://www.awn.com/news/quirino-awards-launch-industry-arm-open-10th-tenerife-forum"
+      }
+     ]
+    },
+    {
+     "topic": "ux",
+     "date": "2026-12-16",
+     "tag": "Figma",
+     "lead": true,
+     "title": "El agente de Figma ya trabaja dentro de Slack",
+     "summary": "Al mencionar a @Figma en un canal o hilo de Slack, el agente puede aplicar comentarios a un archivo, crear un prototipo, resumir la conversación en un tablero de FigJam o encontrar archivos. Requiere que el administrador instale o actualice la app de Figma para Slack y consume créditos de IA.",
+     "sources": [
+      {
+       "name": "Releasebot (notas de Figma)",
+       "url": "https://releasebot.io/updates/figma"
+      },
+      {
+       "name": "Figma (notas de versión)",
+       "url": "https://www.figma.com/release-notes/"
+      }
+     ]
+    },
+    {
+     "topic": "ux",
+     "date": "2026-12-16",
+     "tag": "Sistemas de diseño",
+     "title": "Figma amplía la gestión de guías para sus agentes",
+     "summary": "Las guías de una biblioteca ahora se pueden editar directamente, dejar que el agente las actualice o administrar en lote desde el servidor MCP de Figma. Los cambios deben publicarse con la biblioteca antes de que los agentes los usen.",
+     "sources": [
+      {
+       "name": "Releasebot (notas de Figma)",
+       "url": "https://releasebot.io/updates/figma"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-16",
+     "tag": "Voz",
+     "lead": true,
+     "title": "Google lanza Gemini Live 1 y prueba Gemini Live Duplex 1",
+     "summary": "Gemini Live 1 es un modelo de conversación por voz listo para producción, con más de 70 idiomas y 2,000 voces, disponible en la API de Gemini y Google AI Studio. Duplex 1, experimental y sobre todo en inglés, puede ver, escuchar y hablar al mismo tiempo.",
+     "sources": [
+      {
+       "name": "Google DeepMind",
+       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+      },
+      {
+       "name": "AI Daily Digest (DEV)",
+       "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-17-2026-deepmind-ships-gemini-titanium-replit-buys-cline-and-samsung-4498"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-16",
+     "tag": "Educación",
+     "title": "Las escuelas podrán usar Google sin AI Overviews",
+     "summary": "Como parte de un acuerdo con la FTC por el uso de Gemini por menores de 13 años, los administradores escolares podrán elegir una versión del buscador sin AI Overviews, AI Mode ni Lens en los próximos meses. Los padres tendrán controles parecidos en Family Link.",
+     "sources": [
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-16",
+     "tag": "Programación",
+     "title": "Replit compra Cline y promete mantenerlo de código abierto",
+     "summary": "La compra se hizo en acciones y, según reportes, cerca de la última valuación de Cline (110 millones de dólares). Replit se compromete a mantener el agente de código bajo licencia Apache 2.0; Cline reporta más de 15 millones de descargas.",
+     "sources": [
+      {
+       "name": "AI Daily Digest (DEV)",
+       "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-17-2026-deepmind-ships-gemini-titanium-replit-buys-cline-and-samsung-4498"
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-17",
    "label": "Jueves 17 dic 2026",
@@ -2521,233 +2725,10 @@
      ]
     }
    ]
-  },
-  {
-   "id": "2026-12-04",
-   "label": "Viernes 4 dic 2026",
-   "summary": "Toluca le pegó 2–1 al campeón Cruz Azul en la ida de semifinales y el Tottenham empató 1–1 con el Fulham. Rayados y Chivas empataron 0–0 en el BBVA, así que Monterrey está obligado a ganar el domingo en el Akron; los Chiefs vencieron 17–10 a los Rams. En gaming, Activision compró Methodical Games para hacer el próximo Halo y Marvel's Iron Man mostró su primer tráiler rumbo a 2027. Skydance prepara recortes de hasta 8,000 empleos en Warner Bros., Unity abrió la beta de Spark y los «dots» de ChatGPT llegan a todo el mundo.",
-   "items": [
-    {
-     "topic": "gaming",
-     "date": "2026-12-03",
-     "tag": "Estudios",
-     "lead": true,
-     "title": "Activision compra Methodical Games y le encarga el próximo Halo",
-     "summary": "Activision adquirió Methodical Games, un estudio de Raleigh (Carolina del Norte) que será el equipo dedicado a la saga y desarrollará la siguiente entrega de Halo. Lo dirige Frank Gigliotti, con pasado en Infinity Ward, Respawn y Epic, y su equipo reúne veteranos de Halo, Gears of War, Titanfall y Destiny. No hay plataformas ni fecha; llega después de que Microsoft pasara la franquicia a Activision.",
-     "sources": [
-      {
-       "name": "Gematsu",
-       "url": "https://www.gematsu.com/2026/12/activision-acquires-methodical-games-to-develop-next-halo-game"
-      },
-      {
-       "name": "Wccftech",
-       "url": "https://wccftech.com/next-halo-developer-methodical-games-activision/"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-03",
-     "tag": "Tráiler",
-     "title": "Marvel's Iron Man se deja ver: Chicago abierto, Obadiah Stane y llegada en 2027",
-     "summary": "El primer tráiler del juego de Motive muestra a Tony Stark volando sobre un Chicago de mundo abierto, ajustando su armadura y peleando con repulsores, misiles y el unirrayo, con Rhodey y Obadiah Stane en escena. Saldrá en 2027 para PC, PS5 y Xbox Series sin fecha exacta; el gameplay completo se verá en un «Iron Man Direct» el 20 de enero.",
-     "sources": [
-      {
-       "name": "Game Rant",
-       "url": "https://gamerant.com/marvel-iron-man-release-date-confirmed-trailer/"
-      },
-      {
-       "name": "Gamereactor",
-       "url": "https://www.gamereactor.eu/marvels-iron-man-reveal-trailer-2027-iron-man-direct/"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-03",
-     "tag": "The Game Awards",
-     "title": "Keighley insinúa The Witcher en The Game Awards; Guilty Gear y NAKWON confirman anuncios",
-     "summary": "Geoff Keighley pidió a los fans de The Witcher estar atentos a la gala del 10 de diciembre y la cuenta de la saga le contestó con un GIF, aunque CD Projekt Red no ha confirmado nada de The Witcher 4. Lo que sí es seguro: Guilty Gear -Strive- presentará ahí a su siguiente personaje invitado y NAKWON: Last Paradise estrenará tráiler con fechas de nuevas pruebas.",
-     "sources": [
-      {
-       "name": "Gaming Route",
-       "url": "https://gamingroute.com/witcher-4-game-awards-2026-tease/"
-      },
-      {
-       "name": "NeoTeo",
-       "url": "https://www.neoteo.com/en/the-game-awards-2026-nakwon-and-guilty-gear-announcements"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-12-02",
-     "tag": "Unity · IA",
-     "lead": true,
-     "title": "Unity Spark, la herramienta para crear juegos con prompts, entra en beta cerrada",
-     "summary": "Unity abrió por invitación la beta de Spark, que genera juegos en el navegador a partir de instrucciones en texto, sin programar, y se conecta con la Asset Store para usar personajes, escenarios, efectos y sonidos. Los juegos se publican en Google Playground o Unity Play; fuera de EE. UU. se pide acceso desde la web de Spark con un Unity ID.",
-     "sources": [
-      {
-       "name": "MobileGamer.biz",
-       "url": "https://mobilegamer.biz/unity-spark-the-firms-ai-game-making-tool-is-now-in-closed-beta/"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-12-02",
-     "tag": "Herramientas",
-     "title": "JetBrains sube el precio de Rider y sus IDE a partir del 1 de febrero",
-     "summary": "Las suscripciones de Rider, muy usado con Unity y Unreal, pasan de 519 a 565 dólares al año, y el All Products Pack de 979 a 1,069. La empresa también abrió un programa de salidas voluntarias con indemnización y lo atribuye a cómo la IA está cambiando el desarrollo de software.",
-     "sources": [
-      {
-       "name": "GameFromScratch",
-       "url": "https://gamefromscratch.com/price-hikes-layoffs-at-jetbrains/"
-      },
-      {
-       "name": "JetBrains Blog",
-       "url": "https://blog.jetbrains.com/blog/2026/11/30/jetbrains-subscription-prices-will-increase-on-february-1-2027/"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-03",
-     "tag": "Industria",
-     "lead": true,
-     "title": "Skydance podría recortar hasta 8,000 empleos en Warner Bros. y reacomoda su animación",
-     "summary": "Según Los Angeles Times, Skydance anticipó a inversionistas que podría eliminar cerca de la mitad de los puestos de Warner Bros. en EE. UU. y Canadá para ahorrar al menos 6,000 millones de dólares al año. En animación, Bill Damaschke deja Warner Bros. Pictures Animation; Jennifer Dodge y Traci Balthazor supervisarán de forma interina los largometrajes animados de Warner y Paramount, y Michael Ouweleen queda al frente de Nickelodeon, Cartoon Network y Adult Swim.",
-     "sources": [
-      {
-       "name": "Cartoon Brew",
-       "url": "https://www.cartoonbrew.com/business/skydance-warner-bros-layoffs-270020.html"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-03",
-     "tag": "Latinoamérica",
-     "mx": true,
-     "title": "Apus Estudio, de Perú, paga sus proyectos propios animando para Marvel",
-     "summary": "El estudio limeño codirigió con Wild Comet Media las series web de Marvel «Fantastic Four: Adventures with H.E.R.B.I.E.» y «Jeff & His Super Hero Friends», con un estilo retro de finales de los noventa. Con esos encargos financia coproducciones con Chile, España, Uruguay y Brasil, como «Nimuendajú», que pasó por Annecy, y busca convertir en franquicia el comercial viral «Sol Segura».",
-     "sources": [
-      {
-       "name": "Cartoon Brew",
-       "url": "https://www.cartoonbrew.com/studios/apus-estudio-marvel-fantastic-four-sol-segura-269804.html"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-02",
-     "tag": "Stop-motion",
-     "title": "LAIKA abrirá un estudio de stop-motion dentro de la escuela de cine británica NFTS",
-     "summary": "El «Laika Studio» abrirá el próximo mes en la National Film and Television School, la escuela donde Nick Park creó a Wallace y Gromit. El acuerdo incluye una estancia pagada de tres meses en LAIKA para un egresado de animación, una residencia anual de un animador del estudio en la escuela y prácticas de tres semanas.",
-     "sources": [
-      {
-       "name": "Animation Magazine",
-       "url": "https://www.animationmagazine.net/2026/12/laika-and-nfts-announce-new-stop-motion-studio-international-talent-partnership/"
-      },
-      {
-       "name": "Cartoon Brew",
-       "url": "https://www.cartoonbrew.com/schools/laika-national-film-and-television-school-269947.html"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-02",
-     "tag": "VFX",
-     "title": "El World VFX Day transmitirá gratis 15 horas desde Dublín el 8 de diciembre",
-     "summary": "El día dedicado a los efectos visuales, en honor a Georges Méliès, tendrá más de 85 ponentes en YouTube, entre ellos Phil Tippett y Richie Baneham, además de directivos de ILM, DNEG, Framestore y Cinesite. Buen material para compartir con alumnos de VFX.",
-     "sources": [
-      {
-       "name": "Animation Magazine",
-       "url": "https://www.animationmagazine.net/2026/12/world-vfx-day-announces-featured-speakers-ahead-of-dec-8-event/"
-      }
-     ]
-    },
-    {
-     "topic": "ux",
-     "date": "2026-12-03",
-     "tag": "Comunidad",
-     "lead": true,
-     "title": "Layers, la comunidad de diseñadores, se rehace con proyectos, directorio y subida múltiple",
-     "summary": "La plataforma para compartir trabajo y armar portafolio estrenó una versión reconstruida: ahora se pueden subir varias imágenes a la vez, publicar proyectos y casos de estudio y buscar en un directorio de diseñadores. Suma secciones de noticias y recursos, con acceso gratuito.",
-     "sources": [
-      {
-       "name": "AlternativeTo",
-       "url": "https://alternativeto.net/news/2026/12/layers-rebuild-brings-projects-directory-and-image-uploads/"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-02",
-     "tag": "Agentes",
-     "lead": true,
-     "title": "Los «dots» de ChatGPT, agentes que trabajan por su cuenta, llegan a Plus en todo el mundo",
-     "summary": "Los dots corren en su propia computadora en la nube y se encargan de tareas continuas, como vigilar precios o dar seguimiento a pendientes, pidiendo tu aprobación cuando hace falta. Ya llegan de forma gradual a Plus, Pro, Business y Enterprise en todo el mundo, Europa incluida, y consumen los límites de uso del plan.",
-     "sources": [
-      {
-       "name": "The Next Web",
-       "url": "https://thenextweb.com/news/openai-dots-chatgpt-plus-worldwide-europe-wallet"
-      },
-      {
-       "name": "OpenAI Developer Community",
-       "url": "https://community.openai.com/t/dots-are-going-global-available-in-plus-pro-business-and-enterprise-worldwide/1424021"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-03",
-     "tag": "Educación",
-     "title": "Google y cuatro escuelas de negocios crean un observatorio sobre IA en la enseñanza",
-     "summary": "American University, Arizona State, UC Berkeley y Elon lanzaron con Google el AI in Education Observatory, que estudiará cómo cambia el aprendizaje ahora que los ensayos y exámenes para casa ya no muestran con fiabilidad lo que sabe el alumno. Medirán si la IA mejora el aprendizaje o solo acelera las tareas y diseñarán nuevas formas de evaluar; las primeras guías llegarían en el verano de 2027.",
-     "sources": [
-      {
-       "name": "Kogod School of Business",
-       "url": "https://kogod.american.edu/news/google-and-four-leading-business-schoolslaunch-the-ai-in-education-observatory-torethink-learning-in-the-age-of-ai"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-03",
-     "tag": "Modelos abiertos",
-     "title": "Google libera MedGemma 2, un modelo de salud que corre incluso en el celular",
-     "summary": "Basado en Gemma 4, llega en una versión 26B de mezcla de expertos para servidores y otra E4B para teléfonos y laptops sin conexión. Se descarga desde Hugging Face, Ollama o llama.cpp; Google aclara que es para desarrolladores y no sustituye el criterio clínico.",
-     "sources": [
-      {
-       "name": "Interesting Engineering",
-       "url": "https://interestingengineering.com/ai-robotics/google-medgemma-2-clinical-healthcare-tools"
-      },
-      {
-       "name": "NeoTeo",
-       "url": "https://www.neoteo.com/en/google-launches-medgemma-2-for-healthcare-ai-developers"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-02",
-     "tag": "Cine con IA",
-     "title": "«Gods Don't Give Gifts», largometraje generado con IA, llega a un cine de Los Ángeles",
-     "summary": "La película del youtuber Gossip Goblin, con apoyo de Fable Studios, inicia una temporada limitada antes de su estreno amplio a finales de enero. Las voces son de actores, y la Academia la declaró no elegible para el Oscar de animación.",
-     "sources": [
-      {
-       "name": "The Brief",
-       "url": "https://www.thebrief.news/en/standard/article/49512/ai-generated-feature-gods-dont-give-gifts-opens-in-los-angeles-ahead-of-january-release"
-      }
-     ]
-    }
-   ]
   }
  ],
  "sports": {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "intro": "Tabla general y resultados de cada liga. Los resultados se acumulan cada noche y las ligas siguen de una temporada a la siguiente (la Liga MX pasa del Apertura al Clausura). Las jornadas anteriores al 3 de noviembre no están cargadas.",
   "leagues": [
    {
@@ -2764,7 +2745,7 @@
       "label": "Liguilla (cuartos de final)"
      }
     ],
-    "note": "Final del Apertura 2026: Chivas ganaba 1–0 en los 90 minutos, Paradela empató en el alargue y Alvarado puso el 2–1 al 107', pero el global quedó 3–3 y Cruz Azul ganó la tanda de penales 5–4. El Clausura 2027 arranca el viernes 8 de enero y termina el 30 de mayo; el calendario de la J1 está por confirmarse.",
+    "note": "Final del Apertura 2026: Chivas ganaba 1–0 en los 90 minutos, Paradela empató en el alargue y Alvarado puso el 2–1 al 107', pero el global quedó 3–3 y Cruz Azul ganó la tanda de penales 5–4. El Clausura 2027 arranca el viernes 8 de enero y termina el 30 de mayo; Rayados debuta el domingo 10 de enero en el Estadio Hidalgo ante Pachuca.",
     "standings": [
      {
       "pos": 1,
@@ -3215,7 +3196,14 @@
     "next": {
      "label": "Clausura 2027 · Jornada 1",
      "dates": "8–11 ene",
-     "games": []
+     "games": [
+      {
+       "date": "2027-01-10",
+       "time": "20:00",
+       "home": "Pachuca",
+       "away": "Monterrey"
+      }
+     ]
     },
     "extra": "Cruz Azul es bicampeón: ganó 2–1 la ida en el Banorte, perdió 2–1 la vuelta en tiempo extra en el Akron (Castillo y Alvarado; Paradela) y se impuso 5–4 en penales, con el disparo decisivo de Christian Ebere. Chivas, líder general, se quedó con el subcampeonato. Rayados cayó en semifinales y vuelve en el Clausura 2027.",
     "sources": [
@@ -3250,6 +3238,10 @@
      {
       "name": "Claro Sports (fechas del Clausura 2027)",
       "url": "https://www.clarosports.com/futbol/liga-mx/sin-jornadas-dobles-la-liga-mx-confirma-las-fechas-de-inicio-y-final-del-clausura-2027/"
+     },
+     {
+      "name": "Excélsior (calendario de Rayados, Clausura 2027)",
+      "url": "https://www.excelsior.com.mx/deportes/rayados-debuta-pachuca-jugara-clausura-2027"
      }
     ]
    },
@@ -7367,7 +7359,7 @@
       }
      ]
     },
-    "note": "Jacksonville (9–4) cerró la Semana 14 con un 27–9 sobre Pittsburgh en el Monday Night: corrió bien con Bhayshul Tuten y J. K. Dobbins, y su defensa le negó touchdowns a los Steelers, que solo anotaron goles de campo. Los Jaguars pueden amarrar el Sur de la AFC si ganan en Houston el domingo. Los Bills (11–2) y los 49ers (12–1) siguen al frente de cada conferencia. Siembras aproximadas por porcentaje.",
+    "note": "Semana 15 en curso: al cierre de esta edición, los 49ers le ganaban 28–7 a los Chargers en el tercer cuarto del Thursday Night Football, con tres pases de touchdown de Brock Purdy; el resultado final se cargará mañana. Jacksonville (9–4) viene de vencer 27–9 a Pittsburgh y puede amarrar el Sur de la AFC el domingo en Houston. Siembras aproximadas por porcentaje.",
     "sources": [
      {
       "name": "ESPN (Jaguars 27–9 Steelers)",
@@ -7436,6 +7428,14 @@
      {
       "name": "NBC Sports (Jaguars 17–6 al medio)",
       "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jaguars-run-by-steelers-in-first-half-lead-17-6"
+     },
+     {
+      "name": "SI (reporte de lesiones de Dallas, Semana 15)",
+      "url": "https://www.si.com/nfl/cowboys/onsi/dallas-cowboys-week-15-injury-report-positive-boost-los-angeles-rams"
+     },
+     {
+      "name": "NBC Sports (Purdy pone 28–7 a los 49ers)",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdys-third-touchdown-pass-gives-49ers-28-7-lead-over-chargers"
      }
     ]
    }
@@ -7449,7 +7449,7 @@
      "ligamx"
     ],
     "color": "oklch(72% 0.13 252)",
-    "note": "Eliminado en semifinales: empató 1–1 en el Akron (global 1–1) y Chivas avanzó por su mejor posición en la tabla. Jugó con diez desde el minuto 5 por la expulsión de Fidel Ambriz; Stefan Medina anotó al 17' y José Castillo empató en el descuento del primer tiempo. Su próximo torneo es el Clausura 2027, en enero."
+    "note": "Eliminado en semifinales del Apertura 2026 por Chivas, que avanzó por mejor posición tras el 1–1 global. Ya conoce su camino en el Clausura 2027: debuta el domingo 10 de enero a las 20:00 h en el Estadio Hidalgo ante Pachuca y recibe al Atlas en el BBVA el sábado 16."
    },
    {
     "team": "Liverpool",
@@ -7470,7 +7470,7 @@
      "nfl"
     ],
     "color": "oklch(80% 0.05 245)",
-    "note": "Con 5–8, necesita ganar sus cuatro partidos restantes y ayuda de otros para soñar con playoffs. Visita el domingo 20 (15:25 h) a unos Rams que perdieron dos seguidos, con Stafford jugando con el codo lastimado y Puka Nacua fuera; Jake Ferguson ya hizo trabajo ligero con rodillera, pero su regreso no está confirmado."
+    "note": "Con 5–8, necesita ganar sus cuatro partidos restantes y ayuda para soñar con playoffs. Buena noticia antes de visitar a los Rams el domingo 20 (15:25 h): Jake Ferguson, fuera desde la Semana 9 por lesión de rodilla, entrenó de forma limitada el jueves, y Quinnen Williams, Tyler Booker y Broderick Jones practicaron completos; KaVontae Turpin (dedo del pie) no entrenó."
    }
   ]
  }

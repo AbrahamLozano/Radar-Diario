@@ -23,32 +23,16 @@
  },
  "keyDates": [
   {
-   "date": "2026-12-18",
-   "label": "ArtStation Marketplace deja de aceptar pedidos"
-  },
-  {
-   "date": "2026-12-18",
-   "label": "Estreno de Avengers: Doomsday en cines"
-  },
-  {
-   "date": "2026-12-18",
-   "label": "Estreno de «Ray Gunn», de Brad Bird, en Netflix"
-  },
-  {
-   "date": "2026-12-18",
-   "label": "Estreno de «Coyote vs. Acme» en Paramount+"
-  },
-  {
-   "date": "2026-12-18",
-   "label": "Última función de ANIMASIVO en CDMX: nueve cortos mexicanos (Granada Semillero de Arte, 16:00 h)"
-  },
-  {
    "date": "2026-12-19",
    "label": "Liverpool vs Tottenham, 11:30 h (Premier, J16)"
   },
   {
    "date": "2026-12-20",
    "label": "Rams vs Vaqueros, 15:25 h (NFL, Semana 15, CBS)"
+  },
+  {
+   "date": "2026-12-22",
+   "label": "Nintendo Direct de la película de The Legend of Zelda, 8:00 h"
   },
   {
    "date": "2026-12-29",
@@ -260,6 +244,10 @@
    "label": "Sale Mega Man: Dual Override"
   },
   {
+   "date": "2027-04-27",
+   "label": "Sale Injustice 3 (PS5, Xbox Series, Switch 2 y PC)"
+  },
+  {
    "date": "2027-04-29",
    "label": "Sale Lords of the Fallen II"
   },
@@ -289,6 +277,230 @@
   }
  ],
  "editions": [
+  {
+   "id": "2026-12-19",
+   "label": "Sábado 19 dic 2026",
+   "summary": "IO Interactive confirma la secuela de 007 First Light y Nintendo anuncia un Direct de la película de Zelda para el martes 22. En animación, Japón prepara una agencia para impulsar el anime y frenar la piratería, y Colombia será país invitado de Annecy 2027. En IA, Mistral abre sus modelos Mistral 5 y Claude suma dictado en cualquier app; en deportes, los 49ers ganaron el jueves y hoy Liverpool recibe al Tottenham.",
+   "items": [
+    {
+     "topic": "gaming",
+     "date": "2026-12-18",
+     "tag": "Anuncio",
+     "lead": true,
+     "title": "007 First Light tendrá secuela",
+     "summary": "IO Interactive y Amazon MGM Studios confirmaron que ya trabajan en un segundo juego de James Bond. El estudio lo justifica con la buena recepción de crítica y ventas que tuvo First Light desde su salida en mayo de 2026.",
+     "sources": [
+      {
+       "name": "Instant Gaming News",
+       "url": "https://news.instant-gaming.com/en/articles/23672-007-first-light-will-have-a-sequel"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-18",
+     "tag": "Nintendo",
+     "title": "Nintendo hará un Direct de la película de Zelda el 22 de diciembre",
+     "summary": "La presentación mostrará nuevas imágenes de la película de acción real de The Legend of Zelda, que llega a cines en abril de 2027. Será el martes 22 a las 8:00 h del centro de México.",
+     "sources": [
+      {
+       "name": "Instant Gaming News",
+       "url": "https://news.instant-gaming.com/en/articles/23671-a-the-legend-of-zelda-movie-direct-will-take-place-on-december-22"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-18",
+     "tag": "Ventas",
+     "title": "Persona 3 Reload supera los 4 millones de copias",
+     "summary": "Atlus anunció que el remake de 2024 ya rebasó los cuatro millones de unidades vendidas en todo el mundo. El juego cumple tres años en febrero, poco antes de la salida de Persona 4 Revival.",
+     "sources": [
+      {
+       "name": "Instant Gaming News",
+       "url": "https://news.instant-gaming.com/en/articles/23674-persona-3-reload-has-sold-more-than-4-million-copies"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-18",
+     "tag": "Industria",
+     "title": "Square Enix mantendrá sus juegos en varias plataformas",
+     "summary": "La compañía confirmó que Final Fantasy VII Revelation y Kingdom Hearts IV saldrán en 2027 sin exclusividad. Dice que la estrategia multiplataforma busca llegar a más jugadores.",
+     "sources": [
+      {
+       "name": "Instant Gaming News",
+       "url": "https://news.instant-gaming.com/en/articles/23661-square-enix-plans-to-continue-its-multiplatform-strategy"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-17",
+     "tag": "Herramienta 3D",
+     "lead": true,
+     "title": "Clay Graph, una nueva app 3D gratuita en acceso anticipado",
+     "summary": "Está construida sobre OpenUSD y C#, e integra modelado, texturizado, rigging, animación, simulación con PhysX 5 y un path tracer propio. Por ahora es gratis, solo para Windows, e incluye conexión MCP para trabajar con agentes de IA.",
+     "sources": [
+      {
+       "name": "GameFromScratch",
+       "url": "https://gamefromscratch.com/clay-graph-new-one-of-a-kind-3d-app/"
+      },
+      {
+       "name": "Clay Graph",
+       "url": "https://claygraph.com/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-18",
+     "tag": "Japón",
+     "lead": true,
+     "title": "Japón prepara una agencia para impulsar el anime y combatir la piratería",
+     "summary": "Según el Yomiuri Shimbun, el gobierno presentó el borrador de una nueva entidad que apoyaría la expansión internacional del anime, manga, videojuegos y música, y coordinaría la lucha contra la piratería. Podría arrancar desde el próximo año fiscal, con una ley prevista para 2027.",
+     "sources": [
+      {
+       "name": "AUTOMATON West",
+       "url": "https://automaton-media.com/en/news/japanese-government-to-launch-new-agency-supporting-global-expansion-and-piracy-crackdowns-for-anime-manga-and-games-as-early-as-2027"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-17",
+     "tag": "Festival",
+     "mx": true,
+     "title": "Colombia será el país invitado de Annecy 2027",
+     "summary": "El festival francés dedicará su foco latinoamericano a Colombia y dará «cartas blancas» a 10 escuelas de animación, entre ellas CalArts, GOBELINS y la NFTS. El mercado Mifa sumará un área de tecnología e innovación y repetirá su laboratorio sobre IA y animación.",
+     "sources": [
+      {
+       "name": "AWN",
+       "url": "https://www.awn.com/news/annecy-2027-names-colombia-guest-country-spotlights-10-animation-schools"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-17",
+     "tag": "IA",
+     "title": "Framestore mezcla animación a mano e IA en su corto navideño",
+     "summary": "Para «Spare a Thought for Santa», el estudio generó con IA la geometría base y los escenarios, pero el rig y la animación de Santa se hicieron a mano. Es un ejemplo de cómo los grandes estudios están acotando la IA a ciertas etapas.",
+     "sources": [
+      {
+       "name": "AWN",
+       "url": "https://www.awn.com/news/framestore-mixes-hand-animation-and-ai-spare-thought-santa"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-17",
+     "tag": "Serie",
+     "title": "Un estudio de Mark Stern con IA animará «Expeditionary Force»",
+     "summary": "Intelligent Animation produce un piloto de 30 minutos basado en las novelas de Craig Alanson, quien escribe el guion. El estudio combina animación tradicional con herramientas de aprendizaje automático y se compromete a no usar IA generativa para guiones ni clonar voces sin permiso.",
+     "sources": [
+      {
+       "name": "AWN",
+       "url": "https://www.awn.com/news/mark-sterns-ai-assisted-studio-animate-expeditionary-force"
+      }
+     ]
+    },
+    {
+     "topic": "ux",
+     "date": "2026-12-17",
+     "tag": "Figma",
+     "lead": true,
+     "title": "Figma Specs suma menciones, videos, búsqueda y exportación a PDF",
+     "summary": "Los documentos de especificación ahora aceptan subrayados y resaltados, @menciones, videos incrustados, capas de código y enlaces a archivos de Figma. También llegan la búsqueda con Cmd+F y la exportación a PDF para compartir la intención de diseño.",
+     "sources": [
+      {
+       "name": "Figma (notas de versión)",
+       "url": "https://www.figma.com/release-notes/"
+      },
+      {
+       "name": "Releasebot (registro de Figma)",
+       "url": "https://releasebot.io/updates/figma"
+      }
+     ]
+    },
+    {
+     "topic": "ux",
+     "date": "2026-12-17",
+     "tag": "Figma",
+     "title": "Figma dentro de ChatGPT ya se puede configurar para todo un equipo",
+     "summary": "Los administradores de planes Enterprise y Organization con SSO pueden activar el plugin de Figma una sola vez para todos sus miembros en ChatGPT y Codex, respetando los permisos que ya tienen. Está en beta para planes Business y Enterprise de ChatGPT.",
+     "sources": [
+      {
+       "name": "Figma (notas de versión)",
+       "url": "https://www.figma.com/release-notes/"
+      },
+      {
+       "name": "Releasebot (registro de Figma)",
+       "url": "https://releasebot.io/updates/figma"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-17",
+     "tag": "Modelo abierto",
+     "lead": true,
+     "title": "Mistral lanza versiones preliminares abiertas de Mistral 5",
+     "summary": "La empresa francesa publicó, junto con NVIDIA, los modelos Nano y Flash con pesos abiertos, ambos con entrada de imagen y contexto de un millón de tokens. Nano está pensado para correr en una sola GPU.",
+     "sources": [
+      {
+       "name": "Mistral AI",
+       "url": "https://mistral.ai/news/mistral-5/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-17",
+     "tag": "Productividad",
+     "title": "Claude estrena dictado en cualquier app y traducción en vivo",
+     "summary": "Quick Write permite mantener un atajo de teclado y dictar en cualquier programa de Mac, Windows o Linux; el dictado pasa a 60 idiomas. En iPhone y Android llega en beta una traducción en vivo para planes de pago.",
+     "sources": [
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html"
+      },
+      {
+       "name": "Claude",
+       "url": "https://claude.com/resources/articles/talk-instead-of-type"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-17",
+     "tag": "Música",
+     "title": "Suno Spin: música con IA sin escribir prompts",
+     "summary": "La nueva función cambia el cuadro de texto por controles de instrumentos, tempo, estilo y letra, con vistas previas casi en tiempo real. Puede servir en clase para explicar arreglos y géneros de forma interactiva.",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-17",
+     "tag": "Imagen",
+     "title": "Tencent lanza Hy Image 3.5: imágenes 2K por unos 3 centavos de dólar",
+     "summary": "El modelo acepta hasta cinco imágenes de referencia, mantiene el contexto entre rondas de edición y permite fondos transparentes y cambios por elemento. Está disponible a través de Tencent Cloud.",
+     "sources": [
+      {
+       "name": "TechNode",
+       "url": "https://technode.com/2026/12/17/tencent-launches-hy-image-3-5-with-2k-image-generation-at-0-03-per-image/"
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-18",
    "label": "Viernes 18 dic 2026",
@@ -2475,260 +2687,10 @@
      ]
     }
    ]
-  },
-  {
-   "id": "2026-12-05",
-   "label": "Sábado 5 dic 2026",
-   "summary": "Hoy Liverpool visita al Chelsea (6:30 h) sin Gakpo, Gravenberch ni Ekitike, y en la noche Cruz Azul recibe a Toluca (21:00 h) obligado a remontar el 1–2; Rayados confía en recuperar a Cuypers y Rossi para el domingo en el Akron. El Bologna le quitó el invicto a la Roma (1–0) y Alavés y Espanyol empataron 2–2. Keighley anunció «SOUL», una tecnología misteriosa para The Game Awards, y Godot recibió de W4 Games las herramientas para llevar juegos a consolas. «Wildwood» lidera la animación en los Critics Choice y Google Labs lanzó Pillowfort, un creador de juegos con IA disponible en México.",
-   "items": [
-    {
-     "topic": "gaming",
-     "date": "2026-12-04",
-     "tag": "The Game Awards",
-     "lead": true,
-     "title": "Keighley anuncia «SOUL», una tecnología misteriosa que se revelará en The Game Awards",
-     "summary": "Geoff Keighley publicó un teaser de una sola palabra, «SOUL», y prometió que en la gala del 10 de diciembre se mostrará una tecnología que podría cambiar el futuro de quien la vea. No dijo qué es ni qué empresa está detrás; en redes se especula con IA o con hardware de una compañía grande, pero nada está confirmado.",
-     "sources": [
-      {
-       "name": "MP1st",
-       "url": "https://mp1st.com/news/the-game-awards-2026-will-reveal-a-new-technology-that-could-literally-change-your-future"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-04",
-     "tag": "Anuncio",
-     "title": "AdHoc Studio confirma la temporada 2 de Dispatch",
-     "summary": "En el evento por el primer aniversario, en Los Ángeles, el estudio anunció la segunda temporada de su aventura de superhéroes con un teaser de la portada de un guion. Las decisiones de la primera temporada pesarán en la nueva y Aaron Paul vuelve como Robert Robertson III. Aún no hay plataformas ni fecha.",
-     "sources": [
-      {
-       "name": "MP1st",
-       "url": "https://mp1st.com/news/dispatch-season-2-is-officially-in-development"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-03",
-     "tag": "Indies",
-     "title": "El Devolver Direct de diciembre presenta seis juegos nuevos",
-     "summary": "Devolver Digital mostró seis títulos en su transmisión «Volvy's Game Factory»: North Shore (aventura sobrenatural de patinaje sobre hielo), INARI: The Seven Daughters, Huedini, Snailshock, Apomo District (un soulslike acogedor con aire Ghibli) y Basalt: The Cursed Vein. Casi ninguno tiene fecha todavía.",
-     "sources": [
-      {
-       "name": "Gematsu (Devolver Direct 2026)",
-       "url": "https://www.gematsu.com/tag/devolver-direct-2026"
-      },
-      {
-       "name": "Gematsu (North Shore)",
-       "url": "https://www.gematsu.com/2026/12/supernatural-ice-skating-adventure-game-north-shore-to-be-published-by-devolver-digital"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-03",
-     "tag": "Remaster",
-     "title": "Nightdive remasteriza Alien Trilogy para consolas y PC en 2027",
-     "summary": "Atari y Nightdive anunciaron Alien Trilogy: Definitive Edition, versión renovada del shooter de 1996 hecha con el motor KEX. Saldrá en PS5, Xbox Series, Switch 2, generación anterior y PC, con gráficos que se pueden alternar con los originales, guardado moderno y sus 30 niveles repartidos en tres campañas.",
-     "sources": [
-      {
-       "name": "Gematsu",
-       "url": "https://www.gematsu.com/2026/12/alien-trilogy-definitive-edition-announced-for-ps5-xbox-series-switch-2-ps4-xbox-one-switch-and-pc"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-12-04",
-     "tag": "Godot",
-     "lead": true,
-     "title": "W4 Games dona a la Fundación Godot su tecnología para llevar juegos a consolas",
-     "summary": "La Fundación Godot recibió de W4 Games el código, herramientas e infraestructura para portar juegos a consolas, con soporte esperado pronto para PS5 y Xbox Series y trabajo en curso para Switch. Las plantillas de exportación serán gratuitas bajo licencia MIT para quien tenga licencia de cada fabricante, con despliegue durante 2027. El mismo día salió Godot 4.8 RC 2.",
-     "sources": [
-      {
-       "name": "Godot Engine (blog)",
-       "url": "https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games/"
-      },
-      {
-       "name": "Godot 4.8 RC 2",
-       "url": "https://godotengine.org/article/release-candidate-godot-4-8-rc-2/"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-12-03",
-     "tag": "Industria",
-     "title": "El 83 % de lo lanzado en Steam en noviembre no pasó de 10 jugadores simultáneos",
-     "summary": "Un análisis de Alinea Analytics encontró que de 11,127 juegos, demos y DLC publicados en Steam en noviembre, solo 1,925 superaron 10 jugadores al mismo tiempo. En 2026 la tienda ya suma más de 74,000 lanzamientos y más del 41 % declara usar IA; el reporte aclara que la métrica no mide ventas.",
-     "sources": [
-      {
-       "name": "80 Level",
-       "url": "https://80.lv/articles/steam-discoverability-crisis-over-80-of-new-releases-never-pass-10-concurrent-players"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-12-03",
-     "tag": "Houdini",
-     "title": "HydroFX 2.0 lleva simulación de agua en GPU a Houdini",
-     "summary": "La nueva versión de este simulador FLIP calcula solo donde hay agua, lo que según su autor la hace hasta el doble de rápida que la 1.5 y con menos VRAM. Trae un nodo SOP para Houdini 20.5, 21 y 22, resultados repetibles y exportación a USD, Alembic y OpenVDB; es gratis para licencias activas.",
-     "sources": [
-      {
-       "name": "80 Level",
-       "url": "https://80.lv/articles/this-gpu-powered-water-solver-comes-to-houdini"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-12-03",
-     "tag": "Unity",
-     "title": "Octoputs: un kit de movimiento y arrastrar y soltar para Unity 6",
-     "summary": "El creador de Grabbit lanzó en la Asset Store un kit que convierte el arrastrar y soltar en un sistema de movimiento con más de 40 modificadores ajustables desde el Inspector. Funciona en 2D y 3D con mouse, pantalla táctil y XR, e incluye el código C# y 15 escenas de ejemplo.",
-     "sources": [
-      {
-       "name": "80 Level",
-       "url": "https://80.lv/articles/octoputs-modular-movement-drag-and-drop-toolkit-for-unity"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-04",
-     "tag": "Premios",
-     "lead": true,
-     "title": "Critics Choice: «Wildwood» encabeza la animación con cuatro nominaciones",
-     "summary": "La película de LAIKA compite en película animada, efectos visuales, fotografía y diseño de producción; «Coyote vs. Acme» suma tres. En animada también están «Hoppers», «Ray Gunn», «Tangles» y «Toy Story 5». La gala será el 3 de enero en Santa Mónica, conducida por Janelle James.",
-     "sources": [
-      {
-       "name": "Cartoon Brew",
-       "url": "https://www.cartoonbrew.com/awards/critics-choice-awards-2027-animation-nominations-270136.html"
-      },
-      {
-       "name": "Animation Magazine",
-       "url": "https://www.animationmagazine.net/2026/12/critics-choice-awards-nominations-announced-wildwood-gets-four-nods/"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-04",
-     "tag": "Estreno",
-     "title": "«Ray Gunn», de Brad Bird, llega a cines con buenas críticas",
-     "summary": "La cinta de ciencia ficción noir de Netflix y Skydance Animation se estrenó en salas selectas de EE. UU. y Reino Unido para calificar al Óscar, y llega a Netflix el 18 de diciembre. Tiene 90 % en Rotten Tomatoes y 74 en Metacritic, aunque parte de la crítica la pone por debajo de lo mejor de Bird.",
-     "sources": [
-      {
-       "name": "Animation Magazine",
-       "url": "https://www.animationmagazine.net/2026/12/ray-gunn-reviews-promise-a-rosy-future-for-brad-birds-animated-sci-fi-story/"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-03",
-     "tag": "Series",
-     "title": "El creador de «Bob's Burgers» prepara una comedia de cangrejos gigantes para Hulu",
-     "summary": "Loren Bouchard escribe y produce con 20th Television Animation una serie sin título sobre un padre y sus cuatro hijas que vuelven a su casa de verano en Cape Cod, donde un derrame químico desata cangrejos monstruosos. En el reparto de voces están Glenn Close, Ebon Moss-Bachrach, Abbi Jacobson y Kristen Schaal.",
-     "sources": [
-      {
-       "name": "Animation Magazine",
-       "url": "https://www.animationmagazine.net/2026/12/bobs-burgers-creator-loren-bouchard-sets-up-animated-kaiju-comedy-at-hulu/"
-      }
-     ]
-    },
-    {
-     "topic": "ux",
-     "date": "2026-12-03",
-     "tag": "IA en diseño",
-     "lead": true,
-     "title": "Automattic compra Miles, un agente de diseño con IA para WordPress",
-     "summary": "Miles, creado por Andy Peatling, parte de un texto, un sitio o un documento para generar un brief, proponer tono, imágenes y layouts, y exportarlo como tema de bloques de WordPress. No se revelaron los términos; la compra llega en plena reorganización de Automattic, con salidas de directivos y despidos.",
-     "sources": [
-      {
-       "name": "TechCrunch",
-       "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
-      }
-     ]
-    },
-    {
-     "topic": "ux",
-     "date": "2026-12-03",
-     "tag": "Premios",
-     "title": "App Store Awards 2026: gana una cámara que evita la IA y una app de prototipado",
-     "summary": "Apple eligió Camera, de Not Boring, como app del año en iPhone: imita una cámara antigua con ruedas, botones y respuesta háptica, y entrega fotos sin procesamiento de IA. En iPad ganó Mockup, una app de bocetos y prototipos, y en Mac, Things 3. Buenos ejemplos de interfaces táctiles con personalidad.",
-     "sources": [
-      {
-       "name": "TechCrunch",
-       "url": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/"
-      }
-     ]
-    },
-    {
-     "topic": "ux",
-     "date": "2026-12-03",
-     "tag": "Framer",
-     "title": "Framer añade carruseles nativos al lienzo",
-     "summary": "El nuevo Carousel Effect convierte cualquier Stack en carrusel o slideshow, con paginación automática, ajuste de posición y gestos de arrastre. Se activa desde Effects o pidiéndolo al agente de Framer, y permite diseñar controles propios con variables para el estado activo.",
-     "sources": [
-      {
-       "name": "Framer Updates",
-       "url": "https://www.framer.com/updates/carousel-effect"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-03",
-     "tag": "Herramienta creativa",
-     "lead": true,
-     "mx": true,
-     "title": "Google Labs lanza Pillowfort, para crear videojuegos con IA, y está disponible en México",
-     "summary": "Esta app web experimental basada en Gemini 4 arma juegos 2D y 3D a partir de un texto o de arte propio, preguntando por mecánicas y estilo visual. Los colaboradores pueden comentar y dibujar sobre el juego para pedir cambios, y el resultado se comparte por enlace, se remezcla o se exporta en zip. Es para mayores de 18 años en siete países, entre ellos México; útil para clases de diseño de juegos.",
-     "sources": [
-      {
-       "name": "TechCrunch",
-       "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-03",
-     "tag": "Imagen",
-     "title": "FLUX 3.1 Image genera y edita imágenes en unos 3 segundos",
-     "summary": "Black Forest Labs presentó un modelo que produce imágenes de 1 MP en unos tres segundos y llega hasta 4K. Destaca en la edición con varias referencias y máscaras sin perder la consistencia de los sujetos; está en Image Studio y por API desde 0.015 dólares por imagen, sin pesos abiertos.",
-     "sources": [
-      {
-       "name": "Black Forest Labs",
-       "url": "https://bfl.ai/blog/flux-3-1"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-03",
-     "tag": "Productividad",
-     "title": "MAI-Transcribe-2.5, de Microsoft, transcribe una hora de audio en segundos",
-     "summary": "El nuevo modelo de voz a texto procesa una hora de audio en menos de seis segundos, maneja 65 idiomas con detección automática, separa hablantes y acepta hasta 10,000 términos personalizados. Se ofrece en Azure y en servicios como OpenRouter y Vercel a 0.10 dólares por hora como promoción hasta el 31 de diciembre.",
-     "sources": [
-      {
-       "name": "Vercel Changelog",
-       "url": "https://vercel.com/changelog/mai-transcribe-2-5-now-available-on-ai-gateway"
-      },
-      {
-       "name": "ExplainX",
-       "url": "https://explainx.ai/blog/microsoft-mai-transcribe-2-5-speech-api-december-2026"
-      }
-     ]
-    }
-   ]
   }
  ],
  "sports": {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "intro": "Tabla general y resultados de cada liga. Los resultados se acumulan cada noche y las ligas siguen de una temporada a la siguiente (la Liga MX pasa del Apertura al Clausura). Las jornadas anteriores al 3 de noviembre no están cargadas.",
   "leagues": [
    {
@@ -6361,7 +6323,7 @@
     "sport": "nfl",
     "name": "NFL",
     "season": "Temporada 2026",
-    "phase": "Semana 14 de 18 (completa)",
+    "phase": "Semana 15 de 18 (en curso)",
     "standings": [
      {
       "conf": "NFC",
@@ -6487,10 +6449,10 @@
       "conf": "NFC",
       "div": "NFC West",
       "team": "San Francisco 49ers",
-      "w": 12,
+      "w": 13,
       "l": 1,
       "t": 0,
-      "pct": 0.923,
+      "pct": 0.929,
       "seed": 1
      },
      {
@@ -6678,13 +6640,27 @@
       "div": "AFC West",
       "team": "Los Angeles Chargers",
       "w": 2,
-      "l": 11,
+      "l": 12,
       "t": 0,
-      "pct": 0.154,
+      "pct": 0.143,
       "seed": 15
      }
     ],
     "rounds": [
+     {
+      "label": "Semana 15",
+      "dates": "17–21 dic",
+      "games": [
+       {
+        "date": "2026-12-17",
+        "home": "Los Angeles Chargers",
+        "hs": 21,
+        "away": "San Francisco 49ers",
+        "as": 31,
+        "note": "TNF"
+       }
+      ]
+     },
      {
       "label": "Semana 14",
       "dates": "10–14 dic",
@@ -7344,13 +7320,6 @@
      "dates": "17–21 dic",
      "games": [
       {
-       "date": "2026-12-17",
-       "time": "19:15",
-       "home": "Los Angeles Chargers",
-       "away": "San Francisco 49ers",
-       "note": "TNF, Semana 15"
-      },
-      {
        "date": "2026-12-20",
        "time": "15:25",
        "home": "Los Angeles Rams",
@@ -7359,7 +7328,7 @@
       }
      ]
     },
-    "note": "Semana 15 en curso: al cierre de esta edición, los 49ers le ganaban 28–7 a los Chargers en el tercer cuarto del Thursday Night Football, con tres pases de touchdown de Brock Purdy; el resultado final se cargará mañana. Jacksonville (9–4) viene de vencer 27–9 a Pittsburgh y puede amarrar el Sur de la AFC el domingo en Houston. Siembras aproximadas por porcentaje.",
+    "note": "Semana 15 en marcha: los 49ers ganaron 31–21 en casa de los Chargers el jueves con 327 yardas y tres pases de touchdown de Brock Purdy; suman siete triunfos seguidos y quedan 13–1, primeros de la NFC. Perdieron a Mike Evans (Aquiles) y Deebo Samuel (hombro). Los Chargers caen a 2–12. Siembras aproximadas por porcentaje.",
     "sources": [
      {
       "name": "ESPN (Jaguars 27–9 Steelers)",
@@ -7434,8 +7403,12 @@
       "url": "https://www.si.com/nfl/cowboys/onsi/dallas-cowboys-week-15-injury-report-positive-boost-los-angeles-rams"
      },
      {
-      "name": "NBC Sports (Purdy pone 28–7 a los 49ers)",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdys-third-touchdown-pass-gives-49ers-28-7-lead-over-chargers"
+      "name": "NBC Sports Bay Area (49ers 31–21 Chargers)",
+      "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/live-updates-score-highlights-los-angeles-chargers/1988729/"
+     },
+     {
+      "name": "DAZN (49ers 31–21 Chargers)",
+      "url": "https://www.dazn.com/en-CA/news/football/49ers-chargers-31-21-tnf-recap-nfl-week-15/1n6tv90qbfb2q1fm2r1un33rx5"
      }
     ]
    }

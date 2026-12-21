@@ -23,8 +23,12 @@
  },
  "keyDates": [
   {
-   "date": "2026-12-20",
-   "label": "Rams vs Vaqueros, 15:25 h (NFL, Semana 15, CBS)"
+   "date": "2026-12-21",
+   "label": "Arranca la pretemporada de Rayados rumbo al Clausura 2027"
+  },
+  {
+   "date": "2026-12-21",
+   "label": "Chelsea vs Aston Villa, 14:00 h (Premier, cierre de la J16)"
   },
   {
    "date": "2026-12-22",
@@ -51,6 +55,10 @@
    "label": "Arkheron apaga sus servidores (reembolso completo)"
   },
   {
+   "date": "2026-12-31",
+   "label": "Ocho juegos salen de Xbox Game Pass"
+  },
+  {
    "date": "2027-01-03",
    "label": "Gala de los Critics Choice Awards, Santa Mónica"
   },
@@ -65,6 +73,10 @@
   {
    "date": "2027-01-07",
    "label": "Nintendo Direct de Metroid Ravenous, 8:00 h"
+  },
+  {
+   "date": "2027-01-07",
+   "label": "Everholm llega a PS5, Xbox Series y Switch"
   },
   {
    "date": "2027-01-08",
@@ -228,6 +240,14 @@
    "label": "Resident Evil Requiem Anniversary Edition, con los tres primeros episodios de «Resident Evil Fragments»"
   },
   {
+   "date": "2027-03-25",
+   "label": "Sale Gungrave G.O.R.E: Blood Heat (PS5, Xbox Series y PC)"
+  },
+  {
+   "date": "2027-04-01",
+   "label": "Sale Toxic Crusaders (24.99 dólares)"
+  },
+  {
    "date": "2027-04-02",
    "label": "Sale Spyro: A Realm Beyond"
   },
@@ -289,6 +309,181 @@
   }
  ],
  "editions": [
+  {
+   "id": "2026-12-21",
+   "label": "Lunes 21 dic 2026",
+   "summary": "Domingo tranquilo en noticias: el creador anónimo de Megabonk resultó ser DaniDev, GameMaker anunció despidos y el estudio de «Castlevania» prepara un Hamlet animado. En IA, el agente Skydive de ChatGPT llega a Windows. En deportes, los Vaqueros perdieron 30–23 con los Rams y quedan eliminados, y el Arsenal le ganó 3–2 al United para irse ocho puntos arriba de Liverpool.",
+   "items": [
+    {
+     "topic": "gaming",
+     "date": "2026-12-20",
+     "tag": "Indies",
+     "lead": true,
+     "title": "El creador secreto de Megabonk era el youtuber DaniDev",
+     "summary": "El desarrollador anónimo detrás del roguelike de acción Megabonk, que firmaba como «vedinad», resultó ser Dani, el youtuber conocido como DaniDev. En un video explicó que disfrazó su voz y no usó a su audiencia para promocionarlo: quería demostrar que sus juegos no triunfan solo por sus seguidores.",
+     "sources": [
+      {
+       "name": "PC Gamer",
+       "url": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-20",
+     "tag": "The Witcher 4",
+     "title": "El tráiler de The Witcher 4 esconde una pista de la Escuela del Lince",
+     "summary": "El director Sebastian Kalemba contó a PC Gamer que en el tráiler de The Game Awards Ciri lleva su medallón en el muslo y no en el cuello, un detalle que, dijo, habla de ella y apunta a la nueva Escuela del Lince. Aparece hacia el segundo 16 del video.",
+     "sources": [
+      {
+       "name": "PC Gamer",
+       "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-20",
+     "tag": "BioShock",
+     "title": "Ken Levine dice que no participa realmente en el remake de BioShock",
+     "summary": "El creador de BioShock le dijo a IGN que 2K solo tuvo con él una conversación de media hora y que no está involucrado de forma significativa en el remake. El proyecto, anunciado en The Game Awards, lo hacen Certain Affinity y Lightkeeper y apunta a 2028.",
+     "sources": [
+      {
+       "name": "PC Gamer",
+       "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-20",
+     "tag": "Free-to-play",
+     "title": "Se filtran los precios de Ananta: pase de batalla desde 9.99 dólares",
+     "summary": "La ficha previa en la App Store del mundo abierto gratuito de NetEase muestra paquetes de su moneda Cosmix de 0.95 a 99.99 dólares, beneficios mensuales de 4.59 y pase de batalla de 9.99 o 18.99. No será gacha: todos los personajes se podrán desbloquear gratis, y los precios aún pueden cambiar.",
+     "sources": [
+      {
+       "name": "Push Square",
+       "url": "https://www.pushsquare.com/news/2026/12/free-ps5-open-world-anantas-microtransactions-revealed"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-19",
+     "tag": "Motores",
+     "lead": true,
+     "title": "GameMaker despide personal y se reestructura",
+     "summary": "Pocos días después de anunciar que será gratis para uso comercial, GameMaker comunicó una reestructuración con despidos y un equipo central más pequeño. La empresa lo describió como un paso necesario hacia un futuro sostenible y prometió más detalles en el año nuevo; no dio cifras.",
+     "sources": [
+      {
+       "name": "GameFromScratch",
+       "url": "https://gamefromscratch.com/layoffs-at-gamemaker/"
+      },
+      {
+       "name": "GameMaker (comunicado)",
+       "url": "https://gamemaker.io/en/blog/gamemaker-team-update"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-19",
+     "tag": "Largometraje",
+     "lead": true,
+     "title": "El estudio de «Castlevania» prepara un Hamlet animado y oscuro",
+     "summary": "Powerhouse Animation desarrolla una película animada basada en Hamlet, codirigida por su cofundador Brad Graeber y por Sam Deats, codirector de la serie «Castlevania». Ya mostró un primer teaser, pero el proyecto está en etapa temprana y no tiene fecha.",
+     "sources": [
+      {
+       "name": "ComicBook.com",
+       "url": "https://comicbook.com/anime/news/shakespeares-hamlet-is-getting-a-dark-animated-film-from-castlevania-studio-watch-first-look-trailer/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-19",
+     "tag": "Técnicas",
+     "title": "Brillantina y stop-motion para recrear la tormenta de Buffalo en un documental de HBO",
+     "summary": "Breakwater Studios animó unos 12 minutos en dibujo a mano y técnica mixta para «The Buffalo Miracle», el documental de Ben Proudfoot sobre la ventisca de 2022. El director de animación Mathieu Libman usó brillantina filmada como nieve y carámbanos y vapor en stop-motion, a cargo de un veterano de Laika.",
+     "sources": [
+      {
+       "name": "Animation Magazine",
+       "url": "https://www.animationmagazine.net/2026/12/how-the-buffalo-miracle-animation-director-mathieu-libman-revisited-the-christmas-eve-blizzard-of-22/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-19",
+     "tag": "IA",
+     "title": "Un cineasta hizo solo, con IA, una película de 111 minutos",
+     "summary": "Perry Bhandal produjo «Okay, It's Time to Go» con herramientas de IA tras recibir un presupuesto de seis cifras solo para el primer acto. Él escribe, elige el reparto, dirige y edita; lo más difícil, dice, fue mantener la consistencia de los personajes en tres historias conectadas.",
+     "sources": [
+      {
+       "name": "TVBEurope",
+       "url": "https://www.tvbeurope.com/artificial-intelligence/beyond-traditional-production-the-filmmaker-embracing-artificial-intelligence"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-20",
+     "tag": "Agentes",
+     "lead": true,
+     "title": "Skydive, el agente de ChatGPT que usa tu computadora, llega a Windows",
+     "summary": "Sam Altman anunció que Skydive, el agente que controla el escritorio por voz viendo la pantalla, ya está en la app de ChatGPT para Windows. Hasta el 2 de enero, los usuarios Plus y Business Standard pueden usarlo hasta una hora por semana en Windows y Mac; ojo: ve toda la pantalla y actúa con tus sesiones abiertas.",
+     "sources": [
+      {
+       "name": "AGI Hunt",
+       "url": "https://agihunt.info/en/p/1a29049d27d7f60d746fc86105f"
+      },
+      {
+       "name": "Digital Trends",
+       "url": "https://www.digitaltrends.com/computing/chatgpt-skydive-is-watching-your-whole-screen-live-leaving-zero-room-for-private-tabs/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-19",
+     "tag": "Educación",
+     "title": "Estudio de UCSF: adolescentes que usan chatbots educativos rinden menos",
+     "summary": "Un estudio liderado por UCSF con 780 adolescentes, publicado en BMC Medicine, encontró que quienes usaban chatbots educativos puntuaron nueve puntos menos en un índice cognitivo general. Se midió el uso real en teléfonos Android durante tres semanas; muestra correlación, no necesariamente causa.",
+     "sources": [
+      {
+       "name": "AI Weekly (vía Futurism)",
+       "url": "https://aiweekly.co/alerts/ucsf-study-ties-educational-chatbot-use-to-lower-teen-test-scores"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-20",
+     "tag": "Productividad",
+     "title": "Perplexity dice que su agente hizo 105 millones de dólares de trabajo en Slack",
+     "summary": "Según Perplexity, su agente Perplexity Computer completó en su primer mes dentro de Slack tareas equivalentes a unos 105 millones de dólares en ingeniería, marketing, comunicación y ventas. La cifra es una estimación de la propia empresa.",
+     "sources": [
+      {
+       "name": "The Daily Star",
+       "url": "https://www.thedailystar.net/news/technology/news/perplexitys-ai-agent-did-105-million-work-month-slack-company-says-4365211"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-19",
+     "tag": "Video con IA",
+     "title": "Meta Muse Video 2 contra Seedance 2.6: más rápido y mucho más barato",
+     "summary": "Meta publicó la ficha de Muse Video 2 y ByteDance llevó Seedance 2.6 a CapCut y Dreamina. En una prueba de fal con la misma tarea de video a partir de referencia, Muse tardó menos de un minuto y costó 0.60 dólares, contra 3.5 minutos y 7.34 dólares de Seedance.",
+     "sources": [
+      {
+       "name": "AGI Hunt",
+       "url": "https://agihunt.info/en/p/1a28bc3ff2f5f8aaf80e1ca7f58"
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-20",
    "label": "Domingo 20 dic 2026",
@@ -2508,151 +2703,10 @@
      ]
     }
    ]
-  },
-  {
-   "id": "2026-12-07",
-   "label": "Lunes 7 dic 2026",
-   "summary": "Al cierre de esta edición Rayados empataba 1–1 en el Akron con diez hombres (Medina anotó y Castillo empató antes del descanso); con ese marcador Chivas iría a la final contra Cruz Azul, así que revisa el resultado definitivo. El Arsenal solo empató en el derbi y Liverpool queda a seis; los Vaqueros juegan hoy en Seattle (19:15 h). En lo demás fue un domingo tranquilo: tráiler previo de The Game Awards, Blender gana dos herramientas útiles y la crítica de Los Ángeles premia a «Iron Boy».",
-   "items": [
-    {
-     "topic": "gaming",
-     "date": "2026-12-06",
-     "tag": "The Game Awards",
-     "lead": true,
-     "title": "Keighley estrena el tráiler previo de The Game Awards: un repaso del año, sin adelantos",
-     "summary": "A cuatro días de la gala, Geoff Keighley publicó su tradicional tráiler de antesala. No trae estrenos ni pistas: es un montaje con momentos de los nominados del año, como GTA VI y Phantom Blade Zero. Según Keighley, el tema de esta edición es la familia y el amor; la ceremonia es el jueves 10.",
-     "sources": [
-      {
-       "name": "Push Square",
-       "url": "https://www.pushsquare.com/news/2026/12/geoff-keighley-focuses-on-family-and-love-with-his-annual-the-game-awards-hype-trailer"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-04",
-     "tag": "Música",
-     "title": "Justice tocará en vivo la música de GTA VI en The Game Awards, que llega por primera vez a Disney+",
-     "summary": "El dúo francés Justice, autor de la banda sonora de GTA VI, la interpretará en vivo por primera vez en un número dedicado al juego. La gala también tendrá el estreno mundial de THE CUBE, el MMO de supervivencia del universo Atomic Heart, y este año se transmitirá además en Disney+.",
-     "sources": [
-      {
-       "name": "Beebom",
-       "url": "https://beebom.com/justice-to-perform-gta-6-soundtrack-live-at-the-game-awards-2026/"
-      },
-      {
-       "name": "NQ Brief (anuncios confirmados)",
-       "url": "https://nqbrief.com/en/games/game-awards-2026-confirmed-reveals-december/"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-05",
-     "tag": "Fecha",
-     "title": "Kitaria Fables 2 ya tiene fecha: 22 de abril de 2027",
-     "summary": "La secuela del RPG de acción y granja protagonizado por gatos saldrá en PS5, Xbox Series, Switch 2 y PC. La publica PQube, que la había anunciado en abril.",
-     "sources": [
-      {
-       "name": "Gematsu",
-       "url": "https://www.gematsu.com/games/kitaria-fables-2"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-12-06",
-     "tag": "Blender",
-     "lead": true,
-     "title": "Simpler: render fotorrealista con Blender y Cycles sin tener que aprender Blender",
-     "summary": "Es una app gratuita y de código abierto para Windows que empaqueta Blender 5.2 y Cycles en una interfaz sencilla, pensada para arquitectura, interiores y paisajes. Importa FBX, OBJ, glTF y USD, trae cielo físico, lluvia, nieve, océanos y vegetación por temporada, y se conecta con Poly Haven. Su autor prepara un conector MCP para asistentes de IA.",
-     "sources": [
-      {
-       "name": "BlenderNation",
-       "url": "https://www.blendernation.com/2026/12/06/simpler-a-free-open-source-rendering-app-built-on-blender-and-cycles/"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-12-06",
-     "tag": "Add-on",
-     "title": "CG General, un add-on de Blender que revisa tu escena antes de renderizar",
-     "summary": "Su módulo Triage hace unas 98 revisiones de rendimiento, geometría, materiales e iluminación y ordena los problemas por gravedad sin modificar nada. Otro módulo, Lighting Doctor, sugiere ajustes de luz con IA que tú aceptas o descartas; Triage también se vende aparte, 100 % local y sin IA.",
-     "sources": [
-      {
-       "name": "BlenderNation",
-       "url": "https://www.blendernation.com/2026/12/06/cg-general-a-diagnostic-add-on-that-finds-whats-wrong-with-your-scene-before-you-render-it/"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-06",
-     "tag": "Premios",
-     "lead": true,
-     "title": "«Iron Boy», de Louis Clichy, gana mejor animación de la crítica de Los Ángeles",
-     "summary": "La LAFCA eligió como mejor película animada a «Iron Boy» («Le Corset»), coproducción franco-belga pintada con tinta y acuarela del exanimador de Pixar Louis Clichy, que ya había triunfado en Cannes y Annecy. «Wildwood», de LAIKA, quedó en segundo lugar. La entrega será el 9 de enero.",
-     "sources": [
-      {
-       "name": "AwardsWatch",
-       "url": "https://awardswatch.com/2026-los-angeles-film-critics-association-lafca-awards-possible-love-wins-best-picture-lead-performance-for-jeon-do-yeon/"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-06",
-     "tag": "Taquilla",
-     "title": "«Hexed» se desploma alrededor de 64 % en su segundo fin de semana",
-     "summary": "La cinta original de Disney sumó entre 7 y 7.5 millones de dólares en EE. UU. y bajó al cuarto lugar, una caída mayor que la de «Wish» o «Strange World». Lleva cerca de 85 millones en el mundo frente a un presupuesto reportado de 200 millones.",
-     "sources": [
-      {
-       "name": "Inside the Magic",
-       "url": "https://insidethemagic.net/2026/12/hexed-box-office-drops-64-percent-in-second-week-falling-more-than-wish-and-strange-world-rl1/"
-      },
-      {
-       "name": "Awards Radar",
-       "url": "https://awardsradar.com/2026/12/06/box-office-report-december-6/"
-      }
-     ]
-    },
-    {
-     "topic": "ux",
-     "date": "2026-12-06",
-     "tag": "Vibe coding",
-     "lead": true,
-     "title": "Anything, el creador de apps con IA valuado en 100 millones, cierra su producto",
-     "summary": "La startup, que competía con Lovable y Replit creando apps a partir de descripciones, avisó que abandona su editor sin dar razones. El editor se apaga el 11 de diciembre, las apps alojadas dejan de funcionar el 4 de enero y los proyectos se pueden exportar hasta el 4 de marzo. Buen recordatorio de exportar seguido si prototipas en plataformas nuevas.",
-     "sources": [
-      {
-       "name": "TechCrunch",
-       "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-06",
-     "tag": "Detectores",
-     "lead": true,
-     "title": "El propio director de Pangram admite que su detector de IA no es infalible",
-     "summary": "Max Spero reconoció que, en sus pruebas, el detector acierta solo en cerca de 65 % de los textos que mezclan escritura humana y de IA, y muchos los clasifica como totalmente de uno u otro tipo. Para quien da clase, es otra razón para no calificar trabajos solo con el puntaje de un detector.",
-     "sources": [
-      {
-       "name": "TechCrunch",
-       "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
-      },
-      {
-       "name": "SyncAI (resumen)",
-       "url": "https://syncai.news/article/pangram-s-own-ceo-says-people-trust-the-ai-detector-more-than-they-should-f89075"
-      }
-     ]
-    }
-   ]
   }
  ],
  "sports": {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "intro": "Tabla general y resultados de cada liga. Los resultados se acumulan cada noche y las ligas siguen de una temporada a la siguiente (la Liga MX pasa del Apertura al Clausura). Las jornadas anteriores al 3 de noviembre no están cargadas.",
   "leagues": [
    {
@@ -3178,6 +3232,10 @@
      {
       "name": "Pickwin (calendario J1 Clausura 2027)",
       "url": "https://blog.pickwin.mx/2026/12/18/calendario-clausura-2027-liga-mx-fechas-jornada-1-clasicos/"
+     },
+     {
+      "name": "Ruptura360 (Julián Araujo, préstamo)",
+      "url": "https://ruptura360.mx/deportes-hoy/julian-araujo-refuerzo-rayados-clausura-2027/"
      }
     ]
    },
@@ -3205,11 +3263,11 @@
      {
       "pos": 1,
       "team": "Arsenal",
-      "pj": 15,
-      "g": 10,
+      "pj": 16,
+      "g": 11,
       "e": 4,
       "p": 1,
-      "pts": 34
+      "pts": 37
      },
      {
       "pos": 2,
@@ -3222,21 +3280,21 @@
      },
      {
       "pos": 3,
+      "team": "Brighton",
+      "pj": 16,
+      "g": 9,
+      "e": 3,
+      "p": 4,
+      "pts": 30
+     },
+     {
+      "pos": 4,
       "team": "Liverpool",
       "pj": 16,
       "g": 8,
       "e": 5,
       "p": 3,
       "pts": 29
-     },
-     {
-      "pos": 4,
-      "team": "Brighton",
-      "pj": 15,
-      "g": 8,
-      "e": 3,
-      "p": 4,
-      "pts": 27
      },
      {
       "pos": 5,
@@ -3313,14 +3371,23 @@
      {
       "pos": 13,
       "team": "Everton",
-      "pj": 15,
+      "pj": 16,
       "g": 4,
       "e": 6,
-      "p": 5,
+      "p": 6,
       "pts": 18
      },
      {
       "pos": 14,
+      "team": "Nottingham Forest",
+      "pj": 16,
+      "g": 4,
+      "e": 6,
+      "p": 6,
+      "pts": 18
+     },
+     {
+      "pos": 15,
       "team": "Coventry City",
       "pj": 16,
       "g": 5,
@@ -3329,16 +3396,16 @@
       "pts": 16
      },
      {
-      "pos": 15,
-      "team": "Nottingham Forest",
-      "pj": 15,
+      "pos": 16,
+      "team": "Sunderland",
+      "pj": 16,
       "g": 3,
-      "e": 6,
-      "p": 6,
-      "pts": 15
+      "e": 5,
+      "p": 8,
+      "pts": 14
      },
      {
-      "pos": 16,
+      "pos": 17,
       "team": "Fulham",
       "pj": 16,
       "g": 2,
@@ -3347,39 +3414,30 @@
       "pts": 13
      },
      {
-      "pos": 17,
-      "team": "Sunderland",
-      "pj": 15,
-      "g": 3,
-      "e": 4,
-      "p": 8,
-      "pts": 13
-     },
-     {
       "pos": 18,
       "team": "Ipswich Town",
-      "pj": 15,
+      "pj": 16,
       "g": 3,
       "e": 3,
-      "p": 9,
+      "p": 10,
       "pts": 12
      },
      {
       "pos": 19,
-      "team": "Manchester United",
-      "pj": 15,
-      "g": 2,
-      "e": 5,
-      "p": 8,
-      "pts": 11
+      "team": "Crystal Palace",
+      "pj": 16,
+      "g": 3,
+      "e": 3,
+      "p": 10,
+      "pts": 12
      },
      {
       "pos": 20,
-      "team": "Crystal Palace",
-      "pj": 15,
-      "g": 3,
-      "e": 2,
-      "p": 10,
+      "team": "Manchester United",
+      "pj": 16,
+      "g": 2,
+      "e": 5,
+      "p": 9,
       "pts": 11
      }
     ],
@@ -3427,6 +3485,38 @@
         "away": "Coventry City",
         "as": 1,
         "note": "António Silva antes del descanso; Sakamoto 89'"
+       },
+       {
+        "date": "2026-12-20",
+        "home": "Brighton",
+        "hs": 4,
+        "away": "Ipswich Town",
+        "as": 0,
+        "note": "Doblete de Gomes (36' y 59'), Gross 68' y Minte 82'"
+       },
+       {
+        "date": "2026-12-20",
+        "home": "Nottingham Forest",
+        "hs": 2,
+        "away": "Everton",
+        "as": 1,
+        "note": "Dan 42' y Delap 60'; Armstrong 75'"
+       },
+       {
+        "date": "2026-12-20",
+        "home": "Sunderland",
+        "hs": 2,
+        "away": "Crystal Palace",
+        "as": 2,
+        "note": "Doblete de Osorio (PAL); Mukiele 54' y Danso al 90+4'"
+       },
+       {
+        "date": "2026-12-20",
+        "home": "Arsenal",
+        "hs": 3,
+        "away": "Manchester United",
+        "as": 2,
+        "note": "Tzolis abrió al 7'; el United termina en zona de descenso"
        }
       ]
      },
@@ -3923,33 +4013,9 @@
      }
     ],
     "next": {
-     "label": "Jornada 16 (resto) y Jornada 17",
-     "dates": "20–26 dic",
+     "label": "Jornada 16 (cierre) y Jornada 17",
+     "dates": "21–26 dic",
      "games": [
-      {
-       "date": "2026-12-20",
-       "time": "08:00",
-       "home": "Brighton",
-       "away": "Ipswich Town"
-      },
-      {
-       "date": "2026-12-20",
-       "time": "08:00",
-       "home": "Nottingham Forest",
-       "away": "Everton"
-      },
-      {
-       "date": "2026-12-20",
-       "time": "08:00",
-       "home": "Sunderland",
-       "away": "Crystal Palace"
-      },
-      {
-       "date": "2026-12-20",
-       "time": "10:30",
-       "home": "Arsenal",
-       "away": "Manchester United"
-      },
       {
        "date": "2026-12-21",
        "time": "14:00",
@@ -4008,9 +4074,21 @@
      {
       "name": "Twenty Clubs (calendario J16)",
       "url": "https://twentyclubs.com/matchweek/16"
+     },
+     {
+      "name": "ESPN (Arsenal 3–2 Man United)",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401879204"
+     },
+     {
+      "name": "Zamin (resultados del domingo, J16)",
+      "url": "https://zamin.uz/en/sport/230342-aplda-brayton-yirik-galabaga-erishdi-everton-esa-ochko-yoqotdi.html"
+     },
+     {
+      "name": "SNA (calendario y resultados)",
+      "url": "https://sportnewsafrica.com/en/fixtures/premier-league/"
      }
     ],
-    "note": "Sábado de la Jornada 16: Liverpool le ganó 2–1 al Tottenham con doblete de Gakpo y sube al tercer lugar con 29 puntos; el City venció 2–1 al Hull con dos goles de Haaland y el Newcastle goleó 1–4 al Brentford, que jugó con diez. El Arsenal (34) recibe al Manchester United el domingo. Tabla calculada a partir de los resultados."
+    "note": "Domingo de la Jornada 16: el Arsenal le ganó 3–2 al Manchester United y saca seis al City y ocho a Liverpool, que cae al 4.º lugar porque Brighton goleó 4–0 al Ipswich y sube a 30, Forest venció 2–1 al Everton y Sunderland rescató un 2–2 con Palace en el 90+4'. El lunes cierra la jornada Chelsea–Aston Villa. Tabla calculada a partir de los resultados."
    },
    {
     "id": "laliga",
@@ -4047,24 +4125,24 @@
      {
       "pos": 2,
       "team": "Real Madrid",
-      "pj": 17,
-      "g": 13,
+      "pj": 18,
+      "g": 14,
       "e": 1,
       "p": 3,
-      "gf": 44,
+      "gf": 47,
       "gc": 14,
-      "pts": 40
+      "pts": 43
      },
      {
       "pos": 3,
       "team": "Atlético de Madrid",
-      "pj": 17,
-      "g": 11,
+      "pj": 18,
+      "g": 12,
       "e": 2,
       "p": 4,
-      "gf": 37,
+      "gf": 39,
       "gc": 22,
-      "pts": 35
+      "pts": 38
      },
      {
       "pos": 4,
@@ -4123,6 +4201,17 @@
      },
      {
       "pos": 9,
+      "team": "Alavés",
+      "pj": 17,
+      "g": 6,
+      "e": 6,
+      "p": 5,
+      "gf": 27,
+      "gc": 24,
+      "pts": 24
+     },
+     {
+      "pos": 10,
       "team": "Espanyol",
       "pj": 17,
       "g": 5,
@@ -4133,18 +4222,18 @@
       "pts": 21
      },
      {
-      "pos": 10,
-      "team": "Alavés",
-      "pj": 16,
-      "g": 5,
-      "e": 6,
-      "p": 5,
-      "gf": 25,
-      "gc": 24,
+      "pos": 11,
+      "team": "Rayo Vallecano",
+      "pj": 17,
+      "g": 6,
+      "e": 3,
+      "p": 8,
+      "gf": 21,
+      "gc": 32,
       "pts": 21
      },
      {
-      "pos": 11,
+      "pos": 12,
       "team": "Racing Santander",
       "pj": 17,
       "g": 6,
@@ -4155,18 +4244,18 @@
       "pts": 21
      },
      {
-      "pos": 12,
+      "pos": 13,
       "team": "Deportivo La Coruña",
-      "pj": 16,
+      "pj": 17,
       "g": 4,
       "e": 7,
-      "p": 5,
+      "p": 6,
       "gf": 20,
-      "gc": 24,
+      "gc": 27,
       "pts": 19
      },
      {
-      "pos": 13,
+      "pos": 14,
       "team": "Osasuna",
       "pj": 17,
       "g": 5,
@@ -4175,17 +4264,6 @@
       "gf": 17,
       "gc": 32,
       "pts": 19
-     },
-     {
-      "pos": 14,
-      "team": "Rayo Vallecano",
-      "pj": 16,
-      "g": 5,
-      "e": 3,
-      "p": 8,
-      "gf": 18,
-      "gc": 30,
-      "pts": 18
      },
      {
       "pos": 15,
@@ -4200,57 +4278,57 @@
      },
      {
       "pos": 16,
-      "team": "Celta de Vigo",
-      "pj": 16,
-      "g": 2,
-      "e": 8,
-      "p": 6,
-      "gf": 14,
-      "gc": 19,
-      "pts": 14
+      "team": "Getafe",
+      "pj": 17,
+      "g": 4,
+      "e": 4,
+      "p": 9,
+      "gf": 9,
+      "gc": 26,
+      "pts": 16
      },
      {
       "pos": 17,
-      "team": "Levante",
-      "pj": 16,
+      "team": "Celta de Vigo",
+      "pj": 17,
       "g": 2,
-      "e": 7,
+      "e": 8,
       "p": 7,
-      "gf": 22,
-      "gc": 30,
-      "pts": 13
+      "gf": 14,
+      "gc": 21,
+      "pts": 14
      },
      {
       "pos": 18,
-      "team": "Getafe",
-      "pj": 16,
-      "g": 3,
-      "e": 4,
-      "p": 9,
-      "gf": 8,
-      "gc": 26,
+      "team": "Levante",
+      "pj": 17,
+      "g": 2,
+      "e": 7,
+      "p": 8,
+      "gf": 22,
+      "gc": 31,
       "pts": 13
      },
      {
       "pos": 19,
       "team": "Elche",
-      "pj": 16,
+      "pj": 17,
       "g": 2,
       "e": 6,
-      "p": 8,
+      "p": 9,
       "gf": 17,
-      "gc": 26,
+      "gc": 28,
       "pts": 12
      },
      {
       "pos": 20,
       "team": "Málaga",
-      "pj": 16,
+      "pj": 17,
       "g": 0,
       "e": 5,
-      "p": 11,
-      "gf": 13,
-      "gc": 40,
+      "p": 12,
+      "gf": 15,
+      "gc": 43,
       "pts": 5
      }
     ],
@@ -4290,6 +4368,46 @@
         "away": "Real Sociedad",
         "as": 0,
         "note": "Raphinha, dos goles en los primeros 5 minutos; Cancelo. Gerard Martín (BAR) expulsado al 38'"
+       },
+       {
+        "date": "2026-12-20",
+        "home": "Rayo Vallecano",
+        "hs": 3,
+        "away": "Málaga",
+        "as": 2,
+        "note": "Niño marcó dos para Málaga; autogol de Herrero al 20', Pedrosa y De Frutos"
+       },
+       {
+        "date": "2026-12-20",
+        "home": "Celta de Vigo",
+        "hs": 0,
+        "away": "Atlético de Madrid",
+        "as": 2,
+        "note": "Llorente 45+2' y Hancko 84'"
+       },
+       {
+        "date": "2026-12-20",
+        "home": "Alavés",
+        "hs": 2,
+        "away": "Elche",
+        "as": 0,
+        "note": "Toni Martínez y Lucas Boyé en el segundo tiempo"
+       },
+       {
+        "date": "2026-12-20",
+        "home": "Getafe",
+        "hs": 1,
+        "away": "Levante",
+        "as": 0,
+        "note": "Penal de Enes Ünal al 91' tras revisión del VAR; Nacho Pérez (LEV) expulsado"
+       },
+       {
+        "date": "2026-12-20",
+        "home": "Deportivo La Coruña",
+        "hs": 0,
+        "away": "Real Madrid",
+        "as": 3,
+        "note": "Doblete de Mbappé (20' de penal y 65') y Bellingham 78'"
        }
       ]
      },
@@ -4700,39 +4818,9 @@
      }
     ],
     "next": {
-     "label": "Jornada 17 (resto)",
-     "dates": "20–21 dic",
+     "label": "Jornada 17 (cierre)",
+     "dates": "21 dic",
      "games": [
-      {
-       "date": "2026-12-20",
-       "time": "07:00",
-       "home": "Rayo Vallecano",
-       "away": "Málaga"
-      },
-      {
-       "date": "2026-12-20",
-       "time": "09:15",
-       "home": "Celta de Vigo",
-       "away": "Atlético de Madrid"
-      },
-      {
-       "date": "2026-12-20",
-       "time": "11:30",
-       "home": "Alavés",
-       "away": "Elche"
-      },
-      {
-       "date": "2026-12-20",
-       "time": "11:30",
-       "home": "Getafe",
-       "away": "Levante"
-      },
-      {
-       "date": "2026-12-20",
-       "time": "14:00",
-       "home": "Deportivo La Coruña",
-       "away": "Real Madrid"
-      },
       {
        "date": "2026-12-21",
        "time": "14:00",
@@ -4781,16 +4869,28 @@
      {
       "name": "Claro Sports (Deportivo–Real Madrid)",
       "url": "https://www.clarosports.com/futbol/laliga/deportivo-la-coruna-vs-real-madrid-en-vivo-horario-alineaciones-y-donde-ver-la-jornada-17-de-laliga-2026/"
+     },
+     {
+      "name": "Infobae / Europa Press (Deportivo 0–3 Real Madrid)",
+      "url": "https://www.infobae.com/america/agencias/2026/12/20/cronica-del-rc-deportivo-real-madrid-0-3/"
+     },
+     {
+      "name": "Infobae / Europa Press (Getafe, Alavés y Rayo)",
+      "url": "https://www.infobae.com/america/agencias/2026/12/20/cronica-el-getafe-gana-la-partida-al-levante-y-el-alaves-es-mucho-mas-que-el-elche/"
+     },
+     {
+      "name": "SDP Noticias (Celta 0–2 Atlético)",
+      "url": "https://www.sdpnoticias.com/deportes/atletico-de-madrid-cierra-el-ano-2026-como-tercero-de-laliga-tras-vencer-al-celta-de-vigo/"
      }
     ],
-    "note": "Sábado de la Jornada 17: el Barcelona le ganó 3–0 a la Real Sociedad pese a jugar con diez desde el 38' y saca once puntos al Real Madrid, que visita al Deportivo el domingo. Sevilla goleó 4–0 al Racing y el Villarreal ganó 1–3 en Pamplona. Tabla calculada a partir de los resultados."
+    "note": "Domingo de la Jornada 17: el Real Madrid ganó 0–3 en Riazor con doblete de Mbappé y cierra el año segundo, a ocho del Barcelona; el Atlético venció 0–2 al Celta y es tercero. Getafe le ganó al Levante con penal en el 91' y el Rayo superó 3–2 al Málaga. El lunes cierra la jornada Athletic–Betis. Tabla calculada a partir de los resultados."
    },
    {
     "id": "seriea",
     "sport": "soccer",
     "name": "Serie A",
     "season": "2026/27",
-    "phase": "Jornada 16 de 38 (en curso)",
+    "phase": "Jornada 16 de 38 (completa)",
     "zones": [
      {
       "from": 1,
@@ -4872,65 +4972,65 @@
      {
       "pos": 8,
       "team": "Bologna",
-      "pj": 15,
-      "g": 6,
+      "pj": 16,
+      "g": 7,
       "e": 4,
       "p": 5,
-      "pts": 22
+      "pts": 25
      },
      {
       "pos": 9,
       "team": "Atalanta",
-      "pj": 15,
+      "pj": 16,
       "g": 6,
-      "e": 4,
+      "e": 5,
       "p": 5,
-      "pts": 22
+      "pts": 23
      },
      {
       "pos": 10,
       "team": "Napoli",
-      "pj": 15,
+      "pj": 16,
       "g": 5,
-      "e": 5,
+      "e": 6,
       "p": 5,
-      "pts": 20
+      "pts": 21
      },
      {
       "pos": 11,
-      "team": "Genoa",
-      "pj": 15,
+      "team": "Torino",
+      "pj": 16,
       "g": 5,
-      "e": 2,
-      "p": 8,
-      "pts": 17
+      "e": 4,
+      "p": 7,
+      "pts": 19
      },
      {
       "pos": 12,
-      "team": "Cagliari",
-      "pj": 15,
-      "g": 5,
-      "e": 2,
-      "p": 8,
-      "pts": 17
+      "team": "Monza",
+      "pj": 16,
+      "g": 6,
+      "e": 1,
+      "p": 9,
+      "pts": 19
      },
      {
       "pos": 13,
-      "team": "Torino",
-      "pj": 15,
-      "g": 4,
-      "e": 4,
-      "p": 7,
-      "pts": 16
+      "team": "Genoa",
+      "pj": 16,
+      "g": 5,
+      "e": 2,
+      "p": 9,
+      "pts": 17
      },
      {
       "pos": 14,
-      "team": "Monza",
-      "pj": 15,
+      "team": "Cagliari",
+      "pj": 16,
       "g": 5,
-      "e": 1,
+      "e": 2,
       "p": 9,
-      "pts": 16
+      "pts": 17
      },
      {
       "pos": 15,
@@ -4953,14 +5053,23 @@
      {
       "pos": 17,
       "team": "Fiorentina",
-      "pj": 15,
+      "pj": 16,
       "g": 3,
       "e": 3,
-      "p": 9,
+      "p": 10,
       "pts": 12
      },
      {
       "pos": 18,
+      "team": "Udinese",
+      "pj": 16,
+      "g": 3,
+      "e": 3,
+      "p": 10,
+      "pts": 12
+     },
+     {
+      "pos": 19,
       "team": "Parma",
       "pj": 16,
       "g": 3,
@@ -4969,22 +5078,13 @@
       "pts": 11
      },
      {
-      "pos": 19,
+      "pos": 20,
       "team": "Venezia",
-      "pj": 15,
+      "pj": 16,
       "g": 3,
       "e": 2,
-      "p": 10,
+      "p": 11,
       "pts": 11
-     },
-     {
-      "pos": 20,
-      "team": "Udinese",
-      "pj": 15,
-      "g": 2,
-      "e": 3,
-      "p": 10,
-      "pts": 9
      }
     ],
     "rounds": [
@@ -5031,6 +5131,46 @@
         "away": "Juventus",
         "as": 3,
         "note": "Kolo Muani 18', Woltemade 41' (pen.), Francisco Conceição 79'; Gasperini, suspendido"
+       },
+       {
+        "date": "2026-12-20",
+        "home": "Fiorentina",
+        "hs": 1,
+        "away": "Bologna",
+        "as": 3,
+        "note": "Pellegrino 12'; Darmian 51', Piccoli 66' (pen.) y Odgaard 87'. Fiorentina acabó con diez"
+       },
+       {
+        "date": "2026-12-20",
+        "home": "Torino",
+        "hs": 1,
+        "away": "Cagliari",
+        "as": 0,
+        "note": "Penal de Mandragora 31'"
+       },
+       {
+        "date": "2026-12-20",
+        "home": "Venezia",
+        "hs": 1,
+        "away": "Monza",
+        "as": 2,
+        "note": "Adams 21'; Akinsanmiro 28' y Varela 63'"
+       },
+       {
+        "date": "2026-12-20",
+        "home": "Genoa",
+        "hs": 0,
+        "away": "Udinese",
+        "as": 2,
+        "note": "Zarraga 68' y Gueye 77'"
+       },
+       {
+        "date": "2026-12-20",
+        "home": "Atalanta",
+        "hs": 2,
+        "away": "Napoli",
+        "as": 2,
+        "note": "Højlund 15' y McTominay 45+1'; Kessié 40' (pen.) y Krstović 65'"
        }
       ]
      },
@@ -5442,40 +5582,9 @@
      }
     ],
     "next": {
-     "label": "Jornada 16 (resto)",
-     "dates": "20 dic",
-     "games": [
-      {
-       "date": "2026-12-20",
-       "time": "05:30",
-       "home": "Fiorentina",
-       "away": "Bologna"
-      },
-      {
-       "date": "2026-12-20",
-       "time": "08:00",
-       "home": "Torino",
-       "away": "Cagliari"
-      },
-      {
-       "date": "2026-12-20",
-       "time": "08:00",
-       "home": "Venezia",
-       "away": "Monza"
-      },
-      {
-       "date": "2026-12-20",
-       "time": "11:00",
-       "home": "Genoa",
-       "away": "Udinese"
-      },
-      {
-       "date": "2026-12-20",
-       "time": "13:45",
-       "home": "Atalanta",
-       "away": "Napoli"
-      }
-     ]
+     "label": "Jornada 17",
+     "dates": "por confirmar",
+     "games": []
     },
     "sources": [
      {
@@ -5525,9 +5634,17 @@
      {
       "name": "Lifestyleblog (horarios J16)",
       "url": "https://www.lifestyleblog.it/blog/2026/12/serie-a-16-giornata-2026-27-orari-tv-presentazione/"
+     },
+     {
+      "name": "Sport in TV Oggi (resultados del domingo)",
+      "url": "https://www.sportintvoggi.it/notizie/risultati-serie-a-oggi-20-dicembre-2026/21/12/2026/"
+     },
+     {
+      "name": "ANSA (Atalanta 2–2 Napoli)",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-atalanta-napoli-termina-2-2-cronaca-e-foto_1160cd80-ce72-40e5-bcdd-6fa9430b726a.html"
      }
     ],
-    "note": "Jornada 16 en marcha: la Lazio goleó 2–6 en Frosinone y sigue cinco puntos arriba del Inter, que ganó 1–5 en Lecce. La Juventus le pegó 0–3 a la Roma en el Olímpico y el Milan empató 1–1 con el Como. Tabla calculada a partir de los resultados."
+    "note": "Se completó la Jornada 16: la Lazio sigue líder con cinco puntos sobre el Inter. El domingo, Atalanta y Napoli empataron 2–2, el Bologna remontó 1–3 en Florencia y ganaron Torino, Monza y Udinese. Tabla calculada a partir de los resultados."
    },
    {
     "id": "champions",
@@ -6461,10 +6578,10 @@
       "conf": "NFC",
       "div": "NFC East",
       "team": "New York Giants",
-      "w": 7,
+      "w": 8,
       "l": 5,
       "t": 1,
-      "pct": 0.577,
+      "pct": 0.607,
       "seed": 3
      },
      {
@@ -6472,9 +6589,9 @@
       "div": "NFC East",
       "team": "Washington Commanders",
       "w": 6,
-      "l": 6,
+      "l": 7,
       "t": 1,
-      "pct": 0.5,
+      "pct": 0.464,
       "seed": 10
      },
      {
@@ -6482,9 +6599,9 @@
       "div": "NFC East",
       "team": "Dallas Cowboys",
       "w": 5,
-      "l": 8,
+      "l": 9,
       "t": 0,
-      "pct": 0.385,
+      "pct": 0.357,
       "seed": 11
      },
      {
@@ -6502,9 +6619,9 @@
       "div": "NFC North",
       "team": "Chicago Bears",
       "w": 11,
-      "l": 2,
+      "l": 3,
       "t": 0,
-      "pct": 0.846,
+      "pct": 0.786,
       "seed": 2
      },
      {
@@ -6515,7 +6632,7 @@
       "l": 3,
       "t": 0,
       "pct": 0.769,
-      "seed": 6
+      "seed": 5
      },
      {
       "conf": "NFC",
@@ -6525,26 +6642,26 @@
       "l": 3,
       "t": 0,
       "pct": 0.769,
-      "seed": 5
+      "seed": 6
      },
      {
       "conf": "NFC",
       "div": "NFC North",
       "team": "Green Bay Packers",
-      "w": 7,
+      "w": 8,
       "l": 6,
       "t": 0,
-      "pct": 0.538,
+      "pct": 0.571,
       "seed": 8
      },
      {
       "conf": "NFC",
       "div": "NFC South",
       "team": "Carolina Panthers",
-      "w": 7,
+      "w": 8,
       "l": 6,
       "t": 0,
-      "pct": 0.538,
+      "pct": 0.571,
       "seed": 4
      },
      {
@@ -6552,30 +6669,30 @@
       "div": "NFC South",
       "team": "Tampa Bay Buccaneers",
       "w": 5,
-      "l": 8,
+      "l": 9,
       "t": 0,
-      "pct": 0.385,
+      "pct": 0.357,
       "seed": 12
      },
      {
       "conf": "NFC",
       "div": "NFC South",
       "team": "Atlanta Falcons",
-      "w": 3,
+      "w": 4,
       "l": 10,
       "t": 0,
-      "pct": 0.231,
-      "seed": 15
+      "pct": 0.286,
+      "seed": 14
      },
      {
       "conf": "NFC",
       "div": "NFC South",
       "team": "New Orleans Saints",
-      "w": 3,
+      "w": 4,
       "l": 10,
       "t": 0,
-      "pct": 0.231,
-      "seed": 16
+      "pct": 0.286,
+      "seed": 15
      },
      {
       "conf": "NFC",
@@ -6591,10 +6708,10 @@
       "conf": "NFC",
       "div": "NFC West",
       "team": "Los Angeles Rams",
-      "w": 7,
+      "w": 8,
       "l": 6,
       "t": 0,
-      "pct": 0.538,
+      "pct": 0.571,
       "seed": 9
      },
      {
@@ -6612,19 +6729,19 @@
       "div": "NFC West",
       "team": "Arizona Cardinals",
       "w": 4,
-      "l": 9,
+      "l": 10,
       "t": 0,
-      "pct": 0.308,
-      "seed": 14
+      "pct": 0.286,
+      "seed": 16
      },
      {
       "conf": "AFC",
       "div": "AFC East",
       "team": "Buffalo Bills",
-      "w": 11,
+      "w": 12,
       "l": 2,
       "t": 0,
-      "pct": 0.846,
+      "pct": 0.857,
       "seed": 1
      },
      {
@@ -6641,20 +6758,20 @@
       "conf": "AFC",
       "div": "AFC East",
       "team": "New York Jets",
-      "w": 4,
+      "w": 5,
       "l": 9,
       "t": 0,
-      "pct": 0.308,
-      "seed": 11
+      "pct": 0.357,
+      "seed": 9
      },
      {
       "conf": "AFC",
       "div": "AFC East",
       "team": "Miami Dolphins",
       "w": 1,
-      "l": 12,
+      "l": 13,
       "t": 0,
-      "pct": 0.077,
+      "pct": 0.071,
       "seed": 16
      },
      {
@@ -6662,10 +6779,10 @@
       "div": "AFC North",
       "team": "Cincinnati Bengals",
       "w": 9,
-      "l": 4,
+      "l": 5,
       "t": 0,
-      "pct": 0.692,
-      "seed": 3
+      "pct": 0.643,
+      "seed": 4
      },
      {
       "conf": "AFC",
@@ -6673,8 +6790,8 @@
       "team": "Pittsburgh Steelers",
       "w": 8,
       "l": 5,
-      "t": 0,
-      "pct": 0.615,
+      "t": 1,
+      "pct": 0.607,
       "seed": 6
      },
      {
@@ -6682,9 +6799,9 @@
       "div": "AFC North",
       "team": "Cleveland Browns",
       "w": 8,
-      "l": 5,
+      "l": 6,
       "t": 0,
-      "pct": 0.615,
+      "pct": 0.571,
       "seed": 7
      },
      {
@@ -6693,58 +6810,58 @@
       "team": "Baltimore Ravens",
       "w": 4,
       "l": 9,
-      "t": 0,
-      "pct": 0.308,
+      "t": 1,
+      "pct": 0.321,
       "seed": 12
      },
      {
       "conf": "AFC",
       "div": "AFC South",
       "team": "Jacksonville Jaguars",
-      "w": 9,
+      "w": 10,
       "l": 4,
       "t": 0,
-      "pct": 0.692,
-      "seed": 4
+      "pct": 0.714,
+      "seed": 3
      },
      {
       "conf": "AFC",
       "div": "AFC South",
       "team": "Houston Texans",
       "w": 5,
-      "l": 8,
+      "l": 9,
       "t": 0,
-      "pct": 0.385,
-      "seed": 9
+      "pct": 0.357,
+      "seed": 10
      },
      {
       "conf": "AFC",
       "div": "AFC South",
       "team": "Indianapolis Colts",
       "w": 4,
-      "l": 9,
+      "l": 10,
       "t": 0,
-      "pct": 0.308,
+      "pct": 0.286,
       "seed": 13
      },
      {
       "conf": "AFC",
       "div": "AFC South",
       "team": "Tennessee Titans",
-      "w": 2,
+      "w": 3,
       "l": 11,
       "t": 0,
-      "pct": 0.154,
+      "pct": 0.214,
       "seed": 14
      },
      {
       "conf": "AFC",
       "div": "AFC West",
       "team": "Denver Broncos",
-      "w": 10,
+      "w": 11,
       "l": 3,
       "t": 0,
-      "pct": 0.769,
+      "pct": 0.786,
       "seed": 2
      },
      {
@@ -6762,10 +6879,10 @@
       "div": "AFC West",
       "team": "Las Vegas Raiders",
       "w": 5,
-      "l": 8,
+      "l": 9,
       "t": 0,
-      "pct": 0.385,
-      "seed": 10
+      "pct": 0.357,
+      "seed": 11
      },
      {
       "conf": "AFC",
@@ -6798,6 +6915,98 @@
         "away": "Seattle Seahawks",
         "as": 25,
         "note": "Darnold lanzó TD a Smith-Njigba y a Kupp; Seattle remontó un 17–9 en el tercer cuarto"
+       },
+       {
+        "date": "2026-12-19",
+        "home": "Buffalo Bills",
+        "hs": 34,
+        "away": "Chicago Bears",
+        "as": 28,
+        "note": "Allen lanzó 4 TD; DJ Moore, 2 TD por Chicago"
+       },
+       {
+        "date": "2026-12-20",
+        "home": "Carolina Panthers",
+        "hs": 45,
+        "away": "Cincinnati Bengals",
+        "as": 20,
+        "note": "Bryce Young, 340 yardas y 4 TD"
+       },
+       {
+        "date": "2026-12-20",
+        "home": "Houston Texans",
+        "hs": 10,
+        "away": "Jacksonville Jaguars",
+        "as": 16,
+        "note": "Jacksonville gana la AFC Sur; Lawrence salió con conmoción"
+       },
+       {
+        "date": "2026-12-20",
+        "home": "New York Giants",
+        "hs": 21,
+        "away": "Cleveland Browns",
+        "as": 13,
+        "note": "Los Giants anotaron sus 21 puntos en la segunda mitad"
+       },
+       {
+        "date": "2026-12-20",
+        "home": "Green Bay Packers",
+        "hs": 28,
+        "away": "Miami Dolphins",
+        "as": 7,
+        "note": "Love, 2 TD"
+       },
+       {
+        "date": "2026-12-20",
+        "home": "Pittsburgh Steelers",
+        "hs": 13,
+        "away": "Baltimore Ravens",
+        "as": 13,
+        "note": "Empate en tiempo extra"
+       },
+       {
+        "date": "2026-12-20",
+        "home": "Tampa Bay Buccaneers",
+        "hs": 20,
+        "away": "New Orleans Saints",
+        "as": 32
+       },
+       {
+        "date": "2026-12-20",
+        "home": "Tennessee Titans",
+        "hs": 20,
+        "away": "Indianapolis Colts",
+        "as": 14
+       },
+       {
+        "date": "2026-12-20",
+        "home": "Washington Commanders",
+        "hs": 21,
+        "away": "Atlanta Falcons",
+        "as": 22
+       },
+       {
+        "date": "2026-12-20",
+        "home": "Arizona Cardinals",
+        "hs": 14,
+        "away": "New York Jets",
+        "as": 35,
+        "note": "Geno Smith, 2 TD"
+       },
+       {
+        "date": "2026-12-20",
+        "home": "Las Vegas Raiders",
+        "hs": 30,
+        "away": "Denver Broncos",
+        "as": 31
+       },
+       {
+        "date": "2026-12-20",
+        "home": "Los Angeles Rams",
+        "hs": 30,
+        "away": "Dallas Cowboys",
+        "as": 23,
+        "note": "Dallas ganaba 13–7 al medio; los Rams anotaron 16 en el tercer cuarto. Vaqueros eliminados"
        }
       ]
      },
@@ -7456,86 +7665,9 @@
      }
     ],
     "next": {
-     "label": "Semana 15 (resto)",
-     "dates": "20–21 dic",
+     "label": "Semana 15 (cierre) y Semana 16",
+     "dates": "20–27 dic",
      "games": [
-      {
-       "date": "2026-12-20",
-       "time": "12:00",
-       "home": "Carolina Panthers",
-       "away": "Cincinnati Bengals",
-       "note": "FOX"
-      },
-      {
-       "date": "2026-12-20",
-       "time": "12:00",
-       "home": "Green Bay Packers",
-       "away": "Miami Dolphins",
-       "note": "FOX"
-      },
-      {
-       "date": "2026-12-20",
-       "time": "12:00",
-       "home": "Houston Texans",
-       "away": "Jacksonville Jaguars",
-       "note": "CBS"
-      },
-      {
-       "date": "2026-12-20",
-       "time": "12:00",
-       "home": "New York Giants",
-       "away": "Cleveland Browns",
-       "note": "CBS"
-      },
-      {
-       "date": "2026-12-20",
-       "time": "12:00",
-       "home": "Pittsburgh Steelers",
-       "away": "Baltimore Ravens",
-       "note": "CBS"
-      },
-      {
-       "date": "2026-12-20",
-       "time": "12:00",
-       "home": "Tampa Bay Buccaneers",
-       "away": "New Orleans Saints",
-       "note": "FOX"
-      },
-      {
-       "date": "2026-12-20",
-       "time": "12:00",
-       "home": "Tennessee Titans",
-       "away": "Indianapolis Colts",
-       "note": "CBS"
-      },
-      {
-       "date": "2026-12-20",
-       "time": "12:00",
-       "home": "Washington Commanders",
-       "away": "Atlanta Falcons",
-       "note": "FOX"
-      },
-      {
-       "date": "2026-12-20",
-       "time": "15:05",
-       "home": "Arizona Cardinals",
-       "away": "New York Jets",
-       "note": "FOX"
-      },
-      {
-       "date": "2026-12-20",
-       "time": "15:25",
-       "home": "Las Vegas Raiders",
-       "away": "Denver Broncos",
-       "note": "CBS"
-      },
-      {
-       "date": "2026-12-20",
-       "time": "15:25",
-       "home": "Los Angeles Rams",
-       "away": "Dallas Cowboys",
-       "note": "Semana 15, CBS"
-      },
       {
        "date": "2026-12-20",
        "time": "19:20",
@@ -7559,7 +7691,7 @@
       }
      ]
     },
-    "note": "Semana 15: los 49ers ganaron 31–21 en casa de los Chargers el jueves y quedan 13–1. El sábado, Seattle remontó y le ganó 17–25 a Philadelphia (9–5); Bears–Bills, duelo de equipos 11–2, se jugaba al cierre de esta edición. Hoy domingo los Vaqueros visitan a los Rams y por la noche Lions y Vikings (10–3) chocan por la NFC Norte. Siembras aproximadas por porcentaje.",
+    "note": "Semana 15: los Vaqueros perdieron 30–23 en Los Ángeles y quedan eliminados; Jacksonville ganó la AFC Sur por segundo año seguido y Carolina aplastó 45–20 a Cincinnati. El sábado Buffalo le ganó 34–28 a Chicago, Steelers y Ravens empataron 13–13 y Denver ganó 31–30 en Las Vegas. Lions–Vikings (domingo por la noche) y Chiefs–Patriots (lunes) quedan pendientes. Siembras aproximadas por porcentaje.",
     "sources": [
      {
       "name": "NBC Sports (Love pone 17–7 a Green Bay)",
@@ -7612,6 +7744,22 @@
      {
       "name": "NFL.com (Sunday Night Football)",
       "url": "https://www.nfl.com/schedules/2026/prime-time/sunday-night-football"
+     },
+     {
+      "name": "ESPN (Rams 30–23 Cowboys)",
+      "url": "https://www.espn.com/nfl/recap?gameId=401873136"
+     },
+     {
+      "name": "Yahoo Sports (Cowboys eliminados)",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-vs-rams-live-updates-193600856.html"
+     },
+     {
+      "name": "CBS Sports (marcadores Semana 15)",
+      "url": "https://www.cbssports.com/nfl/scoreboard/2026/regular/15/"
+     },
+     {
+      "name": "TL;DR Daily (resumen del domingo)",
+      "url": "https://tldrdailynews.com/news/sports/sports/panthers-rout-bengals-jaguars-clinch-division-as-week-15-concludes-pq4rxlf54r"
      }
     ]
    }
@@ -7625,7 +7773,7 @@
      "ligamx"
     ],
     "color": "oklch(72% 0.13 252)",
-    "note": "Arma plantel para el Clausura 2027: el central Alejandro «Pue» Gómez, de Xolos, llegó a Monterrey como primer refuerzo y el lunes pasa exámenes médicos; también suenan el paraguayo Mateo Gamarra (Olimpia) y Julián Araujo a préstamo desde el Bournemouth, aún sin anuncio oficial. Almeyda sigue al mando, la pretemporada arranca el 21 de diciembre y el debut es el domingo 10 de enero a las 20:00 h en Pachuca."
+    "note": "Arranca la pretemporada este lunes 21 de diciembre. Según Mediotiempo, Rayados ya aseguró a Julián Araujo a préstamo por seis meses desde el Bournemouth, con opción de compra, aunque falta el anuncio oficial; el central Alejandro «Pue» Gómez es el primer refuerzo y suena Mateo Gamarra. Debuta el domingo 10 de enero a las 20:00 h en Pachuca."
    },
    {
     "team": "Liverpool",
@@ -7636,7 +7784,7 @@
      "champions"
     ],
     "color": "oklch(65% 0.19 25)",
-    "note": "Volvió a ganar en la Premier: 2–1 al Tottenham en Anfield con doblete de Cody Gakpo, el segundo de cabeza al 83' tras centro de Barcola, todavía sin Van Dijk. Sube al tercer lugar con 29 puntos, a cinco del Arsenal, y el 26 de diciembre (11:30 h) visita al Hull City en el Boxing Day."
+    "note": "Ganó 2–1 al Tottenham con doblete de Gakpo, pero el domingo Brighton goleó y lo bajó al cuarto lugar (29 puntos), y el Arsenal, tras vencer 3–2 al United, ya le saca ocho. El siguiente partido es el Boxing Day: visita al Hull City el 26 de diciembre a las 11:30 h."
    },
    {
     "team": "Dallas Cowboys",
@@ -7646,7 +7794,7 @@
      "nfl"
     ],
     "color": "oklch(80% 0.05 245)",
-    "note": "Con 5–8 y obligado a ganar, visita hoy domingo a los Rams (7–6) a las 15:25 h. Jake Ferguson (rodilla/tobillo) y KaVontae Turpin (dedo del pie) aparecen como dudosos; Quinnen Williams, Tyler Booker y Broderick Jones jugarán sin restricción. Por los Rams, Myles Garrett es duda pero se espera que juegue."
+    "note": "Perdió 30–23 con los Rams en Los Ángeles y queda eliminado de los playoffs con marca de 5–9. Ganaba 13–7 al medio tiempo, pero los Rams anotaron 16 puntos sin respuesta en el tercer cuarto. Cierra en casa contra Jacksonville, campeón de la AFC Sur, el domingo 27 a las 19:20 h (NBC)."
    }
   ]
  }

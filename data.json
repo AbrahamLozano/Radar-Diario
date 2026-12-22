@@ -23,20 +23,16 @@
  },
  "keyDates": [
   {
-   "date": "2026-12-21",
-   "label": "Arranca la pretemporada de Rayados rumbo al Clausura 2027"
-  },
-  {
-   "date": "2026-12-21",
-   "label": "Chelsea vs Aston Villa, 14:00 h (Premier, cierre de la J16)"
-  },
-  {
    "date": "2026-12-22",
    "label": "Nintendo Direct de la película de The Legend of Zelda, 8:00 h"
   },
   {
    "date": "2026-12-22",
    "label": "Final de vuelta Liga MX Femenil: América vs Rayadas (ida 4–2), Estadio Azteca"
+  },
+  {
+   "date": "2026-12-24",
+   "label": "Última temporada de Destiny Rising, «Season of Afterglow»"
   },
   {
    "date": "2026-12-26",
@@ -200,6 +196,10 @@
    "label": "Estreno de CoComelon: The Movie"
   },
   {
+   "date": "2027-02-21",
+   "label": "Destiny Rising apaga sus servidores"
+  },
+  {
    "date": "2027-02-25",
    "label": "Sale Atelier Karia (PC, PS5, Xbox Series, Switch 2)"
   },
@@ -309,6 +309,95 @@
   }
  ],
  "editions": [
+  {
+   "id": "2026-12-22",
+   "label": "Martes 22 dic 2026",
+   "summary": "Lunes tranquilo antes de Navidad: NetEase anunció el cierre de Destiny Rising, un juez desechó la demanda por los reembolsos de aranceles de la PS5 y «Dan Da Dan» confirmó película para 2028. En IA, OpenAI presentó GPT-6.2 Cyber y GPT-Ada, este último probado en animación y videojuegos. No hubo novedades relevantes en desarrollo 3D ni en UX. En deportes, el Aston Villa le ganó 0–2 al Chelsea, el Athletic venció 2–1 al Betis y los Lions ganaron 27–24 en Minnesota.",
+   "items": [
+    {
+     "topic": "gaming",
+     "date": "2026-12-21",
+     "tag": "Cierre",
+     "lead": true,
+     "title": "Destiny Rising cerrará sus servidores el 21 de febrero de 2027",
+     "summary": "NetEase apagará el spin-off móvil de Destiny tras un año y medio en el mercado. Ya no se pueden crear cuentas ni comprar moneda, aunque la última temporada, «Season of Afterglow», sí llega el 24 de diciembre. Según datos citados por MobileGamer, el juego acumuló unos 14 millones de descargas.",
+     "sources": [
+      {
+       "name": "This Week in Videogames",
+       "url": "https://thisweekinvideogames.com/news/destiny-rising-shutting-down-in-february-2027/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-21",
+     "tag": "Legal",
+     "title": "Un juez desecha la demanda por los reembolsos de aranceles de la PS5",
+     "summary": "El juez Charles Breyer aceptó la moción de Sony para descartar la demanda de compradores de PS5 que pedían parte de los reembolsos de aranceles en EE. UU. tras la subida de precio de 2025. Los demandantes tienen 45 días para corregir su escrito; Sony estima recibir unos 508 millones de dólares en reembolsos.",
+     "sources": [
+      {
+       "name": "This Week in Videogames",
+       "url": "https://thisweekinvideogames.com/news/judge-rules-to-dismiss-playstation-tariff-refund-lawsuit/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-21",
+     "tag": "Polémica",
+     "title": "El jefe de RGG Studio se disculpa por sus comentarios sobre las jugadoras de Like a Dragon",
+     "summary": "Masayoshi Yokoyama pidió disculpas en X por decir en una entrevista que no pasaría nada si las jugadoras dejaran la saga, que según él son cerca del 40 % del público. Aun así, aseguró que el estudio seguirá haciendo juegos pensados para hombres adultos, y la reacción en redes fue escéptica.",
+     "sources": [
+      {
+       "name": "This Week in Videogames",
+       "url": "https://thisweekinvideogames.com/news/like-a-dragon-studio-boss-apologises-for-comments-about-female-players-says-studio-will-still-make-games-for-grown-men/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-21",
+     "tag": "Anime",
+     "lead": true,
+     "title": "«Dan Da Dan» tendrá película en 2028 y tercera temporada en julio de 2027",
+     "summary": "Science SARU animará ambos proyectos, anunciados en Jump Festa 2027. La película adaptará el arco de Zuma bajo la dirección de Fuga Yamashiro, mientras que Tetsuya Wakano toma la serie a partir de la tercera temporada.",
+     "sources": [
+      {
+       "name": "AWN",
+       "url": "https://www.awn.com/news/dan-da-dan-feature-film-set-2028-season-3-arrives-july-2027"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-21",
+     "tag": "Datos",
+     "mx": true,
+     "title": "El anime le dejó a Netflix 5,040 millones de dólares en 2025; Latinoamérica duplicó su gasto",
+     "summary": "Un análisis de Parrot Analytics, publicado junto al informe anual de la Asociación de Animación Japonesa, calcula que el anime fue el 11 % de los ingresos de Netflix en 2025. En Latinoamérica los ingresos por anime en streaming crecieron 108 % hasta 1,050 millones, y junto con Europa explican más de la mitad del crecimiento mundial desde 2023.",
+     "sources": [
+      {
+       "name": "AWN",
+       "url": "https://www.awn.com/news/parrot-analytics-anime-brought-netflix-504-billion-2025"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-21",
+     "tag": "Modelos",
+     "lead": true,
+     "title": "OpenAI lanza GPT-6.2 Cyber y GPT-Ada, solo para clientes seleccionados",
+     "summary": "GPT-6.2 Cyber, enfocado en ciberseguridad, se pide por solicitud o a través de Amazon Bedrock; GPT-Ada es el primer modelo del programa «Voyager», limitado a socios elegidos y sin precio público, y fue probado en animación y desarrollo de videojuegos. Con ellos, OpenAI suma 51 modelos lanzados en 2026, casi uno por semana.",
+     "sources": [
+      {
+       "name": "Fortune",
+       "url": "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year"
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-21",
    "label": "Lunes 21 dic 2026",
@@ -2542,171 +2631,10 @@
      ]
     }
    ]
-  },
-  {
-   "id": "2026-12-08",
-   "label": "Martes 8 dic 2026",
-   "summary": "Se acabó el sueño de Rayados: empató 1–1 en el Akron con diez hombres y Chivas avanzó por su mejor posición; la final contra Cruz Azul es el jueves 10 (20:00 h) y el domingo 13. Al cierre, los Vaqueros perdían 30–10 al medio tiempo en Seattle. En animación, los Globos de Oro nominaron a «Iron Boy», «Ray Gunn», «Toy Story 5» y «Wildwood», entre otras, y por fin salió el tráiler de «Beyond the Spider-Verse», primera película animada hecha por completo para IMAX. Hoy arranca la Jornada 6 de Champions; Liverpool juega el miércoles.",
-   "items": [
-    {
-     "topic": "gaming",
-     "date": "2026-12-07",
-     "tag": "Tráiler",
-     "lead": true,
-     "title": "Stranger Than Heaven muestra sus actos 4 y 5 antes de su estreno en enero",
-     "summary": "Sega y RGG Studio publicaron el tráiler de historia de los actos 4 y 5, ambientados en Atami en 1951 y en Shinjuku en 1965. El juego recorre cinco ciudades a lo largo de cinco décadas y sale el 15 de enero de 2027 en PC, PS5 y Xbox Series X|S.",
-     "sources": [
-      {
-       "name": "Simulation Daily",
-       "url": "https://simulationdaily.com/news/today-in-gaming-news-december-7-2026"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-07",
-     "tag": "PS Plus",
-     "title": "Dynasty Warriors: Origins, primer juego confirmado de PS Plus Extra en diciembre",
-     "summary": "Sony confirmó el musou de Koei Tecmo como el primer título de PS Plus Extra del mes; además, Ratchet & Clank de PS2 llega al catálogo de clásicos de Premium. La lista completa se publica el miércoles 9 y los juegos estarían disponibles a partir del martes 15.",
-     "sources": [
-      {
-       "name": "PlayStation LifeStyle",
-       "url": "https://www.playstationlifestyle.net/2026/12/07/ps-plus-december-game-dynasty-warriors-origins"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-07",
-     "tag": "Gameplay",
-     "title": "Atelier Karia enseña 25 minutos de juego: síntesis, casas en el aire y combate por turnos",
-     "summary": "Koei Tecmo mostró el sistema de síntesis con piezas de maná, la construcción de viviendas en el aire y un combate que pausa el tiempo al abrir el menú de comandos. Sale el 25 de febrero de 2027 en PC, PS5, Xbox Series X|S y Switch 2.",
-     "sources": [
-      {
-       "name": "Simulation Daily",
-       "url": "https://simulationdaily.com/news/today-in-gaming-news-december-7-2026"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-07",
-     "tag": "Premios",
-     "lead": true,
-     "title": "Globos de Oro: seis nominadas a mejor película animada, con «Toy Story 5» al frente",
-     "summary": "Compiten «Coyote vs. Acme», «Iron Boy», «Ray Gunn», «Tangles», «Toy Story 5» y «Wildwood». «Toy Story 5» suma tres candidaturas (también canción original y logro en taquilla) y «Wildwood» dos; «Iron Boy» entró en lugar de «Hoppers», que sí estaba en los Critics Choice. La gala es el domingo 10 de enero, conducida por Nikki Glaser.",
-     "sources": [
-      {
-       "name": "Cartoon Brew",
-       "url": "https://www.cartoonbrew.com/awards/golden-globe-animation-nominations-2026-270197.html"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-07",
-     "tag": "Tráiler",
-     "title": "Sale el tráiler de «Beyond the Spider-Verse», la primera animada hecha toda para IMAX",
-     "summary": "Sony publicó el primer avance de la película de Bob Persichetti y Justin K. Thompson, que llega a cines el 18 de junio de 2027. Según Creative Bloq, es el primer largometraje animado producido completo en el formato 1.43:1 de IMAX; el equipo usó herramientas de visualización de Framestore y una cámara virtual en Unreal Engine.",
-     "sources": [
-      {
-       "name": "Creative Bloq",
-       "url": "https://www.creativebloq.com/news/spider-man-beyond-the-spider-verse-trailer-reveals-a-groundbreaking-first-for-animation"
-      },
-      {
-       "name": "BroadwayWorld",
-       "url": "https://www.broadwayworld.com/bwwtv/article/SPIDER-MAN-BEYOND-THE-SPIDER-VERSE-Releases-New-Trailer-and-Images-20261207"
-      }
-     ]
-    },
-    {
-     "topic": "ux",
-     "date": "2026-12-07",
-     "tag": "Agentes",
-     "lead": true,
-     "title": "Google publica A2UI 1.0, un estándar para que los agentes de IA respondan con interfaces",
-     "summary": "A2UI es un protocolo abierto para que un agente devuelva componentes interactivos (formularios, tarjetas, botones) en lugar de solo texto, con llamadas a funciones en ambos sentidos. Para quien diseña UI, apunta a un futuro en el que las pantallas se arman al vuelo dentro de la conversación.",
-     "sources": [
-      {
-       "name": "AI Agents Directory",
-       "url": "https://aiagentsdirectory.com/news/ai-agents-news-brief-december-7-2026"
-      },
-      {
-       "name": "InfoQ",
-       "url": "https://www.infoq.com/news/2026/12/google-a2ui-1"
-      }
-     ]
-    },
-    {
-     "topic": "ux",
-     "date": "2026-12-04",
-     "tag": "Figma",
-     "title": "El agente de Figma ya acepta videos como referencia",
-     "summary": "Ahora puedes adjuntar archivos MP4 de hasta 50 MB en el chat del agente de Figma para mostrarle una animación o un flujo de referencia. Funciona en Figma Design y en Motion.",
-     "sources": [
-      {
-       "name": "Releasebot (notas de Figma)",
-       "url": "https://releasebot.io/updates/figma"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-07",
-     "tag": "Investigación",
-     "lead": true,
-     "title": "ARC Prize 2026: superan el 90 % en ARC-AGI-2, pero el gran premio sigue sin dueño",
-     "summary": "Yi-Chia Chen logró 91.25 % en la prueba privada de ARC-AGI-2 y cuatro equipos pasaron del 85 %. En la versión 3, más difícil, ganó Tufa Labs con 72.56 %, así que la bolsa de 700 000 dólares queda pendiente.",
-     "sources": [
-      {
-       "name": "The Neuron",
-       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/"
-      },
-      {
-       "name": "ARC Prize",
-       "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-07",
-     "tag": "Audio",
-     "title": "ElevenLabs añade efectos de audio a ElevenCreative",
-     "summary": "La nueva función deja definir dónde suena la voz y el ambiente que la rodea antes de generar el audio. Además, Flows suma edición de video y diseño de voz; útil para narraciones y material de clase.",
-     "sources": [
-      {
-       "name": "AI News Hub",
-       "url": "https://aienews.org/digest/2026-12-07/"
-      },
-      {
-       "name": "ElevenLabs",
-       "url": "https://elevenlabs.io/blog/introducing-audio-effects"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-07",
-     "tag": "Código",
-     "title": "GitHub lanza Copilot Fusion para todos sus planes",
-     "summary": "GitHub dice que su nuevo agente de programación queda primero entre 17 agentes en una prueba de código, a un tercio del costo. Está disponible en todos los planes de Copilot.",
-     "sources": [
-      {
-       "name": "AI Agents Directory",
-       "url": "https://aiagentsdirectory.com/news/ai-agents-news-brief-december-7-2026"
-      },
-      {
-       "name": "GitHub Blog",
-       "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
-      }
-     ]
-    }
-   ]
   }
  ],
  "sports": {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "intro": "Tabla general y resultados de cada liga. Los resultados se acumulan cada noche y las ligas siguen de una temporada a la siguiente (la Liga MX pasa del Apertura al Clausura). Las jornadas anteriores al 3 de noviembre no están cargadas.",
   "leagues": [
    {
@@ -3244,7 +3172,7 @@
     "sport": "soccer",
     "name": "Premier League",
     "season": "2026/27",
-    "phase": "Jornada 16 de 38 (en curso)",
+    "phase": "Jornada 16 de 38 (completa)",
     "zones": [
      {
       "from": 1,
@@ -3316,6 +3244,15 @@
      },
      {
       "pos": 7,
+      "team": "Aston Villa",
+      "pj": 16,
+      "g": 6,
+      "e": 7,
+      "p": 3,
+      "pts": 25
+     },
+     {
+      "pos": 8,
       "team": "Newcastle United",
       "pj": 16,
       "g": 7,
@@ -3324,7 +3261,7 @@
       "pts": 25
      },
      {
-      "pos": 8,
+      "pos": 9,
       "team": "Hull City",
       "pj": 16,
       "g": 6,
@@ -3333,31 +3270,22 @@
       "pts": 24
      },
      {
-      "pos": 9,
+      "pos": 10,
       "team": "Chelsea",
-      "pj": 15,
+      "pj": 16,
       "g": 7,
       "e": 2,
-      "p": 6,
+      "p": 7,
       "pts": 23
      },
      {
-      "pos": 10,
+      "pos": 11,
       "team": "Bournemouth",
       "pj": 16,
       "g": 6,
       "e": 5,
       "p": 5,
       "pts": 23
-     },
-     {
-      "pos": 11,
-      "team": "Aston Villa",
-      "pj": 15,
-      "g": 5,
-      "e": 7,
-      "p": 3,
-      "pts": 22
      },
      {
       "pos": 12,
@@ -3517,6 +3445,14 @@
         "away": "Manchester United",
         "as": 2,
         "note": "Tzolis abrió al 7'; el United termina en zona de descenso"
+       },
+       {
+        "date": "2026-12-21",
+        "home": "Chelsea",
+        "hs": 0,
+        "away": "Aston Villa",
+        "as": 2,
+        "note": "Doblete de Alysson (9' y 37'); João Gomes (AVL) expulsado al 55'; a Chelsea le anularon dos goles por fuera de lugar"
        }
       ]
      },
@@ -4013,15 +3949,9 @@
      }
     ],
     "next": {
-     "label": "Jornada 16 (cierre) y Jornada 17",
-     "dates": "21–26 dic",
+     "label": "Jornada 17 (Boxing Day)",
+     "dates": "26–28 dic",
      "games": [
-      {
-       "date": "2026-12-21",
-       "time": "14:00",
-       "home": "Chelsea",
-       "away": "Aston Villa"
-      },
       {
        "date": "2026-12-26",
        "time": "11:30",
@@ -4031,6 +3961,14 @@
      ]
     },
     "sources": [
+     {
+      "name": "Aston Villa (crónica Chelsea 0–2 Villa)",
+      "url": "https://www.avfc.co.uk/news/2026/december/21/report-chelsea-0-2-aston-villa/"
+     },
+     {
+      "name": "ESPN (Chelsea 0–2 Aston Villa)",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401879202"
+     },
      {
       "name": "Datos: Sportradar",
       "url": ""
@@ -4088,14 +4026,14 @@
       "url": "https://sportnewsafrica.com/en/fixtures/premier-league/"
      }
     ],
-    "note": "Domingo de la Jornada 16: el Arsenal le ganó 3–2 al Manchester United y saca seis al City y ocho a Liverpool, que cae al 4.º lugar porque Brighton goleó 4–0 al Ipswich y sube a 30, Forest venció 2–1 al Everton y Sunderland rescató un 2–2 con Palace en el 90+4'. El lunes cierra la jornada Chelsea–Aston Villa. Tabla calculada a partir de los resultados."
+    "note": "La Jornada 16 cerró el lunes con un 0–2 del Aston Villa en Stamford Bridge: Alysson marcó dos veces y Villa sube al 7.º lugar con 12 partidos sin perder en liga, aun jugando con diez desde el 55'. El Arsenal lidera con 37, seis más que el City y ocho más que Liverpool (4.º). Tabla calculada a partir de los resultados."
    },
    {
     "id": "laliga",
     "sport": "soccer",
     "name": "LaLiga",
     "season": "2026/27",
-    "phase": "Jornada 17 de 38 (en curso)",
+    "phase": "Jornada 17 de 38 (completa)",
     "zones": [
      {
       "from": 1,
@@ -4147,12 +4085,12 @@
      {
       "pos": 4,
       "team": "Real Betis",
-      "pj": 16,
+      "pj": 17,
       "g": 9,
       "e": 4,
-      "p": 3,
-      "gf": 28,
-      "gc": 23,
+      "p": 4,
+      "gf": 29,
+      "gc": 25,
       "pts": 31
      },
      {
@@ -4168,6 +4106,17 @@
      },
      {
       "pos": 6,
+      "team": "Athletic Club",
+      "pj": 17,
+      "g": 7,
+      "e": 6,
+      "p": 4,
+      "gf": 28,
+      "gc": 18,
+      "pts": 27
+     },
+     {
+      "pos": 7,
       "team": "Villarreal",
       "pj": 17,
       "g": 8,
@@ -4178,7 +4127,7 @@
       "pts": 27
      },
      {
-      "pos": 7,
+      "pos": 8,
       "team": "Real Sociedad",
       "pj": 18,
       "g": 8,
@@ -4187,17 +4136,6 @@
       "gf": 28,
       "gc": 37,
       "pts": 25
-     },
-     {
-      "pos": 8,
-      "team": "Athletic Club",
-      "pj": 16,
-      "g": 6,
-      "e": 6,
-      "p": 4,
-      "gf": 26,
-      "gc": 17,
-      "pts": 24
      },
      {
       "pos": 9,
@@ -4408,6 +4346,14 @@
         "away": "Real Madrid",
         "as": 3,
         "note": "Doblete de Mbappé (20' de penal y 65') y Bellingham 78'"
+       },
+       {
+        "date": "2026-12-21",
+        "home": "Athletic Club",
+        "hs": 2,
+        "away": "Real Betis",
+        "as": 1,
+        "note": "Deossa 10' (BET); Robert Navarro 49' y Nico Williams 66'. Iñaki Williams (ATH) expulsado al 44'"
        }
       ]
      },
@@ -4818,18 +4764,15 @@
      }
     ],
     "next": {
-     "label": "Jornada 17 (cierre)",
-     "dates": "21 dic",
-     "games": [
-      {
-       "date": "2026-12-21",
-       "time": "14:00",
-       "home": "Athletic Club",
-       "away": "Real Betis"
-      }
-     ]
+     "label": "Jornada 18",
+     "dates": "por confirmar (enero)",
+     "games": []
     },
     "sources": [
+     {
+      "name": "GidStats (Athletic 2–1 Betis)",
+      "url": "https://gidstats.com/es/futbol/la-liga/2026-12-21-1570494-athletic-club-real-betis/"
+     },
      {
       "name": "ESPN (Atlético 2–2 Valencia)",
       "url": "https://www.espn.com/soccer/report/_/gameId/401882776"
@@ -4883,7 +4826,7 @@
       "url": "https://www.sdpnoticias.com/deportes/atletico-de-madrid-cierra-el-ano-2026-como-tercero-de-laliga-tras-vencer-al-celta-de-vigo/"
      }
     ],
-    "note": "Domingo de la Jornada 17: el Real Madrid ganó 0–3 en Riazor con doblete de Mbappé y cierra el año segundo, a ocho del Barcelona; el Atlético venció 0–2 al Celta y es tercero. Getafe le ganó al Levante con penal en el 91' y el Rayo superó 3–2 al Málaga. El lunes cierra la jornada Athletic–Betis. Tabla calculada a partir de los resultados."
+    "note": "La Jornada 17 cerró el lunes con un 2–1 del Athletic al Betis en San Mamés: Deossa adelantó a los béticos, pero Robert Navarro y Nico Williams le dieron la vuelta aun con diez, tras la roja a Iñaki Williams antes del descanso. El Barcelona cierra el año líder con 51, ocho más que el Real Madrid; el Betis sigue cuarto y el Athletic sube al sexto lugar. Tabla calculada a partir de los resultados."
    },
    {
     "id": "seriea",
@@ -6628,10 +6571,10 @@
       "conf": "NFC",
       "div": "NFC North",
       "team": "Detroit Lions",
-      "w": 10,
+      "w": 11,
       "l": 3,
       "t": 0,
-      "pct": 0.769,
+      "pct": 0.786,
       "seed": 5
      },
      {
@@ -6639,9 +6582,9 @@
       "div": "NFC North",
       "team": "Minnesota Vikings",
       "w": 10,
-      "l": 3,
+      "l": 4,
       "t": 0,
-      "pct": 0.769,
+      "pct": 0.714,
       "seed": 6
      },
      {
@@ -7007,6 +6950,14 @@
         "away": "Dallas Cowboys",
         "as": 23,
         "note": "Dallas ganaba 13–7 al medio; los Rams anotaron 16 en el tercer cuarto. Vaqueros eliminados"
+       },
+       {
+        "date": "2026-12-20",
+        "home": "Minnesota Vikings",
+        "hs": 24,
+        "away": "Detroit Lions",
+        "as": 27,
+        "note": "SNF. Jahmyr Gibbs, 133 yardas y 2 TD por tierra; Cousins lanzó 3 TD pero también 2 intercepciones"
        }
       ]
      },
@@ -7666,21 +7617,14 @@
     ],
     "next": {
      "label": "Semana 15 (cierre) y Semana 16",
-     "dates": "20–27 dic",
+     "dates": "21–27 dic",
      "games": [
-      {
-       "date": "2026-12-20",
-       "time": "19:20",
-       "home": "Minnesota Vikings",
-       "away": "Detroit Lions",
-       "note": "SNF, NBC"
-      },
       {
        "date": "2026-12-21",
        "time": "19:15",
        "home": "Kansas City Chiefs",
        "away": "New England Patriots",
-       "note": "MNF, ABC"
+       "note": "MNF, ABC · en juego al cierre de esta edición"
       },
       {
        "date": "2026-12-27",
@@ -7691,8 +7635,12 @@
       }
      ]
     },
-    "note": "Semana 15: los Vaqueros perdieron 30–23 en Los Ángeles y quedan eliminados; Jacksonville ganó la AFC Sur por segundo año seguido y Carolina aplastó 45–20 a Cincinnati. El sábado Buffalo le ganó 34–28 a Chicago, Steelers y Ravens empataron 13–13 y Denver ganó 31–30 en Las Vegas. Lions–Vikings (domingo por la noche) y Chiefs–Patriots (lunes) quedan pendientes. Siembras aproximadas por porcentaje.",
+    "note": "Semana 15: los Lions ganaron 27–24 en Minnesota con dos touchdowns de Gibbs y alcanzan a los Bears en la cima de la NFC Norte (11–3); los Vikings caen a 10–4. Antes, los Vaqueros perdieron 30–23 con los Rams y quedaron eliminados, y Jacksonville ganó la AFC Sur. Chiefs–Patriots (lunes) seguía en juego al cierre de esta edición. Siembras aproximadas por porcentaje.",
     "sources": [
+     {
+      "name": "Fox Sports (Lions 27–24 Vikings)",
+      "url": "https://www.foxsports.com/nfl/week-15-detroit-lions-vs-minnesota-vikings-dec-20-2026-game-boxscore-11112"
+     },
      {
       "name": "NBC Sports (Love pone 17–7 a Green Bay)",
       "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jordan-love-rushing-td-gives-packers-17-7-lead-over-bills"
@@ -7773,7 +7721,7 @@
      "ligamx"
     ],
     "color": "oklch(72% 0.13 252)",
-    "note": "Arranca la pretemporada este lunes 21 de diciembre. Según Mediotiempo, Rayados ya aseguró a Julián Araujo a préstamo por seis meses desde el Bournemouth, con opción de compra, aunque falta el anuncio oficial; el central Alejandro «Pue» Gómez es el primer refuerzo y suena Mateo Gamarra. Debuta el domingo 10 de enero a las 20:00 h en Pachuca."
+    "note": "Rayados arrancó la pretemporada el lunes 21 de diciembre con pruebas médicas, y Julián Araujo ya llegó a Monterrey para reforzar la defensa, a préstamo desde el Bournemouth. También se suman el central Alejandro «Pue» Gómez y Mateo Gamarra. Debuta el domingo 10 de enero a las 20:00 h en Pachuca."
    },
    {
     "team": "Liverpool",
@@ -7794,7 +7742,7 @@
      "nfl"
     ],
     "color": "oklch(80% 0.05 245)",
-    "note": "Perdió 30–23 con los Rams en Los Ángeles y queda eliminado de los playoffs con marca de 5–9. Ganaba 13–7 al medio tiempo, pero los Rams anotaron 16 puntos sin respuesta en el tercer cuarto. Cierra en casa contra Jacksonville, campeón de la AFC Sur, el domingo 27 a las 19:20 h (NBC)."
+    "note": "Ya eliminado con marca de 5–9 tras perder 30–23 con los Rams. Brian Schottenheimer dijo que seguirá entrenando «hasta el final», pero varios medios ya ponen en duda su continuidad. Cierra en casa contra Jacksonville el domingo 27 a las 19:20 h (NBC)."
    }
   ]
  }

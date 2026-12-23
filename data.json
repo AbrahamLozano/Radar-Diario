@@ -23,14 +23,6 @@
  },
  "keyDates": [
   {
-   "date": "2026-12-22",
-   "label": "Nintendo Direct de la película de The Legend of Zelda, 8:00 h"
-  },
-  {
-   "date": "2026-12-22",
-   "label": "Final de vuelta Liga MX Femenil: América vs Rayadas (ida 4–2), Estadio Azteca"
-  },
-  {
    "date": "2026-12-24",
    "label": "Última temporada de Destiny Rising, «Season of Afterglow»"
   },
@@ -61,6 +53,10 @@
   {
    "date": "2027-01-04",
    "label": "Terminan las rebajas de invierno de Steam"
+  },
+  {
+   "date": "2027-01-04",
+   "label": "Aion apaga sus servidores en Norteamérica"
   },
   {
    "date": "2027-01-06",
@@ -204,6 +200,10 @@
    "label": "Sale Atelier Karia (PC, PS5, Xbox Series, Switch 2)"
   },
   {
+   "date": "2027-02-25",
+   "label": "Hyrule Warriors: Age of Calamity Definitive Edition llega a Switch 2"
+  },
+  {
    "date": "2027-03-02",
    "label": "State of Decay 3 entra en acceso anticipado en PC"
   },
@@ -284,6 +284,10 @@
    "label": "Sale Lords of the Fallen II"
   },
   {
+   "date": "2027-04-30",
+   "label": "Estreno en cines de la película de The Legend of Zelda"
+  },
+  {
    "date": "2027-05-20",
    "label": "Sale God of War: Laufey"
   },
@@ -309,6 +313,145 @@
   }
  ],
  "editions": [
+  {
+   "id": "2026-12-23",
+   "label": "Miércoles 23 dic 2026",
+   "summary": "Nintendo y Sony mostraron el primer tráiler de la película de The Legend of Zelda, que llega a cines el 30 de abril de 2027, y NC anunció el cierre de Aion en Norteamérica. En IA, Anthropic lanzó Claude Opus 5.6 y Sonnet 5.6, y Google llevó su app de agentes Antigravity al celular. Fue un día tranquilo en desarrollo 3D y en UX. En deportes, los Patriots le ganaron 20–23 a los Chiefs en Kansas City; Rayados sigue su pretemporada y Liverpool no tendrá a Araujo en Hull.",
+   "items": [
+    {
+     "topic": "gaming",
+     "date": "2026-12-22",
+     "tag": "Cine",
+     "lead": true,
+     "title": "Primer tráiler de la película de The Legend of Zelda: llega el 30 de abril de 2027",
+     "summary": "En un Nintendo Direct dedicado, Nintendo y Sony Pictures enseñaron las primeras imágenes de la adaptación en imagen real dirigida por Wes Ball, con lugares como el Gran Árbol Deku, el Castillo de Hyrule y los Goron. Benjamin Evan Ainsworth es Link y Bo Bragason es Zelda; también se confirmaron Uli Latukefu (Ganondorf), Dichen Lachman (Impa), Sam Neill (Rey Rhoam) y Simon Helberg (Beedle).",
+     "sources": [
+      {
+       "name": "Push Square",
+       "url": "https://www.pushsquare.com/news/2026/12/sonys-zelda-movie-revealed-in-first-full-trailer-cast-photos-released"
+      },
+      {
+       "name": "Nintendo Life",
+       "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-first-trailer-is-here"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-22",
+     "tag": "Cierre",
+     "title": "NC cierra los servidores de Aion en Norteamérica el 4 de enero",
+     "summary": "Las tres versiones del MMO en la región (Classic, Retail y Reforged) se apagarán el 4 de enero de 2027. NC reembolsará las compras con dinero real hechas desde el 20 de octubre de 2026 hasta el anuncio.",
+     "sources": [
+      {
+       "name": "Gaming Route (resumen del 22 dic, vía PC Gamer)",
+       "url": "https://gamingroute.com/gaming-news-today-december-22-2026/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-22",
+     "tag": "Remake",
+     "title": "El remake de KOTOR no llegará a Game Pass el día de su lanzamiento",
+     "summary": "Matt Karch, director de Saber Interactive, dijo a Game File que el remake de Star Wars: Knights of the Old Republic «no va a ser» un juego de Game Pass de lanzamiento. Saldrá en PS5, Xbox Series, Switch 2 y PC.",
+     "sources": [
+      {
+       "name": "Gaming Route (resumen del 22 dic, vía Kotaku)",
+       "url": "https://gamingroute.com/gaming-news-today-december-22-2026/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-22",
+     "tag": "Xbox",
+     "title": "Caída de Xbox Live el 22 de diciembre: culpa de servidores desincronizados",
+     "summary": "Muchos jugadores, sobre todo en Europa, no pudieron iniciar sesión durante horas. Scott Van Vliet, CTO de Xbox, explicó que unos servidores en la nube se desincronizaron; el servicio ya funciona con normalidad.",
+     "sources": [
+      {
+       "name": "Gaming Route (resumen del 22 dic, vía Pure Xbox)",
+       "url": "https://gamingroute.com/gaming-news-today-december-22-2026/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-22",
+     "tag": "Serie",
+     "lead": true,
+     "title": "«Best Budz»: VICE y el estudio de IA Wonder lanzan una comedia animada para adultos",
+     "summary": "VICE Studios y Wonder Studios, que mezcla animación tradicional con IA, estrenaron en YouTube un especial navideño de cinco minutos creado y protagonizado por el compositor Belly, dirigido por Eric Fogel («Celebrity Deathmatch»). Habrá clips verticales en TikTok y una serie corta en 2027.",
+     "sources": [
+      {
+       "name": "Animation Magazine",
+       "url": "https://www.animationmagazine.net/2026/12/best-budz-launches-with-christmas-special-from-vice-wonder-grammy-nominee-belly/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-21",
+     "tag": "Modelo",
+     "lead": true,
+     "title": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 al mismo precio",
+     "summary": "Los dos modelos nuevos mantienen sus precios y Sonnet 5.6 pasa a ser el modelo del plan gratuito; además, los límites de uso de los planes de pago se duplican del 21 de diciembre al 3 de enero. Algunas solicitudes sensibles se redirigen a modelos anteriores, lo que generó quejas de usuarios.",
+     "sources": [
+      {
+       "name": "Anthropic",
+       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      },
+      {
+       "name": "Simon Willison",
+       "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-21",
+     "tag": "Herramienta",
+     "title": "Google Antigravity llega al celular para vigilar agentes de código",
+     "summary": "La nueva app para Android e iOS permite iniciar, pausar y revisar agentes de programación remotos, con avisos cuando uno se atora o termina. Pide Android 14 o iOS 26 y por ahora no está disponible en Europa ni en el Reino Unido.",
+     "sources": [
+      {
+       "name": "9to5Google",
+       "url": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-22",
+     "tag": "Modelo",
+     "title": "Moonshot presenta Kimi K3.2 Flash, rápido y barato con contexto de 1 millón de tokens",
+     "summary": "Es el primer modelo «Flash» de Moonshot: ya funciona en las apps de Kimi y en Kimi Code, acepta imagen y video, y anuncia precios muy bajos. La API y los pesos abiertos llegarán en las próximas semanas.",
+     "sources": [
+      {
+       "name": "explainx.ai (análisis)",
+       "url": "https://explainx.ai/blog/kimi-k3-2-flash-first-flash-model-1m-context-price-benchmarks-claimed-vs-verified-december-2026"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-22",
+     "tag": "Trabajo",
+     "title": "Ethan Mollick pone a agentes de IA a resolver 10,643 tareas laborales reales",
+     "summary": "El profesor de Wharton usó agentes con Claude Opus 5.6 sobre tareas de computadora de la base O*NET del Departamento del Trabajo de EE. UU. Según los evaluadores automáticos, 52% de las tareas cotidianas y 11% de las exigentes quedaron listas sin intervención humana, aunque ninguna persona ha revisado todavía los resultados.",
+     "sources": [
+      {
+       "name": "GitHub (emollick/onet-tasks)",
+       "url": "https://github.com/emollick/onet-tasks"
+      },
+      {
+       "name": "AI Weekly",
+       "url": "https://aiweekly.co/ai-news-today/edition/2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-22",
    "label": "Martes 22 dic 2026",
@@ -2509,132 +2652,10 @@
      ]
     }
    ]
-  },
-  {
-   "id": "2026-12-09",
-   "label": "Miércoles 9 dic 2026",
-   "summary": "Los Vaqueros perdieron 36–10 en Seattle, quedan 5–8 y prácticamente fuera de playoffs. En la Champions, el Barcelona le ganó 2–1 al Manchester City y el Slavia Praga dio la sorpresa con un 5–3 en Múnich; hoy a las 14:00 h Liverpool recibe al Porto en Anfield. En gaming, Arkheron cierra a una semana de su estreno y Corpse Party II se va a julio de 2027; en animación, primer avance de la película «Pokémon: Wild Card» y GKIDS compra «ghost – end of night». Día tranquilo en desarrollo 3D y en UX.",
-   "items": [
-    {
-     "topic": "gaming",
-     "date": "2026-12-08",
-     "tag": "Cierre",
-     "lead": true,
-     "title": "Arkheron se apaga a una semana de salir y Bonfire Studios cierra",
-     "summary": "El juego de Bonfire Studios, el estudio de Rob Pardo (exdirectivo de Blizzard), apenas llevaba una semana en acceso anticipado y sus servidores se apagarán el 31 de diciembre. El estudio promete reembolso completo del juego y de sus compras, y mientras tanto un pase gratuito permite jugarlo a todos.",
-     "sources": [
-      {
-       "name": "PlayStation LifeStyle",
-       "url": "https://www.playstationlifestyle.net/2026/12/08/ps5-game-arkheron-shutting-down-refunds-offered"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-08",
-     "tag": "Retraso",
-     "title": "Corpse Party II: Darkness Distortion se retrasa al 22 de julio de 2027",
-     "summary": "XSEED Games y MAGES. movieron el juego de terror de 2026 a julio de 2027 en América, con un tráiler nuevo. Saldrá en PS5, PS4, Switch, Switch 2 y PC; en Switch 2 y PC solo en digital.",
-     "sources": [
-      {
-       "name": "PlayStation LifeStyle",
-       "url": "https://www.playstationlifestyle.net/2026/12/08/corpse-party-ii-ps5-release-date-delay"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-08",
-     "tag": "Anuncio",
-     "title": "Anuncian Imperium Romanum II, secuela del city builder romano de 2008",
-     "summary": "Kalypso Media y Glinda Games presentaron el juego con un tráiler: serás un gobernador romano que convierte asentamientos en ciudades en Galia, Cartago, Italia y Grecia. Llega en 2027 a PS5, Xbox Series y PC, con campaña, modo libre y cooperativo para dos.",
-     "sources": [
-      {
-       "name": "PlayStation LifeStyle",
-       "url": "https://www.playstationlifestyle.net/2026/12/08/imperium-romanum-ii-ps5-release-window"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-08",
-     "tag": "Tráiler",
-     "lead": true,
-     "title": "Primer avance de «Pokémon: Wild Card», animada por CloverWorks",
-     "summary": "The Pokémon Company mostró a Mikiya, un jugador de cartas, en un duelo sobre un puente de Fukuoka; es la primera producción de Pokémon ambientada en nuestro mundo. La dirige Katsuhiko Kitada y se estrena en Japón en el verano de 2027, sin fecha aún para América.",
-     "sources": [
-      {
-       "name": "Cartoon Brew",
-       "url": "https://www.cartoonbrew.com/feature-film/pokemon-wild-card-teaser-270293.html"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-08",
-     "tag": "Distribución",
-     "title": "GKIDS compra «ghost – end of night», debut del director de One Punch Man",
-     "summary": "Es el primer largometraje de Shingo Natsume, producido por Bandai Namco Filmworks y animado por Madhouse, que pasó por Sitges, Busan y Tokio. Se estrena en Japón el 11 de febrero de 2027; GKIDS aún no da fecha para Norteamérica.",
-     "sources": [
-      {
-       "name": "Cartoon Brew",
-       "url": "https://www.cartoonbrew.com/distribution/gkids-acquires-ghost-end-of-night-270318.html"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-07",
-     "tag": "Streaming",
-     "title": "Netflix revela «Eddie and the Beanstalk», de Rich Moore y Skydance",
-     "summary": "La película del director de «Zootopia» cierra en 2027 el acuerdo entre Netflix y Skydance Animation. En el mismo paquete, «Motel Transylvania» llega el 20 de abril de 2027 y el especial «Sing: Holiday Dance Off» se estrena este 9 de diciembre.",
-     "sources": [
-      {
-       "name": "Cartoon Brew",
-       "url": "https://www.cartoonbrew.com/streaming/netflix-eddie-and-the-beanstalk-kids-and-family-slate-270184.html"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-07",
-     "tag": "Modelo abierto",
-     "lead": true,
-     "title": "Cohere lanza Transcribe 2: transcripción abierta en 14 idiomas, también en versión Nano",
-     "summary": "El modelo de 2,000 millones de parámetros transcribe con marcas de tiempo por palabra, detecta el idioma y ofrece transcripción literal o limpia; la versión Nano, de 450 millones, sirve para equipos modestos. Ambos son de pesos abiertos, útiles para subtitular clases o entrevistas sin depender de la nube.",
-     "sources": [
-      {
-       "name": "Cohere",
-       "url": "https://cohere.com/blog/transcribe-2"
-      },
-      {
-       "name": "No Code MBA (registro de lanzamientos)",
-       "url": "https://www.nocode.mba/ai-release-tracker/releases/cohere-transcribe-2"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-07",
-     "tag": "Video",
-     "title": "Alibaba presenta HappyWan, generador de video todo en uno",
-     "summary": "El modelo hace video desde texto, imagen o referencias y también extiende clips, en 480p, 720p o 1080p y hasta 45 segundos por pieza. Está disponible en Model Studio de Alibaba Cloud.",
-     "sources": [
-      {
-       "name": "Alibaba Cloud Model Studio",
-       "url": "https://help.aliyun.com/en/model-studio/newly-released-models"
-      },
-      {
-       "name": "No Code MBA",
-       "url": "https://www.nocode.mba/ai-release-tracker/releases/happywan"
-      }
-     ]
-    }
-   ]
   }
  ],
  "sports": {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "intro": "Tabla general y resultados de cada liga. Los resultados se acumulan cada noche y las ligas siguen de una temporada a la siguiente (la Liga MX pasa del Apertura al Clausura). Las jornadas anteriores al 3 de noviembre no están cargadas.",
   "leagues": [
    {
@@ -6515,7 +6536,7 @@
     "sport": "nfl",
     "name": "NFL",
     "season": "Temporada 2026",
-    "phase": "Semana 15 de 18 (en curso)",
+    "phase": "Semana 15 de 18 (completa)",
     "standings": [
      {
       "conf": "NFC",
@@ -6691,10 +6712,10 @@
       "conf": "AFC",
       "div": "AFC East",
       "team": "New England Patriots",
-      "w": 7,
+      "w": 8,
       "l": 6,
       "t": 0,
-      "pct": 0.538,
+      "pct": 0.571,
       "seed": 8
      },
      {
@@ -6812,9 +6833,9 @@
       "div": "AFC West",
       "team": "Kansas City Chiefs",
       "w": 9,
-      "l": 4,
+      "l": 5,
       "t": 0,
-      "pct": 0.692,
+      "pct": 0.643,
       "seed": 5
      },
      {
@@ -6958,6 +6979,14 @@
         "away": "Detroit Lions",
         "as": 27,
         "note": "SNF. Jahmyr Gibbs, 133 yardas y 2 TD por tierra; Cousins lanzó 3 TD pero también 2 intercepciones"
+       },
+       {
+        "date": "2026-12-21",
+        "home": "Kansas City Chiefs",
+        "hs": 20,
+        "away": "New England Patriots",
+        "as": 23,
+        "note": "MNF. DeVito lanzó 255 yardas y 2 TD; Borregales, 3 de 3 en goles de campo. Kenneth Walker III corrió 113 yardas y 2 TD por KC"
        }
       ]
      },
@@ -7616,27 +7645,24 @@
      }
     ],
     "next": {
-     "label": "Semana 15 (cierre) y Semana 16",
-     "dates": "21–27 dic",
+     "label": "Semana 16",
+     "dates": "24–28 dic",
      "games": [
-      {
-       "date": "2026-12-21",
-       "time": "19:15",
-       "home": "Kansas City Chiefs",
-       "away": "New England Patriots",
-       "note": "MNF, ABC · en juego al cierre de esta edición"
-      },
       {
        "date": "2026-12-27",
        "time": "19:20",
        "home": "Dallas Cowboys",
        "away": "Jacksonville Jaguars",
-       "note": "Semana 16, SNF, NBC"
+       "note": "SNF, NBC"
       }
      ]
     },
-    "note": "Semana 15: los Lions ganaron 27–24 en Minnesota con dos touchdowns de Gibbs y alcanzan a los Bears en la cima de la NFC Norte (11–3); los Vikings caen a 10–4. Antes, los Vaqueros perdieron 30–23 con los Rams y quedaron eliminados, y Jacksonville ganó la AFC Sur. Chiefs–Patriots (lunes) seguía en juego al cierre de esta edición. Siembras aproximadas por porcentaje.",
+    "note": "Se completó la Semana 15: el lunes, los Patriots ganaron 20–23 en Kansas City con dos pases de touchdown de Tommy DeVito y se ponen 8–6, en plena pelea por el último comodín de la AFC; los Chiefs caen a 9–5. El domingo, los Lions alcanzaron a los Bears en la NFC Norte y los Vaqueros quedaron eliminados. Siembras aproximadas por porcentaje.",
     "sources": [
+     {
+      "name": "Fox Sports (Patriots 23–20 Chiefs)",
+      "url": "https://www.foxsports.com/nfl/week-15-new-england-patriots-vs-kansas-city-chiefs-dec-21-2026-game-boxscore-11113"
+     },
      {
       "name": "Fox Sports (Lions 27–24 Vikings)",
       "url": "https://www.foxsports.com/nfl/week-15-detroit-lions-vs-minnesota-vikings-dec-20-2026-game-boxscore-11112"
@@ -7704,10 +7730,6 @@
      {
       "name": "CBS Sports (marcadores Semana 15)",
       "url": "https://www.cbssports.com/nfl/scoreboard/2026/regular/15/"
-     },
-     {
-      "name": "TL;DR Daily (resumen del domingo)",
-      "url": "https://tldrdailynews.com/news/sports/sports/panthers-rout-bengals-jaguars-clinch-division-as-week-15-concludes-pq4rxlf54r"
      }
     ]
    }
@@ -7721,7 +7743,7 @@
      "ligamx"
     ],
     "color": "oklch(72% 0.13 252)",
-    "note": "Rayados arrancó la pretemporada el lunes 21 de diciembre con pruebas médicas, y Julián Araujo ya llegó a Monterrey para reforzar la defensa, a préstamo desde el Bournemouth. También se suman el central Alejandro «Pue» Gómez y Mateo Gamarra. Debuta el domingo 10 de enero a las 20:00 h en Pachuca."
+    "note": "El central Alejandro «Pue» Gómez, llegado de Xolos, hizo su primer entrenamiento con Rayados el martes 22 en El Barrial, y ya están en Monterrey Julián Araujo y Mateo Gamarra. La siguiente etapa de la pretemporada será en la Riviera Maya. Debuta el domingo 10 de enero a las 20:00 h en Pachuca."
    },
    {
     "team": "Liverpool",
@@ -7732,7 +7754,7 @@
      "champions"
     ],
     "color": "oklch(65% 0.19 25)",
-    "note": "Ganó 2–1 al Tottenham con doblete de Gakpo, pero el domingo Brighton goleó y lo bajó al cuarto lugar (29 puntos), y el Arsenal, tras vencer 3–2 al United, ya le saca ocho. El siguiente partido es el Boxing Day: visita al Hull City el 26 de diciembre a las 11:30 h."
+    "note": "Es cuarto con 29 puntos, ocho menos que el Arsenal. Para el Boxing Day en Hull (sábado 26, 11:30 h) no estará Ronald Araujo, suspendido por acumular cinco amarillas, y sigue la duda de Van Dijk por su lesión de rodilla."
    },
    {
     "team": "Dallas Cowboys",
@@ -7742,7 +7764,7 @@
      "nfl"
     ],
     "color": "oklch(80% 0.05 245)",
-    "note": "Ya eliminado con marca de 5–9 tras perder 30–23 con los Rams. Brian Schottenheimer dijo que seguirá entrenando «hasta el final», pero varios medios ya ponen en duda su continuidad. Cierra en casa contra Jacksonville el domingo 27 a las 19:20 h (NBC)."
+    "note": "Eliminado con 5–9. Jerry Jones dijo en la radio que no esperaban «hacer un cambio» tras el segundo año, pero reconoció que había «poca cuerda» y que el futuro de Schottenheimer se hablará en privado al final de la temporada. Cierra en casa contra Jacksonville el domingo 27 a las 19:20 h (NBC)."
    }
   ]
  }

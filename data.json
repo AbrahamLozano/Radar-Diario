@@ -39,6 +39,10 @@
    "label": "Último día para los assets gratis de Fab de la segunda quincena"
   },
   {
+   "date": "2026-12-29",
+   "label": "Comiket de invierno (C109) en Tokyo Big Sight, del 29 al 31"
+  },
+  {
    "date": "2026-12-31",
    "label": "Arkheron apaga sus servidores (reembolso completo)"
   },
@@ -237,7 +241,7 @@
   },
   {
    "date": "2027-03-19",
-   "label": "Resident Evil Requiem Anniversary Edition, con los tres primeros episodios de «Resident Evil Fragments»"
+   "label": "Resident Evil Requiem: Anniversary Edition y DLC «Echoes of Spencer», con los tres primeros episodios de «Resident Evil Fragments»"
   },
   {
    "date": "2027-03-25",
@@ -258,6 +262,10 @@
   {
    "date": "2027-04-08",
    "label": "Sale Final Fantasy VII Revelation"
+  },
+  {
+   "date": "2027-04-14",
+   "label": "Estreno de la temporada final de «The Legend of Vox Machina» en Prime Video"
   },
   {
    "date": "2027-04-20",
@@ -313,6 +321,148 @@
   }
  ],
  "editions": [
+  {
+   "id": "2026-12-24",
+   "label": "Jueves 24 dic 2026",
+   "summary": "Víspera de Navidad tranquila: PlatinumGames puso en pausa Project G.G., LEVEL-5 retrasó Inazuma Eleven RE sin nueva fecha y Brotato congeló los mods nuevos de Steam por malware hecho con IA. En animación, «The Legend of Vox Machina» fechó su temporada final para el 14 de abril. En IA, Claude Opus 5.6 recibe críticas por rechazar problemas de matemáticas. Sin novedades de peso en desarrollo 3D ni en UX, y sin partidos desde la última edición.",
+   "items": [
+    {
+     "topic": "gaming",
+     "date": "2026-12-23",
+     "tag": "Cancelación",
+     "lead": true,
+     "title": "PlatinumGames pone en pausa Project G.G., el juego de héroes ideado por Kamiya",
+     "summary": "En una entrevista en el blog del estudio, el director general Atsushi Inaba dijo que el desarrollo queda detenido porque la base del proyecto era «frágil». El juego se anunció en 2020 con Hideki Kamiya como director, pero él dejó PlatinumGames en 2023; el estudio no descarta retomarlo algún día.",
+     "sources": [
+      {
+       "name": "PlatinumGames (blog oficial)",
+       "url": "https://www.platinumgames.com/official-blog/article/14112"
+      },
+      {
+       "name": "Gaming Route (resumen del 23 dic)",
+       "url": "https://gamingroute.com/gaming-news-today-december-23-2026/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-23",
+     "tag": "Retraso",
+     "title": "Inazuma Eleven RE se va de 2026 y se queda sin fecha",
+     "summary": "LEVEL-5 retrasó el remake del RPG de futbol, que iba a salir este año en PS5, Switch 2, Switch y PC. El estudio dice que está revisando el juego, con posibles cambios de diseño y funciones, y no dio una nueva ventana.",
+     "sources": [
+      {
+       "name": "Gematsu",
+       "url": "https://www.gematsu.com/2026/12/inazuma-eleven-re-delayed-to-unannounced-date"
+      },
+      {
+       "name": "Gaming Route (resumen del 23 dic)",
+       "url": "https://gamingroute.com/gaming-news-today-december-23-2026/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-23",
+     "tag": "Mods",
+     "title": "Brotato congela los mods nuevos de Steam Workshop por malware hecho con IA",
+     "summary": "Evil Empire detuvo la subida de mods nuevos tras un aumento de archivos maliciosos, y Valve aplicó el bloqueo a petición del estudio. Después de las fiestas, cada mod necesitará aprobación del desarrollador antes de poder descargarse; el estudio culpa a la IA de facilitar este tipo de ataques.",
+     "sources": [
+      {
+       "name": "PC Gamer",
+       "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/"
+      },
+      {
+       "name": "Gaming Route (resumen del 23 dic)",
+       "url": "https://gamingroute.com/gaming-news-today-december-23-2026/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-23",
+     "tag": "DLC",
+     "title": "Resident Evil Requiem: el DLC «Echoes of Spencer» sale el 19 de marzo",
+     "summary": "Capcom abrió la preventa del DLC a 9.99 dólares; un kit de aniversario de 29.99 incluye trajes de Babymetal para Grace y la edición con el juego base cuesta 69.99. La preventa en Switch 2 llegará «pronto».",
+     "sources": [
+      {
+       "name": "Push Square",
+       "url": "https://www.pushsquare.com/news/2026/12/resident-evil-requiems-grace-becomes-the-fourth-member-of-babymetal-in-ps5-dlc"
+      },
+      {
+       "name": "Gaming Route (resumen del 23 dic)",
+       "url": "https://gamingroute.com/gaming-news-today-december-23-2026/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-23",
+     "tag": "Series",
+     "lead": true,
+     "title": "«The Legend of Vox Machina» muestra su temporada final: llega el 14 de abril",
+     "summary": "Prime Video presentó el primer vistazo a la quinta y última temporada de la serie de Critical Role y el estudio Titmouse. Se estrena el 14 de abril de 2027 con tres episodios por semana, en más de 240 países y territorios.",
+     "sources": [
+      {
+       "name": "Animation Magazine",
+       "url": "https://www.animationmagazine.net/2026/12/the-legend-of-vox-machina-reveals-first-look-at-final-5th-season/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-23",
+     "tag": "Claude",
+     "lead": true,
+     "title": "Claude Opus 5.6 se niega a ayudar con mucha investigación matemática",
+     "summary": "Según The Verge, los filtros pensados para frenar ataques a la criptografía también bloquean trabajo ordinario de teoría de números; en una prueba preliminar de un investigador, el modelo rechazó la mitad de las preguntas. Anthropic dice que empezó estricto a propósito y que irá afinando las reglas.",
+     "sources": [
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+      },
+      {
+       "name": "DEV Community (resumen del 23 dic)",
+       "url": "https://dev.to/magnus_ferm/dev-news-digest-23-dec-2026-1800-41hd"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-23",
+     "tag": "Guía",
+     "title": "Anthropic publica una guía para sacarle provecho a Opus 5.6",
+     "summary": "La recomendación central es describir la meta y cómo se va a juzgar el resultado, en vez de dictar cada paso. Como ejemplo, Anthropic pidió a Opus un programa de ajedrez con un prompt de dos frases y las versiones terminadas le ganaron 98 de 100 partidas a Opus 5.5; útil para quien prepara prompts para clase o trabajo.",
+     "sources": [
+      {
+       "name": "Claude Blog",
+       "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/"
+      },
+      {
+       "name": "The AI Marketers (23 dic)",
+       "url": "https://www.theaimarketers.ai/need-to-know-news-december-23rd-2026/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-23",
+     "tag": "OpenAI",
+     "title": "ChatGPT para servicios financieros estrena GPT-6.3 Astra",
+     "summary": "OpenAI afirma que el modelo promedió 50.9% en 56 tareas internas de banca de inversión, contra 46.8% de Claude Fable 5.2, con un costo por tarea cerca de 70% menor; son cifras de la propia empresa. La actualización también agrega estimados de consenso de LSEG y filtros de empresas.",
+     "sources": [
+      {
+       "name": "OpenAI",
+       "url": "https://openai.com/index/chatgpt-financial-services-updates"
+      },
+      {
+       "name": "RIO Rundown (23 dic)",
+       "url": "https://riorundown.substack.com/p/ai-news-dec-23-2026-ai-trust-security"
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-23",
    "label": "Miércoles 23 dic 2026",
@@ -2493,169 +2643,10 @@
      ]
     }
    ]
-  },
-  {
-   "id": "2026-12-10",
-   "label": "Jueves 10 dic 2026",
-   "summary": "Mal miércoles para Liverpool: ganaba con gol de Wirtz y el Porto le dio la vuelta 1–2 en Anfield con dos goles en los últimos diez minutos; el Real Madrid goleó 2–4 al Arsenal y ya está en octavos. Toluca cayó 2–1 ante Palmeiras en Doha. Hoy es The Game Awards (18:30 h) y la ida de la final Cruz Azul–Chivas (20:00 h). En animación, «Coyote vs. Acme» llega a Paramount+ el 18 de diciembre; en IA, Canva presenta su agente Cora y Meta actualiza su modelo Muse Ember.",
-   "items": [
-    {
-     "topic": "gaming",
-     "date": "2026-12-09",
-     "tag": "Industria",
-     "lead": true,
-     "title": "La demanda antimonopolio contra Valve por Steam irá a juicio con jurado",
-     "summary": "Tras casi seis años de litigio y cientos de documentos presentados, la demanda que acusa a Valve de abusar de su posición con Steam llegará a un juicio con jurado. Es uno de los casos más vigilados por la industria, porque discute la comisión que cobran las tiendas digitales.",
-     "sources": [
-      {
-       "name": "PC Gamer",
-       "url": "https://www.pcgamer.com/gaming-industry/5-years-10-months-and-over-700-documents-later-a-lawsuit-against-valve-will-finally-be-going-to-court-for-a-jury-trial/"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-08",
-     "tag": "Ventas",
-     "title": "Onimusha: Way of the Sword supera los 2 millones de copias en tres meses",
-     "summary": "El regreso de la saga de samuráis de Capcom llegó a 2 millones de unidades vendidas en apenas tres meses. Según el equipo, lo que más les sorprende es cuántos jugadores siguen activos.",
-     "sources": [
-      {
-       "name": "PC Gamer",
-       "url": "https://www.pcgamer.com/games/action/onimusha-way-of-the-sword-has-sold-2-million-copies-within-just-3-months-and-the-devs-are-astounded-that-so-many-of-you-are-still-playing/"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-08",
-     "tag": "Filtración",
-     "title": "Se filtra Back 4 Blood 2 por una prueba beta en SteamDB",
-     "summary": "Una entrada de prueba beta en la base de datos SteamDB dejó ver la existencia de Back 4 Blood 2, secuela del shooter cooperativo de zombis. Aún no hay anuncio oficial; habrá que ver si aparece en The Game Awards.",
-     "sources": [
-      {
-       "name": "PC Gamer",
-       "url": "https://www.pcgamer.com/games/fps/back-4-blood-2-leaked-by-steamdb-beta-test-listing/"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-12-08",
-     "tag": "Simulación",
-     "lead": true,
-     "title": "TinyNeDO: simulación de tela en tiempo real con una red neuronal de 22 KB",
-     "summary": "Este proyecto de código abierto entrena una red neuronal diminuta, de unos 22 KB de pesos, para simular tela (y algo de cabello) en tiempo real. Por ahora corre en WebGPU con Three.js y tiene demos en el navegador; versiones para Unreal, Unity y Godot están en camino.",
-     "sources": [
-      {
-       "name": "GameFromScratch",
-       "url": "https://gamefromscratch.com/tinynedo-real-time-cloth-physics-in-22kb/"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-09",
-     "tag": "Estreno",
-     "lead": true,
-     "title": "«Coyote vs. Acme» llega a Paramount+ el 18 de diciembre",
-     "summary": "La película de acción real con animación del Coyote, dirigida por Dave Green, se estrenará en exclusiva en Paramount+ el 18 de diciembre en Estados Unidos, Canadá, Reino Unido y otros países. Ganó mejor animada de la crítica de Nueva York y está nominada al Globo de Oro.",
-     "sources": [
-      {
-       "name": "Animation Magazine",
-       "url": "https://www.animationmagazine.net/2026/12/coyote-vs-acme-takes-wile-e-s-case-to-paramount/"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-08",
-     "tag": "Tráiler",
-     "title": "Tráiler de la temporada 2 de «Blue Eye Samurai»: estreno el 19 de enero",
-     "summary": "Netflix mostró el avance, nuevas imágenes y elenco de la segunda temporada, que se estrena el 19 de enero de 2027. Maya Erskine vuelve como Mizu, ahora en Londres; la animación sigue a cargo del estudio francés Blue Spirit.",
-     "sources": [
-      {
-       "name": "Animation Magazine",
-       "url": "https://www.animationmagazine.net/2026/12/blue-eye-samurai-season-2-official-trailer-new-stills-cast-revealed/"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-09",
-     "tag": "Festivales",
-     "title": "Stop-motion coreano gana lo mejor del Festival de Animación de Los Ángeles",
-     "summary": "«A Man Who Takes Pictures of Flowers», de Yoo Lee, se llevó lo mejor del festival y mejor dirección; «Diplodocus» ganó mejor largometraje. El festival premió 70 obras en 30 categorías.",
-     "sources": [
-      {
-       "name": "Animation Magazine",
-       "url": "https://www.animationmagazine.net/2026/12/los-angeles-animation-film-festival-winners-announced/"
-      }
-     ]
-    },
-    {
-     "topic": "ux",
-     "date": "2026-12-09",
-     "tag": "IA en diseño",
-     "lead": true,
-     "title": "Canva presenta Cora, un agente que arma proyectos editables",
-     "summary": "Cora crea proyectos completos dentro del editor de Canva a partir de una petición, y el resultado se puede seguir editando a mano. Llega a usuarios de Canva Free y Pro en todo el mundo.",
-     "sources": [
-      {
-       "name": "Canva Newsroom",
-       "url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/"
-      },
-      {
-       "name": "The Neuron",
-       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-09",
-     "tag": "Modelos",
-     "lead": true,
-     "title": "Meta lanza Muse Ember 1.1: más barato, pero alucina más",
-     "summary": "La nueva versión obtuvo 41 puntos en el índice de Artificial Analysis y cuesta alrededor de 43 % menos por tarea. A cambio, su tasa de alucinaciones en una prueba de conocimiento subió de 17 % a 24 %, un recordatorio de verificar sus respuestas.",
-     "sources": [
-      {
-       "name": "Artificial Analysis",
-       "url": "https://artificialanalysis.ai/articles/muse-ember-1-1"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-08",
-     "tag": "Educación",
-     "title": "Gemini Notebook convierte tus apuntes en cómics",
-     "summary": "Google rediseñó Gemini Notebook y añadió una opción que usa Nano Banana 3 para transformar notas en historias ilustradas o explicaciones tipo cómic. Está en el panel Studio en web, Android e iOS; puede servir para material de clase.",
-     "sources": [
-      {
-       "name": "9to5Google",
-       "url": "https://9to5google.com/2026/12/08/gemini-notebook-redesign/"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-09",
-     "tag": "Ciencia",
-     "title": "Claude encuentra un candidato a planeta enano en datos públicos",
-     "summary": "Un estudiante de doctorado de la Universidad de Toronto le pidió a Claude revisar datos públicos de telescopios y apareció un objeto de unos 700–900 km. Un equipo del MIT lo identificó por separado; por ahora sigue siendo candidato.",
-     "sources": [
-      {
-       "name": "Anthropic",
-       "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
-      }
-     ]
-    }
-   ]
   }
  ],
  "sports": {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "intro": "Tabla general y resultados de cada liga. Los resultados se acumulan cada noche y las ligas siguen de una temporada a la siguiente (la Liga MX pasa del Apertura al Clausura). Las jornadas anteriores al 3 de noviembre no están cargadas.",
   "leagues": [
    {

@@ -23,8 +23,8 @@
  },
  "keyDates": [
   {
-   "date": "2026-12-24",
-   "label": "Última temporada de Destiny Rising, «Season of Afterglow»"
+   "date": "2026-12-25",
+   "label": "NFL de Navidad: Packers vs Bears 12:00 h, Bills vs Broncos 15:30 h, Rams vs Seahawks 19:15 h"
   },
   {
    "date": "2026-12-26",
@@ -184,6 +184,10 @@
    "label": "Witchfire 1.0"
   },
   {
+   "date": "2027-02-16",
+   "label": "Monsterest entra en acceso anticipado en Steam"
+  },
+  {
    "date": "2027-02-17",
    "label": "25.ª entrega de los VES Awards (Beverly Hilton)"
   },
@@ -252,8 +256,16 @@
    "label": "Sale Toxic Crusaders (24.99 dólares)"
   },
   {
+   "date": "2027-04-01",
+   "label": "PUX pasa a ser filial de Nintendo"
+  },
+  {
    "date": "2027-04-02",
    "label": "Sale Spyro: A Realm Beyond"
+  },
+  {
+   "date": "2027-04-04",
+   "label": "Estreno en Japón de «Digimon Crest Azul» (Fuji TV)"
   },
   {
    "date": "2027-04-07",
@@ -318,9 +330,190 @@
   {
    "date": "2027-07-22",
    "label": "Sale Corpse Party II: Darkness Distortion"
+  },
+  {
+   "date": "2027-08-06",
+   "label": "Estreno en Japón de «One Piece Film God Valley»"
   }
  ],
  "editions": [
+  {
+   "id": "2026-12-25",
+   "label": "Viernes 25 dic 2026",
+   "summary": "Navidad tranquila. Nintendo tomará el control de PUX, la empresa de tecnología que fundó Panasonic, y el CEO de Saber dice que el remake de KOTOR es su juego más caro. En 3D, la Blender Foundation juntó 270,000 euros para su trabajo de 2027; en animación, Toei fechó la película One Piece Film God Valley y un nuevo anime de Digimon. En IA salen modelos abiertos nuevos de Zhipu y Tencent, y un tribunal de Ámsterdam prohíbe vender los lentes con cámara de Meta en Países Bajos. Sin novedades de peso en UX, y sin partidos de las ligas que seguimos desde la última edición.",
+   "items": [
+    {
+     "topic": "gaming",
+     "date": "2026-12-24",
+     "tag": "Nintendo",
+     "lead": true,
+     "title": "Nintendo hará de PUX su filial a partir del 1 de abril",
+     "summary": "Nintendo le compra a Morpho el 20.78% de PUX por 210 millones de yenes (alrededor de 1.3 millones de dólares) y su participación sube del 49.22% al 70%. PUX nació en 2012 dentro de Panasonic, que conserva el 30%; Nintendo dice que el efecto en sus resultados será menor.",
+     "sources": [
+      {
+       "name": "Nintendo (comunicado)",
+       "url": "https://www.nintendo.co.jp/corporate/release/en/2026/261224.html"
+      },
+      {
+       "name": "Gaming Route",
+       "url": "https://gamingroute.com/nintendo-pux-subsidiary/"
+      },
+      {
+       "name": "Nintendo Life",
+       "url": "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-24",
+     "tag": "Star Wars",
+     "title": "El remake de KOTOR es el juego más caro de Saber, según su CEO",
+     "summary": "Matt Karch explicó que el proyecto era «demasiado grande» para Aspyr, el estudio original, y por eso tardó cinco años en reaparecer. Todavía no tiene fecha; la empresa espera lanzarlo en 2028.",
+     "sources": [
+      {
+       "name": "PC Gamer",
+       "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/"
+      },
+      {
+       "name": "Gaming Route (resumen del 24 dic)",
+       "url": "https://gamingroute.com/gaming-news-today-december-24-2026/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-24",
+     "tag": "Valve",
+     "title": "Deadlock regala 67 objetos navideños… y se cuelan en las partidas clasificatorias",
+     "summary": "La actualización de fiestas trae de vuelta al Broker, un tendero temporal que da objetos festivos gratis a cambio de aceptar una penalización al azar. Según Kotaku, los jugadores también los están encontrando en el modo clasificatorio.",
+     "sources": [
+      {
+       "name": "Kotaku",
+       "url": "https://kotaku.com/valve-surprises-deadlock-players-with-67-christmas-themed-items-that-destroy-the-games-ranked-mode-2001013066"
+      },
+      {
+       "name": "Gaming Route (resumen del 24 dic)",
+       "url": "https://gamingroute.com/gaming-news-today-december-24-2026/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-24",
+     "tag": "Fortnite",
+     "title": "La FTC ya repartió más de 48 millones de dólares en reembolsos de Fortnite",
+     "summary": "Son 669,977 pagos a jugadores de Estados Unidos, parte del acuerdo con Epic por compras no deseadas dentro del juego. Solo aplica a cuentas de ese país.",
+     "sources": [
+      {
+       "name": "Gaming Route",
+       "url": "https://gamingroute.com/fortnite-ftc-refunds-december-2026/"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-22",
+     "tag": "Blender",
+     "lead": true,
+     "title": "La Blender Foundation junta 270,000 euros para su desarrollo de 2027",
+     "summary": "La colecta duró 35 días: 19,056 personas donaron una vez y 876 se sumaron al Development Fund con aportaciones recurrentes. La fundación no anunció metas de funciones ni contrataciones con estos resultados.",
+     "sources": [
+      {
+       "name": "Blender (resultados)",
+       "url": "https://www.blender.org/news/blender-2027-fundraiser-results/"
+      },
+      {
+       "name": "FOSSWire",
+       "url": "https://fosswire.org/news/blender-foundation-raises-270000-for-2027-in-35-day-communit"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-24",
+     "tag": "Resumen",
+     "title": "80 Level repasa las herramientas 3D más importantes de 2026",
+     "summary": "El resumen va de Blender 5.1 a 5.3 con Gaussian splats nativos, pasando por Maya y 3ds Max 2027, Houdini 22 y RenderMan 28, hasta Unreal 5.9, Unity 6.7 LTS, la beta de Unity 7 y Godot 4.8. Sirve como lista de repaso para preparar clases de enero.",
+     "sources": [
+      {
+       "name": "80 Level",
+       "url": "https://80.lv/articles/2026-recap-the-biggest-3d-software-releases-new-tools/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-22",
+     "tag": "Anime",
+     "lead": true,
+     "title": "Toei fecha One Piece Film God Valley y presenta un nuevo anime de Digimon",
+     "summary": "En Jump Festa 2027, Toei mostró el primer avance de la película de One Piece, que se estrena en Japón el 6 de agosto de 2027. Digimon Crest Azul, la 11.ª serie de la franquicia y la primera ambientada en una escuela, empieza el 4 de abril en Fuji TV; también se anunció FUNtastic Precure! para 2027.",
+     "sources": [
+      {
+       "name": "Animation Magazine",
+       "url": "https://www.animationmagazine.net/2026/12/toei-teases-one-piece-film-god-valley-new-digimon-precure-anime-at-jump-festa/"
+      },
+      {
+       "name": "Toei Animation",
+       "url": "https://www.toei-animation.com/digimon-crest-azul-announcement-2026/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-23",
+     "tag": "Modelos abiertos",
+     "lead": true,
+     "title": "Zhipu libera GLM-5.4, su primer modelo insignia con arquitectura «Loop Transformer»",
+     "summary": "Los pesos ya están en Hugging Face y funcionan con SGLang, vLLM y Transformers. Conviene revisar la licencia en la ficha del repositorio antes de usarlo en un proyecto.",
+     "sources": [
+      {
+       "name": "Hugging Face (zai-org)",
+       "url": "https://huggingface.co/zai-org/GLM-5.4"
+      },
+      {
+       "name": "New AI Models (registro de diciembre)",
+       "url": "https://newaimodels.org/releases/2026-12"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-24",
+     "tag": "Modelos abiertos",
+     "title": "Tencent publica Hy4.1 flash con contexto de un millón de tokens",
+     "summary": "El modelo acepta imagen y texto y responde con texto. Los pesos son abiertos, pero con una licencia propia de Tencent, no Apache ni MIT.",
+     "sources": [
+      {
+       "name": "GitHub (Tencent-Hunyuan)",
+       "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
+      },
+      {
+       "name": "New AI Models (registro de diciembre)",
+       "url": "https://newaimodels.org/releases/2026-12"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-24",
+     "tag": "Regulación",
+     "title": "Un tribunal de Ámsterdam prohíbe vender los lentes con cámara de Meta en Países Bajos",
+     "summary": "El fallo provisional responde a una demanda de las organizaciones Offlimits y The Firewall contra Meta y Luxottica. Si no lo cumplen, habrá multas a partir del 18 de enero de 2027.",
+     "sources": [
+      {
+       "name": "The Firewall (comunicado)",
+       "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"
+      },
+      {
+       "name": "dentro.de/ai (24 dic)",
+       "url": "https://dentro.de/ai/news/"
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-24",
    "label": "Jueves 24 dic 2026",
@@ -2447,206 +2640,10 @@
      ]
     }
    ]
-  },
-  {
-   "id": "2026-12-11",
-   "label": "Viernes 11 dic 2026",
-   "summary": "Noche de The Game Awards: GTA VI dominó narrativa, música y actuación, Mina the Hollower fue el mejor indie y BioShock volvió con juego nuevo y un remake; el misterioso «SOUL» era Judas, de Ken Levine. En desarrollo ya está Unreal Engine 5.9 y Pixar lanzó RenderMan 28; en animación, Kartoon hará 25 series para Prime Video. La ida de la final Cruz Azul–Chivas iba 1–1 al cierre; Liverpool recibe al Leeds el sábado a las 9:00 h.",
-   "items": [
-    {
-     "topic": "gaming",
-     "date": "2026-12-10",
-     "tag": "The Game Awards",
-     "lead": true,
-     "title": "The Game Awards 2026: GTA VI arrasa en narrativa, música y actuación",
-     "summary": "GTA VI se llevó mejor narrativa, mejor música, mejor diseño de audio y mejor actuación (Manni L. Perez como Lucía), aunque perdió dirección de arte frente al remake de Ocarina of Time. Mina the Hollower ganó mejor indie, Orbitals mejor debut indie, The Blood of Dawnwalker mejor RPG, Phantom Blade Zero mejor acción y Pokémon Pokopia mejor juego familiar. Al cierre de esta edición los medios aún no confirmaban el Juego del Año.",
-     "sources": [
-      {
-       "name": "PC Gamer (en vivo)",
-       "url": "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
-      },
-      {
-       "name": "Game Rant (ganadores)",
-       "url": "https://gamerant.com/game-awards-2026-winners-list/"
-      },
-      {
-       "name": "Automaton (ganadores)",
-       "url": "https://automaton-media.com/en/news/the-game-awards-2026-all-winners-updated-in-real-time/"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-10",
-     "tag": "Anuncio",
-     "title": "Vuelve BioShock: nuevo juego, remake del original y el misterio «SOUL» era Judas",
-     "summary": "La gala abrió con el teaser de BioShock: Memento Mori y el anuncio de un remake completo del primer BioShock para 2028. Además, Ken Levine mostró el tercer tráiler de Judas, que sale en 2027; la campaña misteriosa de «SOUL» que Keighley venía promoviendo resultó ser para este juego.",
-     "sources": [
-      {
-       "name": "PC Gamer (en vivo)",
-       "url": "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
-      },
-      {
-       "name": "Tom's Guide (en vivo)",
-       "url": "https://www.tomsguide.com/news/live/game-awards-2026-live-updates"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-10",
-     "tag": "Tráilers",
-     "title": "The Witcher 4, Kingdom Hearts IV y Final Fantasy VII Revelation, entre lo más visto",
-     "summary": "CD Projekt mostró un tráiler cinemático de The Witcher 4 con Geralt confirmado. Square Enix enseñó mundos de Zootopia y la Mansión Embrujada en Kingdom Hearts IV (finales de 2027) y fijó el 8 de abril para Final Fantasy VII Revelation, con Vincent Valentine jugable. También hubo tráileres de Lord of the Rings: Legolas, Armored Core: Prisoner's Vigil (2027) y un spin-off de Resident Evil y Dead Rising para 2028.",
-     "sources": [
-      {
-       "name": "PC Gamer (en vivo)",
-       "url": "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
-      },
-      {
-       "name": "Tom's Guide (en vivo)",
-       "url": "https://www.tomsguide.com/news/live/game-awards-2026-live-updates"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-10",
-     "tag": "Fechas",
-     "title": "Fechas nuevas: God of War Laufey, Spyro, Exodus y The Duskbloods",
-     "summary": "God of War: Laufey sale el 20 de mayo de 2027, Spyro: A Realm Beyond el 2 de abril, Exodus (Wizards of the Coast) el 7 de abril con demo ya en Steam, y The Duskbloods de FromSoftware el 18 de marzo en exclusiva para Switch 2. Until Dawn 2 llega a PS5 el 28 de enero.",
-     "sources": [
-      {
-       "name": "Tom's Guide (en vivo)",
-       "url": "https://www.tomsguide.com/news/live/game-awards-2026-live-updates"
-      },
-      {
-       "name": "PC Gamer (en vivo)",
-       "url": "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-12-10",
-     "tag": "Unreal",
-     "lead": true,
-     "title": "Sale Unreal Engine 5.9: Gaussian splats, web y herramientas para agentes de IA",
-     "summary": "La versión estable trae soporte experimental de Gaussian splats (PLY y SPZ, integrados con Niagara), exportación experimental a web con WebAssembly y WebGPU, y Unreal Canvas para generar assets con tus propias claves de modelos. También suma captura de movimiento sin marcadores (beta, plugin gratis en Fab), un servidor MCP y más Python para automatizar el editor; MetaHuman 5.9 salió el mismo día.",
-     "sources": [
-      {
-       "name": "Epic Games (notas de la versión)",
-       "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-5-9-release-notes"
-      },
-      {
-       "name": "GameDev.net",
-       "url": "https://gamedev.net/news/7678-unreal-engine-59-released"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-12-09",
-     "tag": "Render",
-     "title": "RenderMan 28: Pixar ya recomienda XPU para todas las producciones nuevas",
-     "summary": "El renderizador de Pixar da el salto a XPU como motor principal (una secuencia completa de Toy Story 5 se hizo así e ILM lo está adoptando), con denoising interactivo por GPU, Gaussian splats nativos y materiales MaterialX acelerados. Se integra con Maya 2027, Houdini 22, Katana 9 y Blender 5.2, y la versión no comercial gratuita para estudiantes ya soporta XPU por completo.",
-     "sources": [
-      {
-       "name": "AWN",
-       "url": "https://www.awn.com/news/pixars-renderman-28-pushes-xpu-toward-production-vfx"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-09",
-     "tag": "Industria",
-     "lead": true,
-     "title": "Kartoon Studios producirá 25 series animadas para Prime Video",
-     "summary": "El acuerdo es por cinco años: al menos cinco series infantiles y familiares nuevas por año, cada una con 39 episodios o más por temporada. La primera será «Hundred Acre Wood», una nueva versión de Winnie Pooh con Linda Woolverton como productora y música de Danny Elfman, que llega en febrero.",
-     "sources": [
-      {
-       "name": "AWN",
-       "url": "https://www.awn.com/news/kartoon-studios-produce-25-animated-series-prime-video"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-10",
-     "tag": "Series",
-     "title": "Netflix anuncia «Night City Stories», antología animada de Cyberpunk",
-     "summary": "Se presentó en The Game Awards: una antología animada ambientada en el universo de Cyberpunk 2077, con Keanu Reeves de regreso como Johnny Silverhand, que llegará a Netflix en 2027. En la misma gala Capcom anunció «Resident Fragments», cortos animados ligados a Resident Evil Requiem, y Riot fijó el 24 de enero para la serie animada de Valorant en YouTube.",
-     "sources": [
-      {
-       "name": "PC Gamer (en vivo)",
-       "url": "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
-      },
-      {
-       "name": "Tom's Guide (en vivo)",
-       "url": "https://www.tomsguide.com/news/live/game-awards-2026-live-updates"
-      }
-     ]
-    },
-    {
-     "topic": "ux",
-     "date": "2026-12-03",
-     "tag": "Penpot",
-     "lead": true,
-     "title": "Penpot 2.20: agentes de IA que trabajan en varios archivos y WebGL estable",
-     "summary": "La alternativa abierta a Figma actualizó su servidor MCP para que un agente pueda modificar varios archivos en una misma sesión sin tener la pestaña abierta. Los design tokens ya se pueden leer por API (útil para pipelines de CI) y el render con WebGL sale de beta y queda activado por defecto en cuentas nuevas.",
-     "sources": [
-      {
-       "name": "Art Direction Daily",
-       "url": "https://artdirectiondaily.com/issues/2026-12-09-penpot-ai-works-across-several-files.html"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-08",
-     "tag": "Imagen",
-     "lead": true,
-     "title": "Google lanza Nano Banana 3 en Gemini: edición por objetos y fondos transparentes",
-     "summary": "El nuevo modelo de imagen de Google reconoce cada objeto de la imagen para editarlo por separado, genera PNG con fondo transparente (ideal para stickers e íconos) y permite guardar estilos propios con colores y fuentes para reutilizarlos con @nombre. Está disponible para todos los usuarios de Gemini mayores de 18 años, con límites según el plan; útil para materiales de clase.",
-     "sources": [
-      {
-       "name": "Google (blog)",
-       "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-10",
-     "tag": "Agentes",
-     "title": "Google presenta Gemini Minis, «compañeros» de IA para equipos de trabajo",
-     "summary": "Son agentes de Gemini pensados para encargarse de tareas recurrentes dentro de un equipo; las versiones para equipos entran primero en vista previa y las personales llegarán en las próximas semanas. El mismo día Anthropic abrió en beta una página «Explore» de Claude para planes Team y Enterprise.",
-     "sources": [
-      {
-       "name": "The Neuron",
-       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-10",
-     "tag": "Diseño",
-     "title": "Mazda y OpenAI prueban agentes de IA en diseño automotriz",
-     "summary": "Equipos de agentes exploraron variantes de estructuras de choque y aerodinámica; en simulación hallaron un diseño de CX-5 con una reducción estimada de 9.3 % en arrastre. Son resultados de simulación, no de pruebas físicas, pero muestran cómo se empieza a usar IA en ingeniería y diseño industrial.",
-     "sources": [
-      {
-       "name": "The Neuron",
-       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/"
-      }
-     ]
-    }
-   ]
   }
  ],
  "sports": {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "intro": "Tabla general y resultados de cada liga. Los resultados se acumulan cada noche y las ligas siguen de una temporada a la siguiente (la Liga MX pasa del Apertura al Clausura). Las jornadas anteriores al 3 de noviembre no están cargadas.",
   "leagues": [
    {
@@ -3176,6 +3173,10 @@
      {
       "name": "Ruptura360 (Julián Araujo, préstamo)",
       "url": "https://ruptura360.mx/deportes-hoy/julian-araujo-refuerzo-rayados-clausura-2027/"
+     },
+     {
+      "name": "Vocero del Norte (fichaje de Mateo Gamarra)",
+      "url": "https://www.vocerodelnorte.com/rayados-fichaje-mateo-gamarra-paraguay-clausura-2027-navidad/"
      }
     ]
    },
@@ -7640,6 +7641,34 @@
      "dates": "24–28 dic",
      "games": [
       {
+       "date": "2026-12-24",
+       "time": "19:15",
+       "home": "Philadelphia Eagles",
+       "away": "Houston Texans",
+       "note": "Prime Video"
+      },
+      {
+       "date": "2026-12-25",
+       "time": "12:00",
+       "home": "Chicago Bears",
+       "away": "Green Bay Packers",
+       "note": "Netflix"
+      },
+      {
+       "date": "2026-12-25",
+       "time": "15:30",
+       "home": "Denver Broncos",
+       "away": "Buffalo Bills",
+       "note": "Netflix"
+      },
+      {
+       "date": "2026-12-25",
+       "time": "19:15",
+       "home": "Seattle Seahawks",
+       "away": "Los Angeles Rams",
+       "note": "FOX"
+      },
+      {
        "date": "2026-12-27",
        "time": "19:20",
        "home": "Dallas Cowboys",
@@ -7721,6 +7750,10 @@
      {
       "name": "CBS Sports (marcadores Semana 15)",
       "url": "https://www.cbssports.com/nfl/scoreboard/2026/regular/15/"
+     },
+     {
+      "name": "NFL Playoff Pass (calendario Semana 16)",
+      "url": "https://nflplayoffpass.com/nfl-week-16-schedule/"
      }
     ]
    }
@@ -7734,7 +7767,7 @@
      "ligamx"
     ],
     "color": "oklch(72% 0.13 252)",
-    "note": "El central Alejandro «Pue» Gómez, llegado de Xolos, hizo su primer entrenamiento con Rayados el martes 22 en El Barrial, y ya están en Monterrey Julián Araujo y Mateo Gamarra. La siguiente etapa de la pretemporada será en la Riviera Maya. Debuta el domingo 10 de enero a las 20:00 h en Pachuca."
+    "note": "Rayados hizo oficial en Nochebuena al central paraguayo Mateo Gamarra, de 26 años, que llega de Olimpia tras ganar Apertura y Clausura en Paraguay y también puede jugar por izquierda. Se suma a Alejandro «Pue» Gómez y Julián Araujo; tras las pruebas médicas, la pretemporada sigue en la Riviera Maya. Debuta el domingo 10 de enero a las 20:00 h en Pachuca."
    },
    {
     "team": "Liverpool",

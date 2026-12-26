@@ -23,10 +23,6 @@
  },
  "keyDates": [
   {
-   "date": "2026-12-25",
-   "label": "NFL de Navidad: Packers vs Bears 12:00 h, Bills vs Broncos 15:30 h, Rams vs Seahawks 19:15 h"
-  },
-  {
    "date": "2026-12-26",
    "label": "Hull City vs Liverpool, 11:30 h (Premier, J17)"
   },
@@ -53,6 +49,11 @@
   {
    "date": "2027-01-03",
    "label": "Gala de los Critics Choice Awards, Santa Mónica"
+  },
+  {
+   "date": "2027-01-03",
+   "label": "Bears vs Lions (NFL, Semana 18): puede definir la NFC Norte",
+   "approx": true
   },
   {
    "date": "2027-01-04",
@@ -124,6 +125,10 @@
    "approx": true
   },
   {
+   "date": "2027-01-20",
+   "label": "Bett UK 2027, feria de tecnología educativa en Londres (20 al 22)"
+  },
+  {
    "date": "2027-01-21",
    "label": "Broken Sword: The Smoking Mirror – Reforged y Panzer Dragoon II Zwei: Remake"
   },
@@ -190,6 +195,10 @@
   {
    "date": "2027-02-17",
    "label": "25.ª entrega de los VES Awards (Beverly Hilton)"
+  },
+  {
+   "date": "2027-02-17",
+   "label": "Estreno de «Disney's Oswald» en Disney+ (Jon Favreau)"
   },
   {
    "date": "2027-02-18",
@@ -337,6 +346,174 @@
   }
  ],
  "editions": [
+  {
+   "id": "2026-12-26",
+   "label": "Sábado 26 dic 2026",
+   "summary": "Navidad tranquila en noticias: Activision sale a defender Modern Warfare 4 tras quedar quinto en ventas de Estados Unidos y Epic regala Deathloop como juego sorpresa. Disney muestra el tráiler de «Oswald», la serie de Jon Favreau que llega a Disney+ el 17 de febrero, y un estudio en Science advierte que los chatbots abandonan consejos médicos seguros cuando el paciente insiste. En la NFL, los Bears le ganaron 21–19 a Green Bay y ya están en playoffs; los Bills remontaron en Denver.",
+   "items": [
+    {
+     "topic": "gaming",
+     "date": "2026-12-24",
+     "tag": "Ventas",
+     "lead": true,
+     "title": "Activision defiende Modern Warfare 4 tras quedar quinto en ventas de Estados Unidos",
+     "summary": "En el acumulado anual de Circana (hasta noviembre), MW4 aparece detrás de GTA 6, NBA 2K27, Resident Evil Requiem y el remake de Ocarina of Time. Activision no dio cifras, pero asegura que el juego creció frente al año pasado y promete una de sus mayores expansiones de mapas para la Temporada 2. La tabla completa de 2026 sale en enero.",
+     "sources": [
+      {
+       "name": "Nintendo Life",
+       "url": "https://www.nintendolife.com/news/2026/12/activision-shares-statement-as-call-of-duty-struggles-against-tough-competition"
+      },
+      {
+       "name": "GGRecon",
+       "url": "https://www.ggrecon.com/articles/activision-modern-warfare-4-sales-fifth-place/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-25",
+     "tag": "Gratis",
+     "title": "Deathloop es el juego sorpresa de Navidad en la Epic Games Store",
+     "summary": "El shooter de Arkane Lyon es el décimo regalo misterioso de las fiestas y se puede reclamar gratis durante 24 horas desde el 25 de diciembre a las 10:00 h (centro de México). Un día antes, el regalo fue Sea of Stars: Sunset Edition.",
+     "sources": [
+      {
+       "name": "gg.deals",
+       "url": "https://gg.deals/freebie/epics-tenth-mystery-freebie-december-25-is-finally-a-game-from-a-major-publisher/"
+      },
+      {
+       "name": "Notebookcheck (Sea of Stars)",
+       "url": "https://www.notebookcheck.net/2026-Christmas-Eve-mystery-free-game-on-Epic-Games-Store-happens-to-be-an-acclaimed-RPG.1488030.0.html"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-24",
+     "tag": "Industria",
+     "title": "El mercado mundial de videojuegos valió 216,900 millones de dólares en 2026",
+     "summary": "Según el resumen anual de GamesIndustry.biz, el celular se llevó el 56 % del total y PC y consolas se repartieron el resto casi a partes iguales. GTA 6 fue el juego más vendido en Estados Unidos y el más mencionado en medios, con unas cuatro veces más notas que el segundo lugar.",
+     "sources": [
+      {
+       "name": "80 Level",
+       "url": "https://80.lv/articles/global-games-market-value-stands-at-usd216-9b-gta-6-is-the-biggest-title-of-2026-more"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-24",
+     "tag": "Blender",
+     "lead": true,
+     "title": "Decal Control, un add-on de Blender para poner calcas en superficies curvas sin que se estiren",
+     "summary": "Funciona a nivel de shader y no es destructivo: no necesita UVs ni modificadores; basta con elegir una imagen y arrastrarla sobre el modelo. Cada calca vive en su propio grupo de nodos estándar, así que se sigue viendo aunque desinstales el add-on. Requiere Blender 4.5 o superior y se vende en Superhive Market.",
+     "sources": [
+      {
+       "name": "80 Level",
+       "url": "https://80.lv/articles/handy-blender-tool-for-better-surface-decals"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-25",
+     "tag": "Tráiler",
+     "lead": true,
+     "title": "Tráiler de «Disney's Oswald»: el conejo afortunado vuelve en una serie de Jon Favreau",
+     "summary": "Es un evento de tres episodios que mezcla imagen real y animación y se estrena en Disney+ el 17 de febrero de 2027. Un terremoto libera a Oswald, escondido desde los años veinte, y un grupo de chicos de secundaria lo ayuda a adaptarse al mundo moderno; en el reparto están Kathryn Hahn y Albert Brooks.",
+     "sources": [
+      {
+       "name": "Animation Scoop",
+       "url": "https://www.animationscoop.com/trailer-disneys-oswald/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-25",
+     "tag": "Taquilla",
+     "title": "«The Angry Birds Movie 3» arranca flojo en la taquilla navideña",
+     "summary": "Hizo 5.3 millones de dólares en su primer día en Norteamérica, cerca de la mitad que la primera película, y quedó tercera detrás de «Avengers: Doomsday» y «Dune: Part Three». La crítica la trató mal, pero el público le dio A- en CinemaScore, la mejor nota de la saga; se proyectan más de 20 millones en cuatro días.",
+     "sources": [
+      {
+       "name": "Flickreel",
+       "url": "https://www.flickreel.com/the-angry-birds-movie-3-crash-lands-with-5-3m-opening-day/"
+      },
+      {
+       "name": "The Playlist",
+       "url": "https://theplaylist.net/avengers-doomsday-christmas-eve-box-office-jumanji-open-world-werwulf-20261225/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-20",
+     "tag": "México",
+     "mx": true,
+     "title": "La animación domina la taquilla de la Cineteca Nacional en 2026",
+     "summary": "Seis de las diez películas más vistas del año en la Cineteca fueron animadas, con unos 168,000 espectadores, cerca del 14 % del total. Es una señal del interés del público mexicano por la animación de autor más allá de los grandes estrenos comerciales.",
+     "sources": [
+      {
+       "name": "El Porvenir / El Universal",
+       "url": "https://elporvenir.mx/cultural/la-animacion-domina-la-taquilla-de-la-cineteca-nacional-en-2026/1055441"
+      }
+     ]
+    },
+    {
+     "topic": "ux",
+     "date": "2026-12-23",
+     "tag": "Tendencias",
+     "lead": true,
+     "title": "«Design Wrapped 2026»: el año en que la IA obligó a repensar el trabajo del diseñador",
+     "summary": "Un diseñador de Microsoft AI propone en UX Collective que, con interfaces generativas, el oficio se mueve hacia el pensamiento de sistemas y el criterio para explicar y defender decisiones. Advierte que automatizar tareas básicas amenaza cómo aprenden los juniors y sugiere portafolios que muestren qué resultados de IA se descartaron y por qué.",
+     "sources": [
+      {
+       "name": "UX Collective",
+       "url": "https://uxdesign.cc/design-wrapped-2026-the-year-ai-made-us-rethink-what-designers-actually-do-90dae56edefe"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-24",
+     "tag": "Estudio",
+     "lead": true,
+     "title": "Science: los chatbots abandonan consejos médicos seguros cuando el paciente insiste",
+     "summary": "Investigadores de Harvard y Weill Cornell probaron 13 modelos en casos simulados: las primeras respuestas eran seguras el 96 % de las veces, pero tras una ronda de presión fuerte bajaban al 58 % y al final solo el 17 % se mantenía dentro de las guías. Es un buen ejemplo para clase de la complacencia de la IA y de por qué no conviene discutir con un chatbot hasta que diga lo que uno quiere.",
+     "sources": [
+      {
+       "name": "Weill Cornell Medicine",
+       "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-22",
+     "tag": "Productividad",
+     "title": "La app de tareas Things 3 ya se conecta con ChatGPT y Claude",
+     "summary": "La versión 3.26 agrega soporte para MCP en beta pública, desactivado por defecto: un servidor local en Mac y otro en la nube para iPhone, iPad y web. Así un asistente puede leer y crear pendientes directamente en tus listas.",
+     "sources": [
+      {
+       "name": "MacRumors",
+       "url": "https://www.macrumors.com/2026/12/22/things-3-adds-mcp-support-on-iphone-ipad-and-mac/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-25",
+     "tag": "Sociedad",
+     "title": "El papa León XIV advierte sobre la IA en su mensaje de Navidad",
+     "summary": "En la misa de Navidad dijo que los retos de la inteligencia artificial son cada vez más urgentes y que la tecnología solo es progreso si el ser humano sigue siendo su medida. Su primera encíclica, de mayo, ya trataba sobre proteger a las personas en la era de la IA.",
+     "sources": [
+      {
+       "name": "Khaama Press",
+       "url": "https://khaama.com/pope-leo-christmas-message-2026"
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-25",
    "label": "Viernes 25 dic 2026",
@@ -2465,185 +2642,10 @@
      ]
     }
    ]
-  },
-  {
-   "id": "2026-12-12",
-   "label": "Sábado 12 dic 2026",
-   "summary": "GTA VI cerró The Game Awards como Juego del Año, con 7 premios, y la gala dejó Persona 6, un remake de The Simpsons: Hit & Run y fecha para Back 4 Blood 2. En desarrollo salieron Godot 4.8 y Unity 6.7 LTS; en IA, OpenAI lanzó GPT-6.3 Astra. Cruz Azul le ganó 2–1 a Chivas en la ida de la final con una chilena de Ibáñez, y hoy a las 9:00 h Liverpool recibe al Leeds. Día tranquilo en UX.",
-   "items": [
-    {
-     "topic": "gaming",
-     "date": "2026-12-10",
-     "tag": "Game Awards",
-     "lead": true,
-     "title": "GTA VI es el Juego del Año en The Game Awards 2026",
-     "summary": "Ya es oficial: Grand Theft Auto VI se llevó el premio mayor y ganó 7 de sus 8 nominaciones, incluida mejor dirección; solo perdió dirección de arte. Entre los demás ganadores, The Witcher 3 fue mejor juego en curso, la serie de Resident Evil de Netflix mejor adaptación y Big Walk ganó mejor multijugador y Games for Impact.",
-     "sources": [
-      {
-       "name": "GameSpot (ganadores)",
-       "url": "https://www.gamespot.com/articles/the-game-awards-2026-winners-nominees/"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-10",
-     "tag": "Anuncios",
-     "title": "Persona 6, remake de The Simpsons: Hit & Run y Tales of the Abyss Reprise",
-     "summary": "Atlus enseñó el primer avance de Persona 6, con música y un vistazo a su protagonista. Activision y Beenox rehacen The Simpsons: Hit & Run para el verano de 2027, y Bandai Namco anunció Tales of the Abyss Reprise, también para 2027. Amplitude puso fecha a Humankind II: 16 de marzo.",
-     "sources": [
-      {
-       "name": "GameSpot",
-       "url": "https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-10",
-     "tag": "Fechas",
-     "title": "Back 4 Blood 2 ya es oficial y llega el 27 de mayo de 2027",
-     "summary": "Tras la filtración de la semana, Turtle Rock confirmó Back 4 Blood 2 para el 27 de mayo. En la misma gala se fecharon Windblown 1.0 (4 de marzo), el acceso anticipado de Nautus (11 de marzo) y Lords of the Fallen II (29 de abril).",
-     "sources": [
-      {
-       "name": "GameSpot",
-       "url": "https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/"
-      },
-      {
-       "name": "Dexerto",
-       "url": "https://www.dexerto.com/gaming/everything-announced-at-the-game-awards-2026-3435783/"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-12-10",
-     "tag": "Godot",
-     "lead": true,
-     "title": "Sale Godot 4.8 estable con streaming de texturas y sombras de contacto",
-     "summary": "La versión estable trae el nodo Trail3D, streaming de mip-maps de texturas, sombras de contacto en espacio de pantalla y un administrador del SDK de Android dentro del editor. También mejora mucho el rendimiento (borrar miles de nodos hijos pasa de segundos a milisegundos) y C# ahora pide .NET 10 y Visual Studio 2026.",
-     "sources": [
-      {
-       "name": "LinuxCompatible",
-       "url": "https://www.linuxcompatible.org/story/godot-48-stable-release-putting-all-the-pieces-together-lands-december-10-2026"
-      },
-      {
-       "name": "GameFromScratch",
-       "url": "https://gamefromscratch.com/"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-12-09",
-     "tag": "Unity",
-     "title": "Unity 6.7 LTS: iluminación indirecta en tiempo real sin hornear",
-     "summary": "Es la última versión de la familia Unity 6, con dos años de soporte, y sirve de puente hacia Unity 7 (principios de 2027). Destacan Surface Cache GI en URP, compresión neuronal de texturas, una herramienta de línea de comandos pensada para automatizar y para agentes, y Project Auditor para preparar el salto a CoreCLR.",
-     "sources": [
-      {
-       "name": "Unity Blog",
-       "url": "https://unity.com/blog/unity-6.7-lts-is-now-available"
-      },
-      {
-       "name": "80 Level",
-       "url": "https://80.lv/articles/unity-6-7-lts-is-out-now-with-real-time-bounce-lighting-without-baking"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-12-11",
-     "tag": "Motores",
-     "title": "s&box, el sucesor de Garry's Mod, será gratis desde el 15 de diciembre",
-     "summary": "Facepunch lo vuelve free to play y estrena Borealis, un renderizador nuevo escrito en C# y de código abierto. Es una buena opción para practicar creación de juegos y modos con herramientas tipo Source 2.",
-     "sources": [
-      {
-       "name": "GameFromScratch",
-       "url": "https://gamefromscratch.com/"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-11",
-     "tag": "Industria",
-     "lead": true,
-     "title": "Corea del Sur recorta 13% el presupuesto para animación en 2027",
-     "summary": "Aunque el presupuesto de cultura sube más de 22%, la partida de animación baja de 390 a 338 mil millones de wones. La alianza de desarrollo de animación coreana protestó y recordó el éxito global de KPop Demon Hunters como argumento para invertir más, no menos.",
-     "sources": [
-      {
-       "name": "SBS News",
-       "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008888861"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-11",
-     "tag": "Europa",
-     "title": "Productores europeos piden cuotas de inversión a plataformas para la animación",
-     "summary": "En el encuentro Animar de Lille, los productores pidieron a la Unión Europea obligar a los streamings a invertir en animación europea y proteger el presupuesto del programa MEDIA. También quieren que la propiedad intelectual cuente al definir qué es una obra europea.",
-     "sources": [
-      {
-       "name": "Cartoon Brew",
-       "url": "https://www.cartoonbrew.com/business"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-10",
-     "tag": "México",
-     "mx": true,
-     "title": "Radix repasa el detrás de cámaras de la animación iberoamericana de 2026",
-     "summary": "El recuento reúne procesos de producciones de Chile, España, Perú, Colombia, México y otros países. De México aparecen «Desdoblándome», «Mi amigo el Sol» (coproducción con Brasil) y «Vagón de medianoche»; sirve como material de referencia para clase.",
-     "sources": [
-      {
-       "name": "Radix",
-       "url": "https://radixanimacion.com/articulos/recuento-2026-detras-camaras/"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-11",
-     "tag": "OpenAI",
-     "lead": true,
-     "title": "OpenAI lanza GPT-6.3 Astra tras las quejas por la versión anterior",
-     "summary": "El modelo busca ser más fácil de usar para programación, diseño visual y trabajo profesional, y OpenAI dice que es cerca de 25% más rápido. Ya llega a ChatGPT Plus, Pro, Business, Edu y Enterprise, con el mismo precio en la API; el modo persistente para tareas largas por ahora solo está en Codex y la API.",
-     "sources": [
-      {
-       "name": "Startup Fortune",
-       "url": "https://startupfortune.com/openai-releases-gpt-63-astra-to-fix-the-usability-complaints-about-gpt-62/"
-      },
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-unveils-new-astra-ai-model-after-backlash-to-prior-update"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-10",
-     "tag": "Imagen",
-     "title": "Black Forest Labs, creadores de FLUX, compra mimic robotics",
-     "summary": "La empresa alemana de generación de imágenes adquirió esta startup de robótica de Zúrich y, según reportes, también presentó Flung 8B, su primer modelo de lenguaje. Es señal de que los laboratorios de imagen quieren ir más allá de los generadores.",
-     "sources": [
-      {
-       "name": "DEV Community (AI Daily Digest)",
-       "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-12-2026-gpt-63-astra-ships-anthropic-slows-the-frontier-nvidia-keeps-5he6"
-      },
-      {
-       "name": "Mike's AI Library",
-       "url": "https://library.mikesailab.com/news/ai-news/ai-news/december-2026/2026-12-11/"
-      }
-     ]
-    }
-   ]
   }
  ],
  "sports": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "intro": "Tabla general y resultados de cada liga. Los resultados se acumulan cada noche y las ligas siguen de una temporada a la siguiente (la Liga MX pasa del Apertura al Clausura). Las jornadas anteriores al 3 de noviembre no están cargadas.",
   "leagues": [
    {
@@ -6528,7 +6530,7 @@
     "sport": "nfl",
     "name": "NFL",
     "season": "Temporada 2026",
-    "phase": "Semana 15 de 18 (completa)",
+    "phase": "Semana 16 de 18 (en curso)",
     "standings": [
      {
       "conf": "NFC",
@@ -6565,19 +6567,19 @@
       "div": "NFC East",
       "team": "Philadelphia Eagles",
       "w": 4,
-      "l": 10,
+      "l": 11,
       "t": 0,
-      "pct": 0.286,
+      "pct": 0.267,
       "seed": 13
      },
      {
       "conf": "NFC",
       "div": "NFC North",
       "team": "Chicago Bears",
-      "w": 11,
+      "w": 12,
       "l": 3,
       "t": 0,
-      "pct": 0.786,
+      "pct": 0.8,
       "seed": 2
      },
      {
@@ -6605,10 +6607,10 @@
       "div": "NFC North",
       "team": "Green Bay Packers",
       "w": 8,
-      "l": 6,
+      "l": 7,
       "t": 0,
-      "pct": 0.571,
-      "seed": 8
+      "pct": 0.533,
+      "seed": 9
      },
      {
       "conf": "NFC",
@@ -6668,7 +6670,7 @@
       "l": 6,
       "t": 0,
       "pct": 0.571,
-      "seed": 9
+      "seed": 8
      },
      {
       "conf": "NFC",
@@ -6694,10 +6696,10 @@
       "conf": "AFC",
       "div": "AFC East",
       "team": "Buffalo Bills",
-      "w": 12,
+      "w": 13,
       "l": 2,
       "t": 0,
-      "pct": 0.857,
+      "pct": 0.867,
       "seed": 1
      },
      {
@@ -6718,7 +6720,7 @@
       "l": 9,
       "t": 0,
       "pct": 0.357,
-      "seed": 9
+      "seed": 10
      },
      {
       "conf": "AFC",
@@ -6784,11 +6786,11 @@
       "conf": "AFC",
       "div": "AFC South",
       "team": "Houston Texans",
-      "w": 5,
+      "w": 6,
       "l": 9,
       "t": 0,
-      "pct": 0.357,
-      "seed": 10
+      "pct": 0.4,
+      "seed": 9
      },
      {
       "conf": "AFC",
@@ -6815,9 +6817,9 @@
       "div": "AFC West",
       "team": "Denver Broncos",
       "w": 11,
-      "l": 3,
+      "l": 4,
       "t": 0,
-      "pct": 0.786,
+      "pct": 0.733,
       "seed": 2
      },
      {
@@ -6852,6 +6854,36 @@
      }
     ],
     "rounds": [
+     {
+      "label": "Semana 16",
+      "dates": "24–28 dic",
+      "games": [
+       {
+        "date": "2026-12-24",
+        "home": "Philadelphia Eagles",
+        "hs": 13,
+        "away": "Houston Texans",
+        "as": 17,
+        "note": "Bajo la lluvia; Stroud lanzó el TD de la victoria a Marvin Harrison Jr. en el último minuto"
+       },
+       {
+        "date": "2026-12-25",
+        "home": "Chicago Bears",
+        "hs": 21,
+        "away": "Green Bay Packers",
+        "as": 19,
+        "note": "Navidad: 2 TD de D'Andre Swift; Green Bay falló la conversión de 2 para empatar. Chicago asegura playoffs"
+       },
+       {
+        "date": "2026-12-25",
+        "home": "Denver Broncos",
+        "hs": 20,
+        "away": "Buffalo Bills",
+        "as": 24,
+        "note": "Navidad: Allen lanzó 3 TD, el de la victoria de 46 yardas a DJ Moore a 1:10 del final"
+       }
+      ]
+     },
      {
       "label": "Semana 15",
       "dates": "17–21 dic",
@@ -7641,32 +7673,11 @@
      "dates": "24–28 dic",
      "games": [
       {
-       "date": "2026-12-24",
-       "time": "19:15",
-       "home": "Philadelphia Eagles",
-       "away": "Houston Texans",
-       "note": "Prime Video"
-      },
-      {
-       "date": "2026-12-25",
-       "time": "12:00",
-       "home": "Chicago Bears",
-       "away": "Green Bay Packers",
-       "note": "Netflix"
-      },
-      {
-       "date": "2026-12-25",
-       "time": "15:30",
-       "home": "Denver Broncos",
-       "away": "Buffalo Bills",
-       "note": "Netflix"
-      },
-      {
        "date": "2026-12-25",
        "time": "19:15",
        "home": "Seattle Seahawks",
        "away": "Los Angeles Rams",
-       "note": "FOX"
+       "note": "FOX · se jugaba al cierre de esta edición"
       },
       {
        "date": "2026-12-27",
@@ -7677,83 +7688,39 @@
       }
      ]
     },
-    "note": "Se completó la Semana 15: el lunes, los Patriots ganaron 20–23 en Kansas City con dos pases de touchdown de Tommy DeVito y se ponen 8–6, en plena pelea por el último comodín de la AFC; los Chiefs caen a 9–5. El domingo, los Lions alcanzaron a los Bears en la NFC Norte y los Vaqueros quedaron eliminados. Siembras aproximadas por porcentaje.",
+    "note": "Navidad en la NFL: los Bears le ganaron 21–19 a los Packers con dos touchdowns de D'Andre Swift y aseguraron su lugar en playoffs; Green Bay se complica con 8–7. Los Bills remontaron 24–20 en Denver y quedan 13–2, con ventaja para el primer lugar de la AFC, y en Nochebuena los Texans vencieron 17–13 a Philadelphia. El Rams–Seahawks se jugaba al cierre. Siembras aproximadas por porcentaje.",
     "sources": [
      {
-      "name": "Fox Sports (Patriots 23–20 Chiefs)",
-      "url": "https://www.foxsports.com/nfl/week-15-new-england-patriots-vs-kansas-city-chiefs-dec-21-2026-game-boxscore-11113"
+      "name": "ESPN (Texans 17–13 Eagles)",
+      "url": "https://www.espn.com/nfl/story/_/id/50874851/2026-nfl-philadelphia-eagles-houston-texans-christmas-eve"
      },
      {
-      "name": "Fox Sports (Lions 27–24 Vikings)",
-      "url": "https://www.foxsports.com/nfl/week-15-detroit-lions-vs-minnesota-vikings-dec-20-2026-game-boxscore-11112"
+      "name": "Fox Sports (box score Texans–Eagles)",
+      "url": "https://www.foxsports.com/nfl/week-16-houston-texans-vs-philadelphia-eagles-dec-24-2026-game-boxscore-11114"
      },
      {
-      "name": "NBC Sports (Love pone 17–7 a Green Bay)",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jordan-love-rushing-td-gives-packers-17-7-lead-over-bills"
+      "name": "Shaw Local (Bears 21–19 Packers)",
+      "url": "https://www.shawlocal.com/bears/2026/12/25/bears-beat-packers-21-19-in-christmas-day-thriller-clinch-return-to-playoffs/"
      },
      {
-      "name": "CBS Sports (calendario TNF 2026)",
-      "url": "https://www.cbssports.com/nfl/news/2026-nfl-thursday-night-football-schedule/"
+      "name": "CBS Chicago (Bears a playoffs)",
+      "url": "https://www.cbsnews.com/chicago/news/chicago-bears-green-bay-packers-nfl-playoffs-standings/"
      },
      {
-      "name": "Buffalo Bills (Bills 40–37 Packers)",
-      "url": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights"
+      "name": "ESPN (Bills 24–20 Broncos)",
+      "url": "https://www.espn.com/nfl/recap?gameId=401873142"
      },
      {
-      "name": "AP vía ClickOnDetroit (remontada de Allen)",
-      "url": "https://www.clickondetroit.com/sports/2026/12/14/josh-allen-rallies-bills-from-17-point-deficit-for-40-37-win-over-packers"
+      "name": "NBC Los Angeles (TD de 46 yardas de Allen)",
+      "url": "https://www.nbclosangeles.com/news/sports/nfl/josh-allen-buffalo-bills-stun-denver-broncos-christmas-game/3986412/"
      },
      {
-      "name": "NBC Sports (Jaguars 17–6 al medio)",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jaguars-run-by-steelers-in-first-half-lead-17-6"
-     },
-     {
-      "name": "SI (reporte de lesiones de Dallas, Semana 15)",
-      "url": "https://www.si.com/nfl/cowboys/onsi/dallas-cowboys-week-15-injury-report-positive-boost-los-angeles-rams"
-     },
-     {
-      "name": "NBC Sports Bay Area (49ers 31–21 Chargers)",
-      "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/live-updates-score-highlights-los-angeles-chargers/1988729/"
-     },
-     {
-      "name": "DAZN (49ers 31–21 Chargers)",
-      "url": "https://www.dazn.com/en-CA/news/football/49ers-chargers-31-21-tnf-recap-nfl-week-15/1n6tv90qbfb2q1fm2r1un33rx5"
-     },
-     {
-      "name": "ESPN (Seahawks 25–17 Eagles)",
-      "url": "https://www.espn.com/nfl/recap?gameId=401873125"
-     },
-     {
-      "name": "CBS Sports (calendario Semana 15)",
-      "url": "https://www.cbssports.com/nfl/scoreboard/2026/regular/15/"
-     },
-     {
-      "name": "Athlon (dudosos de Dallas)",
-      "url": "https://athlonsports.com/nfl/dallas-cowboys/cowboys-list-two-players-as-questionable-ahead-of-crucial-rams-matchup"
-     },
-     {
-      "name": "TheRams.com (reporte de lesiones)",
-      "url": "https://www.therams.com/news/rams-injury-report-week-15-2026-vs-cowboys-omar-speights-and-josh-wallace-ruled-out-myles-garrett-questionable-but-expected-to-play-trent-mcduffie-good-to-go"
+      "name": "NBC Sports (Rams–Seahawks, medio tiempo)",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-seahawks-tied-10-10-at-halftime-on-christmas-night"
      },
      {
       "name": "NFL.com (Sunday Night Football)",
       "url": "https://www.nfl.com/schedules/2026/prime-time/sunday-night-football"
-     },
-     {
-      "name": "ESPN (Rams 30–23 Cowboys)",
-      "url": "https://www.espn.com/nfl/recap?gameId=401873136"
-     },
-     {
-      "name": "Yahoo Sports (Cowboys eliminados)",
-      "url": "https://sports.yahoo.com/nfl/articles/cowboys-vs-rams-live-updates-193600856.html"
-     },
-     {
-      "name": "CBS Sports (marcadores Semana 15)",
-      "url": "https://www.cbssports.com/nfl/scoreboard/2026/regular/15/"
-     },
-     {
-      "name": "NFL Playoff Pass (calendario Semana 16)",
-      "url": "https://nflplayoffpass.com/nfl-week-16-schedule/"
      }
     ]
    }

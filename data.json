@@ -23,10 +23,6 @@
  },
  "keyDates": [
   {
-   "date": "2026-12-26",
-   "label": "Hull City vs Liverpool, 11:30 h (Premier, J17)"
-  },
-  {
    "date": "2026-12-27",
    "label": "Vaqueros vs Jaguars, 19:20 h (NFL, Semana 16, NBC)"
   },
@@ -37,6 +33,11 @@
   {
    "date": "2026-12-29",
    "label": "Comiket de invierno (C109) en Tokyo Big Sight, del 29 al 31"
+  },
+  {
+   "date": "2026-12-30",
+   "label": "Aston Villa vs Liverpool, 14:15 h (Premier, J18)",
+   "approx": true
   },
   {
    "date": "2026-12-31",
@@ -346,6 +347,151 @@
   }
  ],
  "editions": [
+  {
+   "id": "2026-12-27",
+   "label": "Domingo 27 dic 2026",
+   "summary": "Día tranquilo después de Navidad. OpenAI ya permite generar efectos de sonido, ambientes y música dentro de ChatGPT y Codex, y Nvidia liberó herramientas para que agentes de IA armen cortos 3D editables en Blender. Kingdom Hearts IV apunta a 2027 y Disney recorta salas a «Hexed». En el futbol, Liverpool empató 1–1 en Hull con un gol que llegó mientras Joe Gomez estaba fuera del campo por orden del árbitro; en la NFL, Seattle le ganó 20–13 a los Rams y Cincinnati goleó 41–23 a Indianapolis.",
+   "items": [
+    {
+     "topic": "gaming",
+     "date": "2026-12-26",
+     "tag": "2027",
+     "lead": true,
+     "title": "Kingdom Hearts IV apunta a terminarse y salir en 2027",
+     "summary": "En las entrevistas de fin de año de Famitsu, el codirector Tai Yasue señaló 2027 como el año en que se termina el desarrollo y llega el lanzamiento. En la misma ronda, Katsura Hashino (Persona, Metaphor) dijo que el anuncio de su nuevo RPG todavía va para largo.",
+     "sources": [
+      {
+       "name": "Gematsu",
+       "url": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-26",
+     "tag": "Regulación",
+     "title": "Roblox cambia sus reglas para menores tras un acuerdo de 75 millones en Texas",
+     "summary": "El acuerdo con Texas obliga a Roblox a limitar el chat entre adultos y menores de 16 años y a sumar controles parentales que deberán mantenerse hasta 2028. Es un tema útil para hablar en clase de diseño de plataformas y seguridad infantil.",
+     "sources": [
+      {
+       "name": "Gaming Route",
+       "url": "https://gamingroute.com/roblox-new-rules-for-kids-texas-settlement/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-24",
+     "tag": "Anuncio",
+     "title": "MOSS anuncia Raiden I•II•DX Collection con nueve versiones de los clásicos",
+     "summary": "La compilación reúne versiones japonesas, estadounidenses y coreanas de Raiden, Raiden II y Raiden DX, además de nuevas versiones de los dos últimos. Trae galería con material de desarrollo y reproductor con remezclas; aún no hay plataformas ni fecha.",
+     "sources": [
+      {
+       "name": "Gematsu",
+       "url": "https://www.gematsu.com/2026/12/raiden-i-ii-dx-collection-announced"
+      },
+      {
+       "name": "MOSS (sitio oficial)",
+       "url": "https://raiden.mossjp.co.jp/raiden12dx/"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-24",
+     "tag": "Blender + IA",
+     "lead": true,
+     "title": "Nvidia libera Nano Code2Video: agentes de IA que arman cortos 3D editables en Blender",
+     "summary": "Las herramientas, dentro del repositorio Nanolize con licencia Apache 2.0, guían a agentes de programación para escribir el código de escenas, cámaras y sonido, y renderizar en Blender 4.5 LTS. Los ejemplos publicados no son baratos: un corto de 40 segundos costó unos 4,500 dólares en modelos y más de 700 horas de GPU.",
+     "sources": [
+      {
+       "name": "GitHub (NVlabs/nanolize)",
+       "url": "https://github.com/NVlabs/nanolize"
+      },
+      {
+       "name": "The Decoder",
+       "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-24",
+     "tag": "Render",
+     "title": "Intel lanza la alfa de Open Image Denoise 3 con filtro temporal y escalado",
+     "summary": "La nueva versión del denoiser de código abierto, el mismo que integra Cycles de Blender, suma filtros para el viewport con eliminación de ruido temporal y escalado de imágenes con trazado de rayos. Por ahora la alfa solo corre en GPUs Intel con XMX; el soporte para CPU, NVIDIA, AMD y Apple vuelve antes de la versión final.",
+     "sources": [
+      {
+       "name": "GitHub (RenderKit/oidn)",
+       "url": "https://github.com/RenderKit/oidn/tree/oidn3"
+      },
+      {
+       "name": "Wccftech",
+       "url": "https://wccftech.com/intel-open-image-denoise-3-0-alpha-brings-ai-powered-ray-reconstruction-with-amd-and-nvidia-gpu-support-coming-soon/"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-24",
+     "tag": "Investigación",
+     "title": "3DGameAgentBench mide qué tan bien programan juegos 3D los agentes de IA",
+     "summary": "El nuevo benchmark pone a agentes de código a construir juegos 3D para navegador: 65 juegos, 529 peticiones y más de 1,500 compilaciones evaluadas. Sirve para ver dónde siguen fallando estas herramientas antes de usarlas en un proyecto real.",
+     "sources": [
+      {
+       "name": "Hugging Face Papers",
+       "url": "https://huggingface.co/papers/2612.41291"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-26",
+     "tag": "Taquilla",
+     "lead": true,
+     "title": "«Hexed» pierde más de mil salas en Estados Unidos",
+     "summary": "La película de Walt Disney Animation Studios bajó a cerca de 1,500 cines en Navidad, frente a los 3,725 con que se estrenó el 25 de noviembre. Lleva unos 53.6 millones de dólares en Norteamérica y 124.6 millones en el mundo, lejos de su presupuesto reportado de 200 millones, aunque el público la califica bien.",
+     "sources": [
+      {
+       "name": "WDW News Today",
+       "url": "https://wdwnt.com/2026/12/disneys-hexed-dropped-from-hundreds-of-theaters-as-box-office-struggles-continue/"
+      }
+     ]
+    },
+    {
+     "topic": "ux",
+     "date": "2026-12-24",
+     "tag": "Opinión",
+     "lead": true,
+     "title": "El CEO de Figma ve alto el riesgo de una catástrofe ligada a la IA en 2027",
+     "summary": "Dylan Field escribió en X que la probabilidad de una crisis social breve pero generalizada por la IA es alta para el próximo año. Pidió tratar a los modelos de frontera como un «superarma» y aplicar controles de exportación militares a los modelos internos; una postura llamativa viniendo de una empresa que apuesta fuerte por agentes de IA.",
+     "sources": [
+      {
+       "name": "Quartz",
+       "url": "https://qz.com/figma-ceo-ai-catastrophe-risk-2027-warning-122426"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-23",
+     "tag": "Audio",
+     "lead": true,
+     "title": "ChatGPT y Codex ya generan efectos de sonido, ambientes y música",
+     "summary": "OpenAI activó la generación de audio estéreo para los planes de pago en web y escritorio: efectos, ambientes, música instrumental y voz descritos con texto, pensados para juegos, video y mundos interactivos. No hace canciones con letra, ni clona voces, ni edita audio subido, y no está en la API; cada clip lleva marca de agua SynthID.",
+     "sources": [
+      {
+       "name": "OpenAI (Centro de ayuda)",
+       "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"
+      },
+      {
+       "name": "MLQ.ai",
+       "url": "https://mlq.ai/news/chatgpt-and-codex-can-now-generate-sound-effects-ambience-and-music/"
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-26",
    "label": "Sábado 26 dic 2026",
@@ -2475,177 +2621,10 @@
      ]
     }
    ]
-  },
-  {
-   "id": "2026-12-13",
-   "label": "Domingo 13 dic 2026",
-   "summary": "Día más tranquilo tras The Game Awards: CD Projekt detalló The Witcher 4 y prometió juegos hechos por personas, y Josef Fares confirmó secuela de It Takes Two. En IA, Anthropic abrió Claude Duet en más de 150 países y Midjourney estrenó V9. Liverpool no pasó del 0–0 ante el Leeds y el Barcelona goleó 0–6 al Málaga; hoy a las 20:06 h se define la final de la Liga MX en el Akron.",
-   "items": [
-    {
-     "topic": "gaming",
-     "date": "2026-12-12",
-     "tag": "CD Projekt",
-     "lead": true,
-     "title": "The Witcher 4 toma ideas de Cyberpunk 2077 y CD Projekt promete juegos «hechos por personas»",
-     "summary": "En entrevistas posteriores a The Game Awards, CD Projekt explicó que The Witcher 4 retoma de Cyberpunk 2077 la construcción de personaje y las cinemáticas interactivas, con formas distintas de jugar como Ciri. El estudio también aclaró que trabaja en herramientas de IA para el desarrollo, pero que todo lo que el jugador experimente seguirá siendo creado por personas.",
-     "sources": [
-      {
-       "name": "PC Gamer (Witcher 4 y Cyberpunk)",
-       "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways/"
-      },
-      {
-       "name": "PC Gamer (CD Projekt y la IA)",
-       "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-11",
-     "tag": "Anuncio",
-     "title": "Josef Fares anuncia la secuela de It Takes Two",
-     "summary": "Fiel a su estilo, Josef Fares subió al escenario de The Game Awards y confirmó que Hazelight prepara una secuela de It Takes Two, su cooperativo ganador del GOTY de 2021. No se dio fecha ni plataformas.",
-     "sources": [
-      {
-       "name": "PC Gamer",
-       "url": "https://www.pcgamer.com/games/puzzle/josef-fares-drops-a-couple-f-bombs-announces-it-takes-two-sequel/"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-11",
-     "tag": "Steam",
-     "title": "Sea of Sorrow regresa a Hollow Knight: Silksong a lo más alto de Steam",
-     "summary": "La actualización Sea of Sorrow de Silksong superó los 250 mil jugadores simultáneos en Steam el día de su lanzamiento. Es una muestra de lo bien que funciona un contenido gratuito grande para reactivar un juego de un año.",
-     "sources": [
-      {
-       "name": "PC Gamer",
-       "url": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-12-12",
-     "tag": "Modding",
-     "lead": true,
-     "title": "CD Projekt Red agrega a modders a los créditos de Cyberpunk 2077",
-     "summary": "El estudio incluyó en los créditos del juego a miembros de la comunidad que aportaron bases, herramientas o documentación para modificar Cyberpunk 2077. Es un reconocimiento poco común que muestra cómo las herramientas de la comunidad se vuelven parte del ciclo de vida de un juego.",
-     "sources": [
-      {
-       "name": "PC Gamer",
-       "url": "https://www.pcgamer.com/games/rpg/cd-projekt-red-adds-modders-to-cyberpunk-2077-credits-who-contributed-to-foundations-tooling-or-documentation-of-modding-our-game/"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-11",
-     "tag": "Blender",
-     "lead": true,
-     "title": "«Epic Yarn», corto de un veterano de Pixar hecho por completo en Blender, busca el Oscar",
-     "summary": "Andrew Gordon, animador de Pixar por muchos años, dirige este corto basado en el libro infantil «Sis Boom Baa»: un cordero tranquilo que pone límites a dos niños consentidos. Se produjo íntegramente en Blender con Riff Studios de Tailandia y ya calificó para los Oscar con una corrida en cines; buen ejemplo para clase de producción profesional con software libre.",
-     "sources": [
-      {
-       "name": "Cartoon Brew",
-       "url": "https://www.cartoonbrew.com/awards/epic-yarn-director-andrew-gordon-270463.html"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-11",
-     "tag": "Series",
-     "title": "Secret Level temporada 2 revela sus juegos, y esta vez incluye Halo",
-     "summary": "Amazon dio a conocer los videojuegos que inspirarán los episodios de la segunda temporada de la antología animada Secret Level. Entre ellos aparece Halo, una de las ausencias más comentadas de la primera temporada.",
-     "sources": [
-      {
-       "name": "PC Gamer",
-       "url": "https://www.pcgamer.com/movies-tv/the-games-featured-in-secret-level-season-2-have-been-announced-and-i-guess-this-time-microsoft-said-yes-when-they-asked-for-halo/"
-      }
-     ]
-    },
-    {
-     "topic": "ux",
-     "date": "2026-12-11",
-     "tag": "Agentes",
-     "lead": true,
-     "title": "Flora presenta Ivy, un agente creativo que coordina Photoshop y Figma",
-     "summary": "Ivy vive dentro del pizarrón digital de Flora y funciona como capa de coordinación: conecta con herramientas como Photoshop y Figma para mover el trabajo entre ellas. Apunta a equipos de diseño que hoy saltan entre varias apps para un mismo proyecto.",
-     "sources": [
-      {
-       "name": "Wired",
-       "url": "https://www.wired.com/story/flora-ai-ivy-agent/"
-      },
-      {
-       "name": "The Neuron (resumen del 11 dic)",
-       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-11-2026/"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-11",
-     "tag": "Agentes",
-     "lead": true,
-     "title": "Anthropic lanza Claude Duet en más de 150 países, sin lista de espera",
-     "summary": "Claude Duet es un agente proactivo que funciona con Claude Opus 5.5, trae navegador en la nube y más de 15 mil integraciones con otras apps. Por ahora no está disponible en el Espacio Económico Europeo, Reino Unido ni Suiza.",
-     "sources": [
-      {
-       "name": "The Decoder",
-       "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-09",
-     "tag": "Imagen",
-     "title": "Midjourney V9: vista previa en vivo, modo de razonamiento y escalado a 4K",
-     "summary": "La nueva versión, ya predeterminada, muestra la imagen mientras escribes el prompt, acepta instrucciones hasta cuatro veces más largas que V8.2 y suma un modo Thinking. También incluye un escalador a 4,096 píxeles; V8.2 sigue disponible.",
-     "sources": [
-      {
-       "name": "The Defiant",
-       "url": "https://thedefiant.io/frontier/ai/midjourney-v9-adds-live-image-previews-and-4k-upscaling"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-11",
-     "tag": "Audio",
-     "title": "Google lanza Gemini Transcribe 1 y Transcribe Live 1",
-     "summary": "Son dos modelos de transcripción: uno en tiempo real y otro para grabaciones de hasta ocho horas, ambos con vocabulario personalizado de hasta mil términos. Google dice que son hasta 36% más baratos que sus antecesores; útiles para transcribir clases y entrevistas.",
-     "sources": [
-      {
-       "name": "The Verge",
-       "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
-      },
-      {
-       "name": "The Decoder",
-       "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-11",
-     "tag": "Derechos",
-     "title": "Corte de apelación británica: los pesos de un modelo de IA no son una copia ilegal",
-     "summary": "En el caso Getty Images contra Stability AI, el tribunal resolvió por unanimidad que los pesos del modelo no contienen copias del material de entrenamiento. Es un precedente favorable para las empresas de IA en el Reino Unido, aunque no las blinda en general.",
-     "sources": [
-      {
-       "name": "The Decoder",
-       "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/"
-      }
-     ]
-    }
-   ]
   }
  ],
  "sports": {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "intro": "Tabla general y resultados de cada liga. Los resultados se acumulan cada noche y las ligas siguen de una temporada a la siguiente (la Liga MX pasa del Apertura al Clausura). Las jornadas anteriores al 3 de noviembre no están cargadas.",
   "leagues": [
    {
@@ -3187,7 +3166,7 @@
     "sport": "soccer",
     "name": "Premier League",
     "season": "2026/27",
-    "phase": "Jornada 16 de 38 (completa)",
+    "phase": "Jornada 17 de 38 (en curso)",
     "zones": [
      {
       "from": 1,
@@ -3215,74 +3194,74 @@
      {
       "pos": 2,
       "team": "Manchester City",
-      "pj": 16,
-      "g": 9,
+      "pj": 17,
+      "g": 10,
       "e": 4,
       "p": 3,
-      "pts": 31
+      "pts": 34
      },
      {
       "pos": 3,
       "team": "Brighton",
-      "pj": 16,
-      "g": 9,
+      "pj": 17,
+      "g": 10,
       "e": 3,
       "p": 4,
-      "pts": 30
+      "pts": 33
      },
      {
       "pos": 4,
       "team": "Liverpool",
-      "pj": 16,
+      "pj": 17,
       "g": 8,
-      "e": 5,
+      "e": 6,
       "p": 3,
-      "pts": 29
+      "pts": 30
      },
      {
       "pos": 5,
-      "team": "Leeds United",
-      "pj": 16,
+      "team": "Aston Villa",
+      "pj": 17,
       "g": 7,
-      "e": 6,
+      "e": 7,
       "p": 3,
-      "pts": 27
+      "pts": 28
      },
      {
       "pos": 6,
-      "team": "Brentford",
-      "pj": 16,
-      "g": 6,
-      "e": 7,
-      "p": 3,
-      "pts": 25
+      "team": "Leeds United",
+      "pj": 17,
+      "g": 7,
+      "e": 6,
+      "p": 4,
+      "pts": 27
      },
      {
       "pos": 7,
-      "team": "Aston Villa",
-      "pj": 16,
+      "team": "Brentford",
+      "pj": 17,
       "g": 6,
-      "e": 7,
+      "e": 8,
       "p": 3,
-      "pts": 25
+      "pts": 26
      },
      {
       "pos": 8,
       "team": "Newcastle United",
-      "pj": 16,
+      "pj": 17,
       "g": 7,
       "e": 4,
-      "p": 5,
+      "p": 6,
       "pts": 25
      },
      {
       "pos": 9,
       "team": "Hull City",
-      "pj": 16,
+      "pj": 17,
       "g": 6,
-      "e": 6,
+      "e": 7,
       "p": 4,
-      "pts": 24
+      "pts": 25
      },
      {
       "pos": 10,
@@ -3295,29 +3274,29 @@
      },
      {
       "pos": 11,
-      "team": "Bournemouth",
-      "pj": 16,
+      "team": "Tottenham Hotspur",
+      "pj": 17,
       "g": 6,
       "e": 5,
-      "p": 5,
+      "p": 6,
       "pts": 23
      },
      {
       "pos": 12,
-      "team": "Tottenham Hotspur",
-      "pj": 16,
-      "g": 5,
+      "team": "Bournemouth",
+      "pj": 17,
+      "g": 6,
       "e": 5,
       "p": 6,
-      "pts": 20
+      "pts": 23
      },
      {
       "pos": 13,
       "team": "Everton",
-      "pj": 16,
+      "pj": 17,
       "g": 4,
       "e": 6,
-      "p": 6,
+      "p": 7,
       "pts": 18
      },
      {
@@ -3331,6 +3310,15 @@
      },
      {
       "pos": 15,
+      "team": "Sunderland",
+      "pj": 17,
+      "g": 4,
+      "e": 5,
+      "p": 8,
+      "pts": 17
+     },
+     {
+      "pos": 16,
       "team": "Coventry City",
       "pj": 16,
       "g": 5,
@@ -3339,31 +3327,22 @@
       "pts": 16
      },
      {
-      "pos": 16,
-      "team": "Sunderland",
-      "pj": 16,
-      "g": 3,
-      "e": 5,
-      "p": 8,
-      "pts": 14
-     },
-     {
       "pos": 17,
       "team": "Fulham",
-      "pj": 16,
+      "pj": 17,
       "g": 2,
       "e": 7,
-      "p": 7,
+      "p": 8,
       "pts": 13
      },
      {
       "pos": 18,
       "team": "Ipswich Town",
-      "pj": 16,
+      "pj": 17,
       "g": 3,
-      "e": 3,
+      "e": 4,
       "p": 10,
-      "pts": 12
+      "pts": 13
      },
      {
       "pos": 19,
@@ -3385,6 +3364,68 @@
      }
     ],
     "rounds": [
+     {
+      "label": "Jornada 17",
+      "dates": "26–27 dic",
+      "games": [
+       {
+        "date": "2026-12-26",
+        "home": "Aston Villa",
+        "hs": 2,
+        "away": "Leeds United",
+        "as": 0,
+        "note": "Nicolas Jackson y autogol de Ilia Gruev; Villa suma 13 partidos sin perder en liga"
+       },
+       {
+        "date": "2026-12-26",
+        "home": "Everton",
+        "hs": 0,
+        "away": "Sunderland",
+        "as": 2,
+        "note": "Nilson Angulo antes del descanso y Noah Sadiki"
+       },
+       {
+        "date": "2026-12-26",
+        "home": "Fulham",
+        "hs": 0,
+        "away": "Brighton",
+        "as": 4,
+        "note": "Doblete de Hinshelwood (6' y al inicio del 2T), Kostoulas y Ayari"
+       },
+       {
+        "date": "2026-12-26",
+        "home": "Ipswich Town",
+        "hs": 0,
+        "away": "Brentford",
+        "as": 0,
+        "note": "Debut de Sone Aluko como técnico interino de Ipswich"
+       },
+       {
+        "date": "2026-12-26",
+        "home": "Tottenham Hotspur",
+        "hs": 1,
+        "away": "Bournemouth",
+        "as": 0,
+        "note": "Maddison 12'"
+       },
+       {
+        "date": "2026-12-26",
+        "home": "Hull City",
+        "hs": 1,
+        "away": "Liverpool",
+        "as": 1,
+        "note": "Mac Allister (45+, cabeza); Egan 61', con Gomez fuera del campo por orden del árbitro"
+       },
+       {
+        "date": "2026-12-26",
+        "home": "Newcastle United",
+        "hs": 1,
+        "away": "Manchester City",
+        "as": 2,
+        "note": "Haaland 17' y Doku 44'; Murphy 41'"
+       }
+      ]
+     },
      {
       "label": "Jornada 16",
       "dates": "19–21 dic",
@@ -3964,18 +4005,61 @@
      }
     ],
     "next": {
-     "label": "Jornada 17 (Boxing Day)",
-     "dates": "26–28 dic",
+     "label": "Jornada 17 (cierre) y Jornada 18",
+     "dates": "27–30 dic",
      "games": [
       {
-       "date": "2026-12-26",
-       "time": "11:30",
-       "home": "Hull City",
-       "away": "Liverpool"
+       "date": "2026-12-27",
+       "time": "08:00",
+       "home": "Coventry City",
+       "away": "Chelsea"
+      },
+      {
+       "date": "2026-12-27",
+       "time": "10:30",
+       "home": "Manchester United",
+       "away": "Nottingham Forest"
+      },
+      {
+       "date": "2026-12-27",
+       "time": "13:00",
+       "home": "Crystal Palace",
+       "away": "Arsenal"
+      },
+      {
+       "date": "2026-12-30",
+       "time": "14:15",
+       "home": "Aston Villa",
+       "away": "Liverpool",
+       "note": "Horario por confirmar"
       }
      ]
     },
     "sources": [
+     {
+      "name": "Liverpool FC (Hull 1–1 Liverpool)",
+      "url": "https://www.liverpoolfc.com/news/match-report-liverpool-held-to-draw-at-hull-city-on-boxing-day"
+     },
+     {
+      "name": "Sports Illustrated (la jugada de Gomez)",
+      "url": "https://www.si.com/soccer/liverpool-player-ratings-vs-hull-controversial-spoils-reds-boxing-day-12-26-26"
+     },
+     {
+      "name": "Sky Sports (Newcastle 1–2 City)",
+      "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612"
+     },
+     {
+      "name": "Jamaica Observer / AFP (resultados del sábado)",
+      "url": "https://www.jamaicaobserver.com/2026/12/26/brighton-hit-fulham-four-form-aston-villa-beat-leeds/"
+     },
+     {
+      "name": "Naija News (Boxing Day)",
+      "url": "https://www.naijanews.com/2026/12/26/premier-league-boxing-day-results-villa-brighton-spurs-win-aluko-makes-history/"
+     },
+     {
+      "name": "Sports Illustrated (calendario navideño)",
+      "url": "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule/app/"
+     },
      {
       "name": "Aston Villa (crónica Chelsea 0–2 Villa)",
       "url": "https://www.avfc.co.uk/news/2026/december/21/report-chelsea-0-2-aston-villa/"
@@ -4007,38 +4091,6 @@
      {
       "name": "NerdSports (Hull 2–0 Tottenham)",
       "url": "https://nerdsports.com/2026/12/14/hull-city-tottenham-premier-league-report/"
-     },
-     {
-      "name": "ESPN (Liverpool 2–1 Tottenham)",
-      "url": "https://www.espn.com/soccer/report/_/gameId/401879200"
-     },
-     {
-      "name": "Sky Sports (Liverpool 2–1 Tottenham)",
-      "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600"
-     },
-     {
-      "name": "BusinessDay (resultados del sábado, J16)",
-      "url": "https://www.businessday.co.za/sport/soccer/2026-12-19-haaland-helps-man-city-down-hull-newcastle-thrash-10-man-brentford/"
-     },
-     {
-      "name": "Naija News (resultados J16)",
-      "url": "https://www.naijanews.com/2026/12/19/premier-league-results-man-city-leeds-newcastle-win-coventry-rescue-point/"
-     },
-     {
-      "name": "Twenty Clubs (calendario J16)",
-      "url": "https://twentyclubs.com/matchweek/16"
-     },
-     {
-      "name": "ESPN (Arsenal 3–2 Man United)",
-      "url": "https://www.espn.com/soccer/report/_/gameId/401879204"
-     },
-     {
-      "name": "Zamin (resultados del domingo, J16)",
-      "url": "https://zamin.uz/en/sport/230342-aplda-brayton-yirik-galabaga-erishdi-everton-esa-ochko-yoqotdi.html"
-     },
-     {
-      "name": "SNA (calendario y resultados)",
-      "url": "https://sportnewsafrica.com/en/fixtures/premier-league/"
      }
     ],
     "note": "La Jornada 16 cerró el lunes con un 0–2 del Aston Villa en Stamford Bridge: Alysson marcó dos veces y Villa sube al 7.º lugar con 12 partidos sin perder en liga, aun jugando con diez desde el 55'. El Arsenal lidera con 37, seis más que el City y ocho más que Liverpool (4.º). Tabla calculada a partir de los resultados."
@@ -6667,19 +6719,19 @@
       "div": "NFC West",
       "team": "Los Angeles Rams",
       "w": 8,
-      "l": 6,
+      "l": 7,
       "t": 0,
-      "pct": 0.571,
+      "pct": 0.533,
       "seed": 8
      },
      {
       "conf": "NFC",
       "div": "NFC West",
       "team": "Seattle Seahawks",
-      "w": 9,
+      "w": 10,
       "l": 5,
       "t": 0,
-      "pct": 0.643,
+      "pct": 0.667,
       "seed": 7
      },
      {
@@ -6736,10 +6788,10 @@
       "conf": "AFC",
       "div": "AFC North",
       "team": "Cincinnati Bengals",
-      "w": 9,
+      "w": 10,
       "l": 5,
       "t": 0,
-      "pct": 0.643,
+      "pct": 0.667,
       "seed": 4
      },
      {
@@ -6797,9 +6849,9 @@
       "div": "AFC South",
       "team": "Indianapolis Colts",
       "w": 4,
-      "l": 10,
+      "l": 11,
       "t": 0,
-      "pct": 0.286,
+      "pct": 0.267,
       "seed": 13
      },
      {
@@ -6881,6 +6933,22 @@
         "away": "Buffalo Bills",
         "as": 24,
         "note": "Navidad: Allen lanzó 3 TD, el de la victoria de 46 yardas a DJ Moore a 1:10 del final"
+       },
+       {
+        "date": "2026-12-25",
+        "home": "Seattle Seahawks",
+        "hs": 20,
+        "away": "Los Angeles Rams",
+        "as": 13,
+        "note": "Smith-Njigba 9 recepciones y 121 yardas; TD de Blake Corum por los Rams"
+       },
+       {
+        "date": "2026-12-26",
+        "home": "Indianapolis Colts",
+        "hs": 23,
+        "away": "Cincinnati Bengals",
+        "as": 41,
+        "note": "4 pases de TD de Burrow; Samaje Perine 137 yardas por tierra; cinco robos de la defensa"
        }
       ]
      },
@@ -7670,14 +7738,38 @@
     ],
     "next": {
      "label": "Semana 16",
-     "dates": "24–28 dic",
+     "dates": "26–28 dic",
      "games": [
       {
-       "date": "2026-12-25",
-       "time": "19:15",
-       "home": "Seattle Seahawks",
-       "away": "Los Angeles Rams",
-       "note": "FOX · se jugaba al cierre de esta edición"
+       "date": "2026-12-26",
+       "time": "19:00",
+       "home": "Minnesota Vikings",
+       "away": "Washington Commanders",
+       "note": "NFL Network · se jugaba al cierre de esta edición"
+      },
+      {
+       "date": "2026-12-27",
+       "time": "12:00",
+       "home": "Pittsburgh Steelers",
+       "away": "Carolina Panthers"
+      },
+      {
+       "date": "2026-12-27",
+       "time": "12:00",
+       "home": "Baltimore Ravens",
+       "away": "Cleveland Browns"
+      },
+      {
+       "date": "2026-12-27",
+       "time": "12:00",
+       "home": "New York Jets",
+       "away": "New England Patriots"
+      },
+      {
+       "date": "2026-12-27",
+       "time": "15:25",
+       "home": "Kansas City Chiefs",
+       "away": "San Francisco 49ers"
       },
       {
        "date": "2026-12-27",
@@ -7685,11 +7777,30 @@
        "home": "Dallas Cowboys",
        "away": "Jacksonville Jaguars",
        "note": "SNF, NBC"
+      },
+      {
+       "date": "2026-12-28",
+       "time": "19:15",
+       "home": "Detroit Lions",
+       "away": "New York Giants",
+       "note": "MNF, ABC"
       }
      ]
     },
-    "note": "Navidad en la NFL: los Bears le ganaron 21–19 a los Packers con dos touchdowns de D'Andre Swift y aseguraron su lugar en playoffs; Green Bay se complica con 8–7. Los Bills remontaron 24–20 en Denver y quedan 13–2, con ventaja para el primer lugar de la AFC, y en Nochebuena los Texans vencieron 17–13 a Philadelphia. El Rams–Seahawks se jugaba al cierre. Siembras aproximadas por porcentaje.",
+    "note": "Seattle le ganó 20–13 a los Rams en la noche de Navidad y queda 10–5; Los Ángeles cae a 8–7 y se complica el séptimo lugar de la NFC. El sábado, Cincinnati aplastó 41–23 a Indianapolis con cuatro pases de touchdown de Joe Burrow (36 en el año, líder de la liga) y cinco robos, para llegar a 10–5. El Commanders–Vikings se jugaba al cierre. Siembras aproximadas por porcentaje.",
     "sources": [
+     {
+      "name": "CBS Sports (marcadores Semana 16)",
+      "url": "https://www.cbssports.com/nfl/scoreboard/2026/regular/16/"
+     },
+     {
+      "name": "Bengals.com (Bengals 41–23 Colts)",
+      "url": "https://www.bengals.com/news/bengals-colts-recap-postgame-notes-quotes-stats-week-16-2026"
+     },
+     {
+      "name": "ESPN (recap Bengals–Colts)",
+      "url": "https://www.espn.com/nfl/recap?gameId=401873145"
+     },
      {
       "name": "ESPN (Texans 17–13 Eagles)",
       "url": "https://www.espn.com/nfl/story/_/id/50874851/2026-nfl-philadelphia-eagles-houston-texans-christmas-eve"
@@ -7734,7 +7845,7 @@
      "ligamx"
     ],
     "color": "oklch(72% 0.13 252)",
-    "note": "Rayados hizo oficial en Nochebuena al central paraguayo Mateo Gamarra, de 26 años, que llega de Olimpia tras ganar Apertura y Clausura en Paraguay y también puede jugar por izquierda. Se suma a Alejandro «Pue» Gómez y Julián Araujo; tras las pruebas médicas, la pretemporada sigue en la Riviera Maya. Debuta el domingo 10 de enero a las 20:00 h en Pachuca."
+    "note": "Rayados viajó el sábado 26 a la Riviera Maya para la pretemporada con Almeyda, con los refuerzos Mateo Gamarra, Alejandro «Pue» Gómez y Julián Araujo, además de juveniles de fuerzas básicas. Stefan Medina no viajó porque su salida está cerca, y tampoco Sebastián Vegas ni Johan Rojas. El regreso está previsto para el 5 de enero; debuta el domingo 10 a las 20:00 h en Pachuca."
    },
    {
     "team": "Liverpool",
@@ -7745,7 +7856,7 @@
      "champions"
     ],
     "color": "oklch(65% 0.19 25)",
-    "note": "Es cuarto con 29 puntos, ocho menos que el Arsenal. Para el Boxing Day en Hull (sábado 26, 11:30 h) no estará Ronald Araujo, suspendido por acumular cinco amarillas, y sigue la duda de Van Dijk por su lesión de rodilla."
+    "note": "Empató 1–1 en Hull en el Boxing Day: Mac Allister abrió de cabeza en el añadido del primer tiempo, pero John Egan igualó al 61' justo cuando el árbitro había mandado a Joe Gomez fuera del campo tras una entrada, y Liverpool jugó ese minuto con diez. Sin Van Dijk, Gakpo ni Barcola, sigue cuarto con 30 puntos; visita al Aston Villa el miércoles 30 (14:15 h, por confirmar)."
    },
    {
     "team": "Dallas Cowboys",
@@ -7755,7 +7866,7 @@
      "nfl"
     ],
     "color": "oklch(80% 0.05 245)",
-    "note": "Eliminado con 5–9. Jerry Jones dijo en la radio que no esperaban «hacer un cambio» tras el segundo año, pero reconoció que había «poca cuerda» y que el futuro de Schottenheimer se hablará en privado al final de la temporada. Cierra en casa contra Jacksonville el domingo 27 a las 19:20 h (NBC)."
+    "note": "Eliminado con 5–9, cierra la Semana 16 en casa ante Jacksonville (10–4) este domingo a las 19:20 h (NBC). El receptor novato Camden Brown se fue a la reserva de lesionados por una fractura de clavícula, mientras que el esquinero Cobie Durant superó el protocolo de conmoción y jugará; el corredor Tyler Goodson vuelve al roster de 53."
    }
   ]
  }

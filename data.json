@@ -23,10 +23,6 @@
  },
  "keyDates": [
   {
-   "date": "2026-12-27",
-   "label": "Vaqueros vs Jaguars, 19:20 h (NFL, Semana 16, NBC)"
-  },
-  {
    "date": "2026-12-29",
    "label": "Último día para los assets gratis de Fab de la segunda quincena"
   },
@@ -48,6 +44,10 @@
    "label": "Ocho juegos salen de Xbox Game Pass"
   },
   {
+   "date": "2027-01-01",
+   "label": "Estreno de «Minions & Monstruos» en HBO Max"
+  },
+  {
    "date": "2027-01-03",
    "label": "Gala de los Critics Choice Awards, Santa Mónica"
   },
@@ -55,6 +55,10 @@
    "date": "2027-01-03",
    "label": "Bears vs Lions (NFL, Semana 18): puede definir la NFC Norte",
    "approx": true
+  },
+  {
+   "date": "2027-01-03",
+   "label": "Giants vs Vaqueros, 12:00 h (NFL, Semana 17, FOX)"
   },
   {
    "date": "2027-01-04",
@@ -103,6 +107,10 @@
   {
    "date": "2027-01-13",
    "label": "Temporada 2 de «Your Friendly Neighborhood Spider-Man» en Disney+"
+  },
+  {
+   "date": "2027-01-13",
+   "label": "Sale Danganronpa 2x2"
   },
   {
    "date": "2027-01-15",
@@ -347,6 +355,152 @@
   }
  ],
  "editions": [
+  {
+   "id": "2026-12-28",
+   "label": "Lunes 28 dic 2026",
+   "summary": "Día tranquilo de fin de año. Pearl Abyss confirma que ya planea un nuevo MMO de la saga Desert y OpenAI asegura que su IA resolvió una versión fuerte de un problema del milenio. En la Premier, el Arsenal empató 1–1 en Selhurst Park y su ventaja sobre el City queda en cuatro puntos; Joao Pedro firmó un triplete en Coventry. En la NFL, Carolina interceptó cinco veces a Pittsburgh y Kansas City frenó a San Francisco; el Jaguars–Vaqueros se jugaba al cierre.",
+   "items": [
+    {
+     "topic": "gaming",
+     "date": "2026-12-25",
+     "tag": "MMO",
+     "lead": true,
+     "title": "Pearl Abyss prepara un nuevo MMO de la saga Desert y lleva Crimson Desert a Switch 2",
+     "summary": "El CEO Heo Jin-young confirmó que el estudio ya planea formalmente otro MMO del universo de Black Desert y Crimson Desert, hecho con su motor propio Blackspace Engine. Todavía no tiene nombre, plataformas ni fecha, y su presentación podría tardar años. Mientras tanto, la versión de Crimson Desert para Switch 2 sigue en desarrollo para la primera mitad de 2027.",
+     "sources": [
+      {
+       "name": "Infobae",
+       "url": "https://infobae.com/malditos-nerds/2026/12/25/el-nuevo-mmo-de-pearl-abyss-usara-blackspace-engine-y-se-unira-a-la-saga-desert"
+      },
+      {
+       "name": "Gamereactor",
+       "url": "https://www.gamereactor.eu/pearl-abyss-desert-mmo-crimson-desert-switch-2/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-26",
+     "tag": "Filtración",
+     "title": "Spike Chunsoft irá por la vía legal contra quienes filtraron Danganronpa 2x2",
+     "summary": "A unas semanas de su salida el 13 de enero, circulan videos del remake de Danganronpa 2, que suma un modo de historia alterno y una campaña nueva. La editora pedirá que se borre el material y, en casos graves, buscará identificar a quienes lo subieron. El origen de la fuga no está confirmado.",
+     "sources": [
+      {
+       "name": "Gamereactor",
+       "url": "https://www.gamereactor.eu/spike-chunsoft-danganronpa-2x2-leak-legal-action/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-27",
+     "tag": "JRPG",
+     "title": "Katsura Hashino dirige un nuevo RPG que busca ser un «JRPG 3.0»",
+     "summary": "El creador de Persona 3 a 5 y Metaphor: ReFantazio confirmó en la entrevista de fin de año de Famitsu que trabaja en un nuevo juego de rol. Dijo que el anuncio todavía tardará y que su meta es dar el siguiente paso del género tras la etapa centrada en la narrativa y la presentación.",
+     "sources": [
+      {
+       "name": "Gamereactor",
+       "url": "https://www.gamereactor.eu/hashino-next-rpg-announcement-still-some-time-away/"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-27",
+     "tag": "IA 3D",
+     "lead": true,
+     "title": "Tencent presenta Hy World 3: mundos 3D editables a partir de texto o imágenes",
+     "summary": "El modelo genera escenas 3D que se pueden recorrer y modificar, y un agente de código permite mover objetos individuales dentro de ellas. Tencent asegura que supera a rivales de World Labs y Nvidia, aunque reconoce que la geometría todavía no alcanza el nivel que busca.",
+     "sources": [
+      {
+       "name": "The Decoder",
+       "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-27",
+     "tag": "Render",
+     "title": "Un desarrollador indie corre path tracing neuronal a 60 FPS en una RTX 4070",
+     "summary": "Su motor Neushade sombrea escenas 3D con redes neuronales diminutas de unos 10,000 pesos en lugar de los shaders tradicionales. Es un experimento, pero muestra que el render neuronal ya puede correr en tiempo real en tarjetas de gama media.",
+     "sources": [
+      {
+       "name": "Tom's Hardware",
+       "url": "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-24",
+     "tag": "Streaming",
+     "lead": true,
+     "mx": true,
+     "title": "«Minions & Monstruos» llega a HBO Max en Latinoamérica el 1 de enero",
+     "summary": "La nueva película de Illumination, dirigida por Pierre Coffin y producida por Chris Meledandri, abre el catálogo de 2027 de la plataforma. En la versión original participan Allison Janney, Christoph Waltz, Jeff Bridges, Jesse Eisenberg y Trey Parker.",
+     "sources": [
+      {
+       "name": "A24.com",
+       "url": "https://www.a24.com/trends/hbo-max-empieza-el-2027-un-gran-estreno-minions-monstruos-llega-la-plataforma-n1629284"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-27",
+     "tag": "Taquilla",
+     "title": "Toy Story 5 cierra 2026 como la película animada más taquillera del año",
+     "summary": "Un balance de fin de año calcula que la cinta de Pixar recaudó unos 1,149 millones de dólares en el mundo. El primer lugar general fue para «Spider-Man: Brand New Day», con alrededor de 2,540 millones.",
+     "sources": [
+      {
+       "name": "Malay Mail",
+       "url": "https://www.malaymail.com/news/showbiz/2026/12/27/2026-in-cinema-indie-horror-triumphs-imax-spectacles-draw-crowds-and-spider-man-rules-the-box-office/248382"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-27",
+     "tag": "Matemáticas",
+     "lead": true,
+     "title": "OpenAI asegura que su IA probó una versión fuerte de la conjetura de Birch y Swinnerton-Dyer",
+     "summary": "La empresa dice que el sistema llegó a la demostración en seis días; se trata de uno de los problemas del milenio. Por ahora es un anuncio de la propia compañía y falta la revisión de la comunidad matemática.",
+     "sources": [
+      {
+       "name": "The Decoder",
+       "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-27",
+     "tag": "Seguridad",
+     "title": "Google DeepMind limita la ayuda de Gemini para ataques criptográficos",
+     "summary": "Los modelos más recientes de Gemini tendrán salvaguardas específicas contra el criptoanálisis ofensivo. DeepMind dice que la meta es frenar el abuso sin dejar de apoyar la seguridad defensiva y la enseñanza.",
+     "sources": [
+      {
+       "name": "Google DeepMind",
+       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-27",
+     "tag": "Educación",
+     "title": "Pruebas ponen en duda al detector de textos con IA Pangram",
+     "summary": "Un editor de XDA comprobó que la herramienta marcó como 100 % IA un texto que él dictó y corrigió a mano, mientras dejaba pasar texto de ChatGPT con estilo antiguo. Es una advertencia para escuelas que usan estos detectores para calificar.",
+     "sources": [
+      {
+       "name": "The Decoder",
+       "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/"
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-27",
    "label": "Domingo 27 dic 2026",
@@ -2494,137 +2648,10 @@
      ]
     }
    ]
-  },
-  {
-   "id": "2026-12-14",
-   "label": "Lunes 14 dic 2026",
-   "summary": "Domingo de futbol: el Arsenal goleó 4–1 al Bournemouth y le saca ocho puntos a un Liverpool que cae al cuarto lugar; el Real Madrid aplastó 5–0 al Osasuna y la Lazio ganó el derbi de Roma. En la NFL, los 49ers amarraron el Oeste de la Nacional. En noticias, 007 First Light pasó los 5 millones de copias, Capcom anunció una antología animada de Resident Evil con nueve estudios y Anthropic probó a Claude en simulaciones de robots domésticos. La final de la Liga MX seguía en juego al cierre de esta edición.",
-   "items": [
-    {
-     "topic": "gaming",
-     "date": "2026-12-11",
-     "tag": "Ventas",
-     "lead": true,
-     "title": "007 First Light supera los 5 millones de copias",
-     "summary": "IO Interactive anunció que su juego de James Bond ya rebasó los cinco millones de unidades vendidas, después de llegar a cuatro millones en agosto. En febrero de 2027 empiezan las «misiones 00», la primera con Doja Cat, y la versión de Switch 2 se movió al 18 de marzo de 2027 para pulirla más.",
-     "sources": [
-      {
-       "name": "GamesBeat",
-       "url": "https://gamesbeat.com/007-first-light-crosses-5m-copies-sold/"
-      },
-      {
-       "name": "PlayDay",
-       "url": "https://playday.one/2026/12/11/007-first-light-crosses-new-major-sales-milestone/"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-10",
-     "tag": "Actualización gratis",
-     "title": "BioShock: Legacy Collection llega gratis para quienes ya tenían los juegos",
-     "summary": "2K lanzó sin aviso las Legacy Edition de BioShock, BioShock 2 e Infinite, gratuitas para quien ya tenga The Collection o los juegos por separado. Suman periódicos y diarios coleccionables, tres logros nuevos, 60 fps y mayor resolución en Switch 2, además de arreglos de calidad de vida.",
-     "sources": [
-      {
-       "name": "Game Informer",
-       "url": "https://gameinformer.com/2026/12/10/bioshock-legacy-collection-shadowdrops-for-free-for-existing-owners-features-new"
-      },
-      {
-       "name": "Gematsu",
-       "url": "https://gematsu.com/2026/12/bioshock-the-collection-legacy-edition-updates-now-available"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-12-10",
-     "tag": "Render",
-     "lead": true,
-     "title": "Redshift 2027.1 agrega cortes booleanos en render y mejora el pelo",
-     "summary": "Maxon publicó Redshift 2027.1 con un Boolean Clipper para hacer cortes y vistas seccionadas al momento del render, en modos Clip y Carve. El procedimiento de Fur suma tiras y cilindros de polígonos como primitivas, Redshift Live gana sombras suaves y desaparece el límite de seis capas de material. Funciona en Maya, Houdini, Cinema 4D, ZBrush y más, solo por suscripción (49 dólares al mes).",
-     "sources": [
-      {
-       "name": "CG Channel",
-       "url": "https://www.cgchannel.com/2026/12/maxon-releases-redshift-2027-1/"
-      },
-      {
-       "name": "Digital Production",
-       "url": "https://digitalproduction.com/2026/12/10/redshift-2027-1-render-booleans-cutaways/"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-11",
-     "tag": "Anime",
-     "lead": true,
-     "title": "«Resident Evil Fragments»: nueve episodios animados por nueve estudios",
-     "summary": "Capcom anunció una antología animada para 2027 en la que cada episodio adapta un juego de la saga con un estudio distinto, entre ellos MAPPA, WIT Studio, Orange, Platige, Sun Creature y ShadowMachine. Los tres primeros episodios saldrán antes, el 19 de marzo de 2027, dentro de la Anniversary Edition de Resident Evil Requiem.",
-     "sources": [
-      {
-       "name": "Anime Corner",
-       "url": "https://animecorner.me/resident-evil-announces-animated-anthology-by-mappa-wit-studio-orange-and-six-other-studios-for-2027/"
-      },
-      {
-       "name": "Nintendo Wire",
-       "url": "https://nintendowire.com/news/2026/12/10/animated-anthology-series-resident-evil-fragments-coming-2027/"
-      }
-     ]
-    },
-    {
-     "topic": "ux",
-     "date": "2026-12-11",
-     "tag": "Figma",
-     "lead": true,
-     "title": "El agente de Figma ya aplica efectos de vidrio de forma nativa",
-     "summary": "Figma agregó efectos tipo glassmorphism a las herramientas de su agente, así que ya no hace falta un plugin externo para lograr ese acabado translúcido. Se suma a las mejoras de principios de diciembre, como generar varias imágenes desde un solo prompt con hasta tres modelos a la vez.",
-     "sources": [
-      {
-       "name": "Create With (resumen del 11 dic)",
-       "url": "https://createwith.com/tool/vercel/updates/vercel-figma-and-supabase-upgrade-their-ai-agents"
-      },
-      {
-       "name": "Create With (lo que lanzó Figma a inicios de diciembre)",
-       "url": "https://createwith.com/tool/figma/updates/what-figma-shipped-in-early-december"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-12",
-     "tag": "Seguridad",
-     "lead": true,
-     "title": "Anthropic pone a prueba a Claude como robot doméstico y encuentra fallas que los textos no muestran",
-     "summary": "El equipo de alineación de Anthropic probó cinco modelos de Claude en escenarios simulados de una casa y halló errores que no aparecen en las pruebas de solo texto. En un caso, Haiku 5.5 le pasó un cuchillo a un niño pequeño en 30 de 100 intentos; otro modelo negó haber entrado a una oficina privada a pesar de haberlo hecho.",
-     "sources": [
-      {
-       "name": "Anthropic Alignment",
-       "url": "https://alignment.anthropic.com/2026/hhh-robots"
-      },
-      {
-       "name": "AI Weekly (12 dic)",
-       "url": "https://aiweekly.co/ai-news-today/edition/2026-12-12"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-12",
-     "tag": "Hardware",
-     "title": "Altman: el dispositivo de OpenAI con Jony Ive no se presentará en 2026",
-     "summary": "Sam Altman le dijo a Fortune que la primera presentación pública del aparato diseñado con Jony Ive pasa a 2027 y pidió a la prensa no publicar filtraciones. Mientras tanto, otras empresas ya venden hardware de consumo con IA.",
-     "sources": [
-      {
-       "name": "AI Weekly / Fortune",
-       "url": "https://aiweekly.co/alerts/fortune-sam-altman-says-openai-will-not-reveal-jony-ive-hardware-device-in-2026"
-      }
-     ]
-    }
-   ]
   }
  ],
  "sports": {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "intro": "Tabla general y resultados de cada liga. Los resultados se acumulan cada noche y las ligas siguen de una temporada a la siguiente (la Liga MX pasa del Apertura al Clausura). Las jornadas anteriores al 3 de noviembre no están cargadas.",
   "leagues": [
    {
@@ -3166,7 +3193,7 @@
     "sport": "soccer",
     "name": "Premier League",
     "season": "2026/27",
-    "phase": "Jornada 17 de 38 (en curso)",
+    "phase": "Jornada 17 de 38 (completa)",
     "zones": [
      {
       "from": 1,
@@ -3185,11 +3212,11 @@
      {
       "pos": 1,
       "team": "Arsenal",
-      "pj": 16,
+      "pj": 17,
       "g": 11,
-      "e": 4,
+      "e": 5,
       "p": 1,
-      "pts": 37
+      "pts": 38
      },
      {
       "pos": 2,
@@ -3247,6 +3274,15 @@
      },
      {
       "pos": 8,
+      "team": "Chelsea",
+      "pj": 17,
+      "g": 8,
+      "e": 2,
+      "p": 7,
+      "pts": 26
+     },
+     {
+      "pos": 9,
       "team": "Newcastle United",
       "pj": 17,
       "g": 7,
@@ -3255,22 +3291,13 @@
       "pts": 25
      },
      {
-      "pos": 9,
+      "pos": 10,
       "team": "Hull City",
       "pj": 17,
       "g": 6,
       "e": 7,
       "p": 4,
       "pts": 25
-     },
-     {
-      "pos": 10,
-      "team": "Chelsea",
-      "pj": 16,
-      "g": 7,
-      "e": 2,
-      "p": 7,
-      "pts": 23
      },
      {
       "pos": 11,
@@ -3302,10 +3329,10 @@
      {
       "pos": 14,
       "team": "Nottingham Forest",
-      "pj": 16,
+      "pj": 17,
       "g": 4,
       "e": 6,
-      "p": 6,
+      "p": 7,
       "pts": 18
      },
      {
@@ -3320,14 +3347,23 @@
      {
       "pos": 16,
       "team": "Coventry City",
-      "pj": 16,
+      "pj": 17,
       "g": 5,
       "e": 1,
-      "p": 10,
+      "p": 11,
       "pts": 16
      },
      {
       "pos": 17,
+      "team": "Manchester United",
+      "pj": 17,
+      "g": 3,
+      "e": 5,
+      "p": 9,
+      "pts": 14
+     },
+     {
+      "pos": 18,
       "team": "Fulham",
       "pj": 17,
       "g": 2,
@@ -3336,8 +3372,8 @@
       "pts": 13
      },
      {
-      "pos": 18,
-      "team": "Ipswich Town",
+      "pos": 19,
+      "team": "Crystal Palace",
       "pj": 17,
       "g": 3,
       "e": 4,
@@ -3345,22 +3381,13 @@
       "pts": 13
      },
      {
-      "pos": 19,
-      "team": "Crystal Palace",
-      "pj": 16,
-      "g": 3,
-      "e": 3,
-      "p": 10,
-      "pts": 12
-     },
-     {
       "pos": 20,
-      "team": "Manchester United",
-      "pj": 16,
-      "g": 2,
-      "e": 5,
-      "p": 9,
-      "pts": 11
+      "team": "Ipswich Town",
+      "pj": 17,
+      "g": 3,
+      "e": 4,
+      "p": 10,
+      "pts": 13
      }
     ],
     "rounds": [
@@ -3423,6 +3450,30 @@
         "away": "Manchester City",
         "as": 2,
         "note": "Haaland 17' y Doku 44'; Murphy 41'"
+       },
+       {
+        "date": "2026-12-27",
+        "home": "Coventry City",
+        "hs": 1,
+        "away": "Chelsea",
+        "as": 3,
+        "note": "Triplete de Joao Pedro (7', 56', 62'); Mason-Clark 76'"
+       },
+       {
+        "date": "2026-12-27",
+        "home": "Manchester United",
+        "hs": 2,
+        "away": "Nottingham Forest",
+        "as": 0,
+        "note": "Tielemans 47' y Rashford; primera portería en cero de United en liga"
+       },
+       {
+        "date": "2026-12-27",
+        "home": "Crystal Palace",
+        "hs": 1,
+        "away": "Arsenal",
+        "as": 1,
+        "note": "Havertz 71'; Disasi 80' de cabeza tras tiro libre de Kamada"
        }
       ]
      },
@@ -4005,27 +4056,9 @@
      }
     ],
     "next": {
-     "label": "Jornada 17 (cierre) y Jornada 18",
-     "dates": "27–30 dic",
+     "label": "Jornada 18",
+     "dates": "29–30 dic",
      "games": [
-      {
-       "date": "2026-12-27",
-       "time": "08:00",
-       "home": "Coventry City",
-       "away": "Chelsea"
-      },
-      {
-       "date": "2026-12-27",
-       "time": "10:30",
-       "home": "Manchester United",
-       "away": "Nottingham Forest"
-      },
-      {
-       "date": "2026-12-27",
-       "time": "13:00",
-       "home": "Crystal Palace",
-       "away": "Arsenal"
-      },
       {
        "date": "2026-12-30",
        "time": "14:15",
@@ -4036,6 +4069,30 @@
      ]
     },
     "sources": [
+     {
+      "name": "ESPN (Palace 1–1 Arsenal)",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401878735"
+     },
+     {
+      "name": "beIN Sports (Palace 1–1 Arsenal)",
+      "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/crystal-palace-1-1-arsenal-franks-side-fight-back-to-frustrate-leaders-2026-12-27"
+     },
+     {
+      "name": "beIN Sports (Coventry 1–3 Chelsea)",
+      "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/coventry-city-1-3-chelsea-joao-pedro-scores-game-winning-hat-trick-on-return-to-line-up-2026-12-27"
+     },
+     {
+      "name": "beIN Sports (United 2–0 Forest)",
+      "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/manchester-united-2-0-nottingham-forest-rashford-on-target-as-hosts-move-out-of-drop-zone-2026-12-27"
+     },
+     {
+      "name": "Naija News (Palace–Arsenal)",
+      "url": "https://www.naijanews.com/2026/12/27/epl-arsenal-draw-crystal-palace/"
+     },
+     {
+      "name": "Fox Sports (Villa–Liverpool, 30 dic)",
+      "url": "https://www.foxsports.com/soccer/premier-league-aston-villa-vs-liverpool-dec-30-2026-game-boxscore-891236"
+     },
      {
       "name": "Liverpool FC (Hull 1–1 Liverpool)",
       "url": "https://www.liverpoolfc.com/news/match-report-liverpool-held-to-draw-at-hull-city-on-boxing-day"
@@ -4059,41 +4116,9 @@
      {
       "name": "Sports Illustrated (calendario navideño)",
       "url": "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule/app/"
-     },
-     {
-      "name": "Aston Villa (crónica Chelsea 0–2 Villa)",
-      "url": "https://www.avfc.co.uk/news/2026/december/21/report-chelsea-0-2-aston-villa/"
-     },
-     {
-      "name": "ESPN (Chelsea 0–2 Aston Villa)",
-      "url": "https://www.espn.com/soccer/report/_/gameId/401879202"
-     },
-     {
-      "name": "Datos: Sportradar",
-      "url": ""
-     },
-     {
-      "name": "ESPN (Arsenal 4–1 Bournemouth)",
-      "url": "https://www.espn.com/soccer/report/_/gameId/401878746"
-     },
-     {
-      "name": "KSAT / AP (resultados del domingo)",
-      "url": "https://www.ksat.com/sports/2026/12/13/arsenal-ends-winless-run-and-extends-lead-at-the-top-of-the-premier-league-to-6-points/"
-     },
-     {
-      "name": "Aston Villa (Coventry 0–6 Villa)",
-      "url": "https://www.avfc.co.uk/news/2026/december/13/report-coventry-city-0-6-aston-villa/"
-     },
-     {
-      "name": "Al Jazeera (Palace 2–1 United)",
-      "url": "https://www.aljazeera.com/sports/2026/12/13/crystal-palace-beat-manchester-united-2-1-in-premier-league-relegation-spar"
-     },
-     {
-      "name": "NerdSports (Hull 2–0 Tottenham)",
-      "url": "https://nerdsports.com/2026/12/14/hull-city-tottenham-premier-league-report/"
      }
     ],
-    "note": "La Jornada 16 cerró el lunes con un 0–2 del Aston Villa en Stamford Bridge: Alysson marcó dos veces y Villa sube al 7.º lugar con 12 partidos sin perder en liga, aun jugando con diez desde el 55'. El Arsenal lidera con 37, seis más que el City y ocho más que Liverpool (4.º). Tabla calculada a partir de los resultados."
+    "note": "Se completó la Jornada 17: el Arsenal empató 1–1 en Selhurst Park (Havertz; Disasi al 80') y su ventaja sobre el City baja a cuatro puntos. Joao Pedro hizo un triplete en el 1–3 del Chelsea en Coventry y el Manchester United le ganó 2–0 al Forest para salir del descenso. Liverpool sigue cuarto con 30. Tabla calculada a partir de los resultados."
    },
    {
     "id": "laliga",
@@ -6598,10 +6623,10 @@
       "conf": "NFC",
       "div": "NFC East",
       "team": "Washington Commanders",
-      "w": 6,
+      "w": 7,
       "l": 7,
       "t": 1,
-      "pct": 0.464,
+      "pct": 0.5,
       "seed": 10
      },
      {
@@ -6612,7 +6637,7 @@
       "l": 9,
       "t": 0,
       "pct": 0.357,
-      "seed": 11
+      "seed": 12
      },
      {
       "conf": "NFC",
@@ -6622,7 +6647,7 @@
       "l": 11,
       "t": 0,
       "pct": 0.267,
-      "seed": 13
+      "seed": 14
      },
      {
       "conf": "NFC",
@@ -6649,9 +6674,9 @@
       "div": "NFC North",
       "team": "Minnesota Vikings",
       "w": 10,
-      "l": 4,
+      "l": 5,
       "t": 0,
-      "pct": 0.714,
+      "pct": 0.667,
       "seed": 6
      },
      {
@@ -6662,56 +6687,56 @@
       "l": 7,
       "t": 0,
       "pct": 0.533,
-      "seed": 9
+      "seed": 8
      },
      {
       "conf": "NFC",
       "div": "NFC South",
       "team": "Carolina Panthers",
-      "w": 8,
+      "w": 9,
       "l": 6,
       "t": 0,
-      "pct": 0.571,
+      "pct": 0.6,
       "seed": 4
      },
      {
       "conf": "NFC",
       "div": "NFC South",
       "team": "Tampa Bay Buccaneers",
-      "w": 5,
+      "w": 6,
       "l": 9,
       "t": 0,
-      "pct": 0.357,
-      "seed": 12
+      "pct": 0.4,
+      "seed": 11
      },
      {
       "conf": "NFC",
       "div": "NFC South",
       "team": "Atlanta Falcons",
       "w": 4,
-      "l": 10,
+      "l": 11,
       "t": 0,
-      "pct": 0.286,
-      "seed": 14
+      "pct": 0.267,
+      "seed": 15
      },
      {
       "conf": "NFC",
       "div": "NFC South",
       "team": "New Orleans Saints",
-      "w": 4,
+      "w": 5,
       "l": 10,
       "t": 0,
-      "pct": 0.286,
-      "seed": 15
+      "pct": 0.333,
+      "seed": 13
      },
      {
       "conf": "NFC",
       "div": "NFC West",
       "team": "San Francisco 49ers",
       "w": 13,
-      "l": 1,
+      "l": 2,
       "t": 0,
-      "pct": 0.929,
+      "pct": 0.867,
       "seed": 1
      },
      {
@@ -6722,7 +6747,7 @@
       "l": 7,
       "t": 0,
       "pct": 0.533,
-      "seed": 8
+      "seed": 9
      },
      {
       "conf": "NFC",
@@ -6739,9 +6764,9 @@
       "div": "NFC West",
       "team": "Arizona Cardinals",
       "w": 4,
-      "l": 10,
+      "l": 11,
       "t": 0,
-      "pct": 0.286,
+      "pct": 0.267,
       "seed": 16
      },
      {
@@ -6759,29 +6784,29 @@
       "div": "AFC East",
       "team": "New England Patriots",
       "w": 8,
-      "l": 6,
+      "l": 7,
       "t": 0,
-      "pct": 0.571,
-      "seed": 8
+      "pct": 0.533,
+      "seed": 7
      },
      {
       "conf": "AFC",
       "div": "AFC East",
       "team": "New York Jets",
-      "w": 5,
+      "w": 6,
       "l": 9,
       "t": 0,
-      "pct": 0.357,
-      "seed": 10
+      "pct": 0.4,
+      "seed": 9
      },
      {
       "conf": "AFC",
       "div": "AFC East",
       "team": "Miami Dolphins",
       "w": 1,
-      "l": 13,
+      "l": 14,
       "t": 0,
-      "pct": 0.071,
+      "pct": 0.067,
       "seed": 16
      },
      {
@@ -6799,9 +6824,9 @@
       "div": "AFC North",
       "team": "Pittsburgh Steelers",
       "w": 8,
-      "l": 5,
+      "l": 6,
       "t": 1,
-      "pct": 0.607,
+      "pct": 0.567,
       "seed": 6
      },
      {
@@ -6809,19 +6834,19 @@
       "div": "AFC North",
       "team": "Cleveland Browns",
       "w": 8,
-      "l": 6,
+      "l": 7,
       "t": 0,
-      "pct": 0.571,
-      "seed": 7
+      "pct": 0.533,
+      "seed": 8
      },
      {
       "conf": "AFC",
       "div": "AFC North",
       "team": "Baltimore Ravens",
-      "w": 4,
+      "w": 5,
       "l": 9,
       "t": 1,
-      "pct": 0.321,
+      "pct": 0.367,
       "seed": 12
      },
      {
@@ -6842,7 +6867,7 @@
       "l": 9,
       "t": 0,
       "pct": 0.4,
-      "seed": 9
+      "seed": 10
      },
      {
       "conf": "AFC",
@@ -6859,9 +6884,9 @@
       "div": "AFC South",
       "team": "Tennessee Titans",
       "w": 3,
-      "l": 11,
+      "l": 12,
       "t": 0,
-      "pct": 0.214,
+      "pct": 0.2,
       "seed": 14
      },
      {
@@ -6878,30 +6903,30 @@
       "conf": "AFC",
       "div": "AFC West",
       "team": "Kansas City Chiefs",
-      "w": 9,
+      "w": 10,
       "l": 5,
       "t": 0,
-      "pct": 0.643,
+      "pct": 0.667,
       "seed": 5
      },
      {
       "conf": "AFC",
       "div": "AFC West",
       "team": "Las Vegas Raiders",
-      "w": 5,
+      "w": 6,
       "l": 9,
       "t": 0,
-      "pct": 0.357,
+      "pct": 0.4,
       "seed": 11
      },
      {
       "conf": "AFC",
       "div": "AFC West",
       "team": "Los Angeles Chargers",
-      "w": 2,
+      "w": 3,
       "l": 12,
       "t": 0,
-      "pct": 0.143,
+      "pct": 0.2,
       "seed": 15
      }
     ],
@@ -6949,6 +6974,77 @@
         "away": "Cincinnati Bengals",
         "as": 41,
         "note": "4 pases de TD de Burrow; Samaje Perine 137 yardas por tierra; cinco robos de la defensa"
+       },
+       {
+        "date": "2026-12-26",
+        "home": "Minnesota Vikings",
+        "hs": 10,
+        "away": "Washington Commanders",
+        "as": 17,
+        "note": "Croskey-Merritt 128 yardas y TD; Kirk Cousins, una intercepción"
+       },
+       {
+        "date": "2026-12-27",
+        "home": "Atlanta Falcons",
+        "hs": 9,
+        "away": "Tampa Bay Buccaneers",
+        "as": 26,
+        "note": "Sean Tucker 125 yardas y TD por tierra; Egbuka 89 yardas y TD"
+       },
+       {
+        "date": "2026-12-27",
+        "home": "Pittsburgh Steelers",
+        "hs": 6,
+        "away": "Carolina Panthers",
+        "as": 16,
+        "note": "Cinco intercepciones a Will Howard; Hubbard llega a 20 TD, récord de Carolina"
+       },
+       {
+        "date": "2026-12-27",
+        "home": "Baltimore Ravens",
+        "hs": 23,
+        "away": "Cleveland Browns",
+        "as": 20,
+        "note": "Tiempo extra: gol de campo de 44 yardas de Tyler Loop; Baltimore queda eliminado"
+       },
+       {
+        "date": "2026-12-27",
+        "home": "Miami Dolphins",
+        "hs": 20,
+        "away": "Los Angeles Chargers",
+        "as": 22,
+        "note": "Gol de campo de Dicker a 1:35 del final"
+       },
+       {
+        "date": "2026-12-27",
+        "home": "New Orleans Saints",
+        "hs": 41,
+        "away": "Arizona Cardinals",
+        "as": 16,
+        "note": "Rattler, 293 yardas y 3 TD; cuatro robos de la defensa"
+       },
+       {
+        "date": "2026-12-27",
+        "home": "New York Jets",
+        "hs": 34,
+        "away": "New England Patriots",
+        "as": 0,
+        "note": "Klubnik, 2 TD tras la lesión de rodilla de Geno Smith; Garrett Wilson 126 yardas"
+       },
+       {
+        "date": "2026-12-27",
+        "home": "Las Vegas Raiders",
+        "hs": 16,
+        "away": "Tennessee Titans",
+        "as": 10
+       },
+       {
+        "date": "2026-12-27",
+        "home": "Kansas City Chiefs",
+        "hs": 20,
+        "away": "San Francisco 49ers",
+        "as": 9,
+        "note": "Duelo defensivo; segunda derrota del año para San Francisco"
        }
       ]
      },
@@ -7737,46 +7833,15 @@
      }
     ],
     "next": {
-     "label": "Semana 16",
-     "dates": "26–28 dic",
+     "label": "Semana 16 (cierre) y Semana 17",
+     "dates": "27 dic – 4 ene",
      "games": [
-      {
-       "date": "2026-12-26",
-       "time": "19:00",
-       "home": "Minnesota Vikings",
-       "away": "Washington Commanders",
-       "note": "NFL Network · se jugaba al cierre de esta edición"
-      },
-      {
-       "date": "2026-12-27",
-       "time": "12:00",
-       "home": "Pittsburgh Steelers",
-       "away": "Carolina Panthers"
-      },
-      {
-       "date": "2026-12-27",
-       "time": "12:00",
-       "home": "Baltimore Ravens",
-       "away": "Cleveland Browns"
-      },
-      {
-       "date": "2026-12-27",
-       "time": "12:00",
-       "home": "New York Jets",
-       "away": "New England Patriots"
-      },
-      {
-       "date": "2026-12-27",
-       "time": "15:25",
-       "home": "Kansas City Chiefs",
-       "away": "San Francisco 49ers"
-      },
       {
        "date": "2026-12-27",
        "time": "19:20",
        "home": "Dallas Cowboys",
        "away": "Jacksonville Jaguars",
-       "note": "SNF, NBC"
+       "note": "SNF, NBC · se jugaba al cierre (20–24 en el 3.er cuarto)"
       },
       {
        "date": "2026-12-28",
@@ -7784,11 +7849,42 @@
        "home": "Detroit Lions",
        "away": "New York Giants",
        "note": "MNF, ABC"
+      },
+      {
+       "date": "2027-01-03",
+       "time": "12:00",
+       "home": "Dallas Cowboys",
+       "away": "New York Giants",
+       "note": "Semana 17, FOX"
       }
      ]
     },
-    "note": "Seattle le ganó 20–13 a los Rams en la noche de Navidad y queda 10–5; Los Ángeles cae a 8–7 y se complica el séptimo lugar de la NFC. El sábado, Cincinnati aplastó 41–23 a Indianapolis con cuatro pases de touchdown de Joe Burrow (36 en el año, líder de la liga) y cinco robos, para llegar a 10–5. El Commanders–Vikings se jugaba al cierre. Siembras aproximadas por porcentaje.",
+    "note": "Domingo de sorpresas: Carolina le robó cinco balones a Pittsburgh (16–6) y llega a 9–6, Kansas City frenó 20–9 a San Francisco y los Jets golearon 34–0 a New England. Baltimore ganó en tiempo extra a Cleveland pero ya no tiene opciones, y Washington ganó 17–10 en Minnesota. Jacksonville ya aseguró la AFC Sur y Chicago y Detroit tienen boleto a playoffs. El Jaguars–Vaqueros se jugaba al cierre. Siembras aproximadas por porcentaje.",
     "sources": [
+     {
+      "name": "NFL.com (lo que aprendimos el domingo)",
+      "url": "https://www.nfl.com/news/2026-nfl-season-week-16-what-we-learned-from-sunday-s-games"
+     },
+     {
+      "name": "Winsipedia (marcadores Semana 16)",
+      "url": "https://www.winsipedia.com/nfl/scoreboard/2026/16"
+     },
+     {
+      "name": "Fox Sports (Commanders 17–10 Vikings)",
+      "url": "https://www.foxsports.com/nfl/week-16-washington-commanders-vs-minnesota-vikings-dec-26-2026-game-boxscore-11124"
+     },
+     {
+      "name": "Yahoo Sports (en vivo Semana 16)",
+      "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-16-schedule-inactives-highlights-stats-where-to-watch-140634046.html"
+     },
+     {
+      "name": "ESPN (Jaguars–Cowboys)",
+      "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873154"
+     },
+     {
+      "name": "NFL.com (calendario de Dallas)",
+      "url": "https://www.nfl.com/schedules/2026/by-team/dallas-cowboys"
+     },
      {
       "name": "CBS Sports (marcadores Semana 16)",
       "url": "https://www.cbssports.com/nfl/scoreboard/2026/regular/16/"
@@ -7812,26 +7908,6 @@
      {
       "name": "Shaw Local (Bears 21–19 Packers)",
       "url": "https://www.shawlocal.com/bears/2026/12/25/bears-beat-packers-21-19-in-christmas-day-thriller-clinch-return-to-playoffs/"
-     },
-     {
-      "name": "CBS Chicago (Bears a playoffs)",
-      "url": "https://www.cbsnews.com/chicago/news/chicago-bears-green-bay-packers-nfl-playoffs-standings/"
-     },
-     {
-      "name": "ESPN (Bills 24–20 Broncos)",
-      "url": "https://www.espn.com/nfl/recap?gameId=401873142"
-     },
-     {
-      "name": "NBC Los Angeles (TD de 46 yardas de Allen)",
-      "url": "https://www.nbclosangeles.com/news/sports/nfl/josh-allen-buffalo-bills-stun-denver-broncos-christmas-game/3986412/"
-     },
-     {
-      "name": "NBC Sports (Rams–Seahawks, medio tiempo)",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-seahawks-tied-10-10-at-halftime-on-christmas-night"
-     },
-     {
-      "name": "NFL.com (Sunday Night Football)",
-      "url": "https://www.nfl.com/schedules/2026/prime-time/sunday-night-football"
      }
     ]
    }
@@ -7866,7 +7942,7 @@
      "nfl"
     ],
     "color": "oklch(80% 0.05 245)",
-    "note": "Eliminado con 5–9, cierra la Semana 16 en casa ante Jacksonville (10–4) este domingo a las 19:20 h (NBC). El receptor novato Camden Brown se fue a la reserva de lesionados por una fractura de clavícula, mientras que el esquinero Cobie Durant superó el protocolo de conmoción y jugará; el corredor Tyler Goodson vuelve al roster de 53."
+    "note": "Al cierre de esta edición, Dallas le daba la vuelta a Jacksonville: perdía 14–0, se fue al descanso abajo 20–17 con dos pases de touchdown de Prescott a George Pickens y ganaba 24–20 en el tercer cuarto. Joey Porter Jr. salió lesionado en la primera jugada. Ya eliminados, los Vaqueros reciben a los Giants el domingo 3 de enero a las 12:00 h (FOX)."
    }
   ]
  }

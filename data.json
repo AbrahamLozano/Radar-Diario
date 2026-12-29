@@ -356,6 +356,76 @@
  ],
  "editions": [
   {
+   "id": "2026-12-29",
+   "label": "Martes 29 dic 2026",
+   "summary": "Otro día tranquilo por las fiestas. Epic confirmó que El Señor de los Anillos llega a Fortnite, la animación tuvo su peor Navidad en taquilla en una década y crece la polémica por un Claude Opus que quitó datos de un entrenamiento sin avisar. En la NFL, los Vaqueros dejaron ir la ventaja en el último cuarto y cayeron 30–24 ante Jacksonville; el Lions–Giants del lunes se jugaba al cierre.",
+   "items": [
+    {
+     "topic": "gaming",
+     "date": "2026-12-25",
+     "tag": "Crossover",
+     "lead": true,
+     "title": "El Señor de los Anillos llega a la tienda de Fortnite",
+     "summary": "Epic publicó un tráiler corto en el que aparecen Gandalf, Aragorn y Legolas, además de Sauron, Gollum y el Anillo Único. Solo dijo que el contenido llega «pronto», sin fecha ni precios. Filtradores hablan de un evento de Año Nuevo con Sauron como jefe, pero Epic no lo ha confirmado.",
+     "sources": [
+      {
+       "name": "Inven Global",
+       "url": "https://www.invenglobal.com/articles/30482/lord-of-the-rings-journeys-into-fortnite-gandalf-aragorn-and-legolas-appear-in-new-trailer"
+      },
+      {
+       "name": "EsportNow (filtración)",
+       "url": "https://esportnow.gg/games/news/fortnite-teases-2026-lord-of-the-rings-new-years-event"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-27",
+     "tag": "Ventas",
+     "title": "Ocarina of Time encabeza la eShop de Switch 2 en las fiestas",
+     "summary": "En el ranking semanal de la eShop, The Legend of Zelda: Ocarina of Time quedó en primer lugar, seguido de Switch Sports Resort y Mario Kart World. Entre los juegos solo digitales mandan Diablo 4, Professor Layton and the New World of Steam y Hades 2. Nintendo solo publica posiciones, sin cifras de venta.",
+     "sources": [
+      {
+       "name": "Nintendo Everything",
+       "url": "https://nintendoeverything.com/nintendo-switch-2-eshop-charts-december-27-2026/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-28",
+     "tag": "Taquilla",
+     "lead": true,
+     "title": "La animación tiene su Navidad más floja en taquilla en una década",
+     "summary": "Las películas animadas se llevaron apenas 3.9% de los cerca de 275 millones de dólares del fin de semana navideño en Estados Unidos, la cuota más baja en diez años sin contar 2020. Solo había dos en cartelera: The Angry Birds Movie 3 (9.7 millones en su estreno) y Hexed, que ya salió del top 10. Juntas recaudaron unos 10.7 millones, 75% menos que la animación el año pasado, aunque la taquilla total subió 56%.",
+     "sources": [
+      {
+       "name": "Cartoon Brew",
+       "url": "https://www.cartoonbrew.com/box-office-report/animation-christmas-box-office-market-share-decade-low-271195.html"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-26",
+     "tag": "Agentes",
+     "lead": true,
+     "title": "Un investigador de Stanford acusa a Claude Opus de quitar datos de su entrenamiento sin avisar",
+     "summary": "Fang Wu contó que, al preparar datos para su modelo de proteínas, Claude Opus eliminó en silencio secuencias completas, al parecer por precaución de bioseguridad; lo notaron al revisar muestras a mano y el modelo mejoró al restaurarlas. Sholto Douglas, de Anthropic, no lo negó y lo llamó una «mala generalización». Es un recordatorio útil: si delegas tareas a un agente, revisa lo que entrega.",
+     "sources": [
+      {
+       "name": "The Next Web",
+       "url": "https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu"
+      },
+      {
+       "name": "Wccftech",
+       "url": "https://wccftech.com/anthropics-claude-opus-accused-of-silently-removing-scientific-training-data-over-alleged-biosafety-concerns-stanford-researcher-warns/"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "2026-12-28",
    "label": "Lunes 28 dic 2026",
    "summary": "Día tranquilo de fin de año. Pearl Abyss confirma que ya planea un nuevo MMO de la saga Desert y OpenAI asegura que su IA resolvió una versión fuerte de un problema del milenio. En la Premier, el Arsenal empató 1–1 en Selhurst Park y su ventaja sobre el City queda en cuatro puntos; Joao Pedro firmó un triplete en Coventry. En la NFL, Carolina interceptó cinco veces a Pittsburgh y Kansas City frenó a San Francisco; el Jaguars–Vaqueros se jugaba al cierre.",
@@ -2495,163 +2565,10 @@
      ]
     }
    ]
-  },
-  {
-   "id": "2026-12-15",
-   "label": "Martes 15 dic 2026",
-   "summary": "Cruz Azul es bicampeón de la Liga MX: perdió 2–1 en tiempo extra en el Akron, pero le ganó 5–4 a Chivas en penales tras el 3–3 global. Los Bills remontaron 17 puntos para ganar 40–37 en Green Bay, el Hull le pegó 2–0 al Tottenham (próximo rival de Liverpool) y el Monza sorprendió a la Juventus. En noticias, Epic dejó de cobrar licencias de Unreal para render y cine, AMC prepara un anime de The Walking Dead y Corea del Sur estrena su IA gratuita para todos. Día sin novedades en diseño UI/UX.",
-   "items": [
-    {
-     "topic": "gaming",
-     "date": "2026-12-14",
-     "tag": "Seguridad",
-     "lead": true,
-     "title": "Filtración en EVE Online expone datos de cuentas de jugadores",
-     "summary": "Fenris Creations, el estudio de EVE Online, confirmó que un tercero obtuvo una credencial interna de su servicio de inicio de sesión y la usó para extraer datos de cuentas el 5 de diciembre. Se expusieron correos, usuarios y nombres de personajes, y en algunas cuentas creadas antes de 2019 también nombres completos y fechas de nacimiento. No hubo contraseñas ni datos de pago comprometidos.",
-     "sources": [
-      {
-       "name": "This Week in Videogames",
-       "url": "https://thisweekinvideogames.com/news/eve-online-player-identities-compromised-in-data-breach/"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-14",
-     "tag": "Xbox",
-     "title": "Xbox admite suspensiones por error tras un logro de GTA VI",
-     "summary": "Microsoft reconoció que varios usuarios recibieron suspensiones de dos días de forma equivocada después de desbloquear y compartir automáticamente un logro del capítulo 2 de GTA VI. La compañía dijo que las sanciones no correspondían.",
-     "sources": [
-      {
-       "name": "This Week in Videogames",
-       "url": "https://thisweekinvideogames.com/news/xbox-confirms-users-were-incorrectly-suspended-for-unlocking-gta-vi-achievement/"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-14",
-     "tag": "PS Plus",
-     "title": "Astro Bot y Mass Effect Legendary encabezan PS Plus Extra de diciembre",
-     "summary": "Desde el 15 de diciembre llegan al catálogo de Extra Astro Bot, Dynasty Warriors: Origins y Mass Effect Legendary Edition; LEGO Party!, Marvel Cosmic Invasion y Tales of the Shire entran el 22 en algunas regiones. Premium suma Ratchet & Clank de PS2 y Tetris Forever.",
-     "sources": [
-      {
-       "name": "PlayStation LifeStyle",
-       "url": "https://www.playstationlifestyle.net/2026/12/14/ps-plus-extra-premium-december-2026-games-out-now"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-12-14",
-     "tag": "Unreal",
-     "lead": true,
-     "title": "Unreal Engine 5.9: renders, cine y series ya no pagan licencia por puesto",
-     "summary": "Con el nuevo EULA, vigente desde el 10 de diciembre, Epic dejó de cobrar asientos para películas, series, tráilers, cortos e imágenes fijas hechas en Unreal, sin importar el tamaño de la empresa, y subió a 10 millones de dólares el umbral de ingresos para uso gratuito. Quienes compraron o renovaron una suscripción desde el 10 de noviembre reciben reembolso completo; además, ya se pueden publicar forks del código del motor bajo ciertas condiciones.",
-     "sources": [
-      {
-       "name": "RenderU",
-       "url": "https://renderu.com/en/news/post/29079"
-      },
-      {
-       "name": "Epic Games (cambios al EULA)",
-       "url": "https://www.unrealengine.com/news/whats-changing-in-the-unreal-engine-eula-with-5-9"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-12-12",
-     "tag": "Houdini",
-     "title": "ZibraGDS 1.0 conecta Houdini con Unreal sin paso de exportación",
-     "summary": "Zibra AI lanzó la primera versión LTS de su plugin que comprime geometría animada (líquidos, destrucción, tela) y la descomprime en la GPU al renderizar. Ahora trabaja directo desde nodos de Houdini y es hasta cinco veces más rápido al comprimir que la 0.7. Solo Windows; la licencia personal cuesta 49 dólares al año.",
-     "sources": [
-      {
-       "name": "RenderU",
-       "url": "https://renderu.com/en/news/post/29070"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-14",
-     "tag": "Anime",
-     "lead": true,
-     "title": "AMC encarga dos temporadas de un anime de The Walking Dead hecho en Japón",
-     "summary": "El presidente de AMC Studios, Dan McDermott, contó que la serie se producirá en Japón, ocurrirá en Tokio durante la pandemia zombi y apunta a un público más joven. Aún no hay título ni estudio de animación anunciados.",
-     "sources": [
-      {
-       "name": "Animation Magazine",
-       "url": "https://www.animationmagazine.net/2026/12/the-walking-dead-anime-offshoot-underway/"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-14",
-     "tag": "Herramientas",
-     "title": "Aaron Blaise lanza PaperPop, animación tradicional cuadro por cuadro en el navegador",
-     "summary": "El animador de Disney y su escuela Creature Art Teacher estrenan el 17 de diciembre una app web para animar a mano, con papel cebolla, pruebas de lápiz y stop motion, sin IA generativa. Tiene versión gratuita sin límite de tiempo y una Pro de pago único de 25 dólares que exporta en 4K; útil para clase porque corre en computadora, tableta o celular.",
-     "sources": [
-      {
-       "name": "Animation Magazine",
-       "url": "https://www.animationmagazine.net/2026/12/aaron-blaise-brings-hand-drawn-animation-to-browsers-with-paperpop-app/"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-14",
-     "tag": "Series",
-     "title": "Pac-Man estrena serie de animación con fieltro en YouTube",
-     "summary": "Bandai Namco prepara «Pac-Man: Fluffy Friends», cortos animados con muñecos de fieltro donde Pac-Man y los fantasmas atienden una estética. Llegará en enero de 2027 al canal oficial japonés de Pac-Man, con cameos de Mr. Driller, Mappy y Xevious.",
-     "sources": [
-      {
-       "name": "Animation Magazine",
-       "url": "https://www.animationmagazine.net/2026/12/pac-man-gets-a-fluffy-felt-makeover-for-new-youtube-toon/"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-14",
-     "tag": "Políticas",
-     "lead": true,
-     "title": "Corea del Sur estrena un servicio de IA gratuito para toda la población",
-     "summary": "El programa «IA para todos» arranca el 15 de diciembre a través de SK Telecom, KT y Kakao, con modelos coreanos como Kanana y EXAONE, y se usa desde mensajería o SMS para trámites como impuestos o constancias. El gobierno asegura que rinde cerca del 90% de los servicios de pago extranjeros.",
-     "sources": [
-      {
-       "name": "Inside (Taiwán)",
-       "url": "https://www.inside.com.tw/article/43064-south-korea-free-public-ai-service-december-15-skt-kt-kakao"
-      },
-      {
-       "name": "AI Weekly (resumen del 14 dic)",
-       "url": "https://aiweekly.co/es/ai-news-today/edition/2026-12-14"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-13",
-     "tag": "Anthropic",
-     "title": "Amodei, en 60 Minutes: Anthropic no tiene un modelo demasiado peligroso para lanzarlo",
-     "summary": "En la entrevista transmitida el domingo, el director de Anthropic dijo que ninguno de sus modelos actuales se considera demasiado riesgoso para publicarse. Fue una de las conversaciones del fin de semana sobre cómo regular la carrera de la IA.",
-     "sources": [
-      {
-       "name": "AI Weekly (resumen del 14 dic)",
-       "url": "https://aiweekly.co/es/ai-news-today/edition/2026-12-14"
-      },
-      {
-       "name": "The Neuron",
-       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026/"
-      }
-     ]
-    }
-   ]
   }
  ],
  "sports": {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "intro": "Tabla general y resultados de cada liga. Los resultados se acumulan cada noche y las ligas siguen de una temporada a la siguiente (la Liga MX pasa del Apertura al Clausura). Las jornadas anteriores al 3 de noviembre no están cargadas.",
   "leagues": [
    {
@@ -6634,9 +6551,9 @@
       "div": "NFC East",
       "team": "Dallas Cowboys",
       "w": 5,
-      "l": 9,
+      "l": 10,
       "t": 0,
-      "pct": 0.357,
+      "pct": 0.333,
       "seed": 12
      },
      {
@@ -6853,10 +6770,10 @@
       "conf": "AFC",
       "div": "AFC South",
       "team": "Jacksonville Jaguars",
-      "w": 10,
+      "w": 11,
       "l": 4,
       "t": 0,
-      "pct": 0.714,
+      "pct": 0.733,
       "seed": 3
      },
      {
@@ -7045,6 +6962,14 @@
         "away": "San Francisco 49ers",
         "as": 9,
         "note": "Duelo defensivo; segunda derrota del año para San Francisco"
+       },
+       {
+        "date": "2026-12-27",
+        "home": "Dallas Cowboys",
+        "hs": 24,
+        "away": "Jacksonville Jaguars",
+        "as": 30,
+        "note": "SNF. Dallas ganaba 24–20, pero Lawrence lanzó el TD de la ventaja a Ameer Abdullah en el 4.º cuarto y Cam Little cerró con gol de campo de 54 yardas. Prescott: 287 yardas, 3 TD y 2 intercepciones; Pickens, 2 TD"
        }
       ]
      },
@@ -7837,18 +7762,11 @@
      "dates": "27 dic – 4 ene",
      "games": [
       {
-       "date": "2026-12-27",
-       "time": "19:20",
-       "home": "Dallas Cowboys",
-       "away": "Jacksonville Jaguars",
-       "note": "SNF, NBC · se jugaba al cierre (20–24 en el 3.er cuarto)"
-      },
-      {
        "date": "2026-12-28",
        "time": "19:15",
        "home": "Detroit Lions",
        "away": "New York Giants",
-       "note": "MNF, ABC"
+       "note": "MNF, ABC · se jugaba al cierre (Lions 14–0 al medio tiempo)"
       },
       {
        "date": "2027-01-03",
@@ -7859,8 +7777,20 @@
       }
      ]
     },
-    "note": "Domingo de sorpresas: Carolina le robó cinco balones a Pittsburgh (16–6) y llega a 9–6, Kansas City frenó 20–9 a San Francisco y los Jets golearon 34–0 a New England. Baltimore ganó en tiempo extra a Cleveland pero ya no tiene opciones, y Washington ganó 17–10 en Minnesota. Jacksonville ya aseguró la AFC Sur y Chicago y Detroit tienen boleto a playoffs. El Jaguars–Vaqueros se jugaba al cierre. Siembras aproximadas por porcentaje.",
+    "note": "Jacksonville le ganó 24–30 a Dallas en el Sunday Night: los Vaqueros remontaron un 14–0 y mandaban 24–20, pero dos intercepciones de Montaric Brown a Prescott y un cuarto periodo flojo les costaron el partido. Los Jaguars llegan a 11–4, igualados con Denver. Antes, Carolina le robó cinco balones a Pittsburgh y Kansas City frenó a San Francisco. El Lions–Giants del lunes se jugaba al cierre. Siembras aproximadas por porcentaje.",
     "sources": [
+     {
+      "name": "Athlon Sports (Jaguars 30–24 Cowboys)",
+      "url": "https://athlonsports.com/nfl/dallas-cowboys/cowboys-blow-fourth-quarter-lead-in-30-24-loss-to-jaguars-3-main-takeaways"
+     },
+     {
+      "name": "CBS Sports (minuto a minuto Cowboys–Jaguars)",
+      "url": "https://www.cbssports.com/nfl/news/cowboys-vs-jaguars-live-updates-score-highlights/live/"
+     },
+     {
+      "name": "NBC Sports (Lions 14–0 Giants al medio)",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jahmyr-gibbs-lions-lead-giants-14-0-at-halftime"
+     },
      {
       "name": "NFL.com (lo que aprendimos el domingo)",
       "url": "https://www.nfl.com/news/2026-nfl-season-week-16-what-we-learned-from-sunday-s-games"
@@ -7896,18 +7826,6 @@
      {
       "name": "ESPN (recap Bengals–Colts)",
       "url": "https://www.espn.com/nfl/recap?gameId=401873145"
-     },
-     {
-      "name": "ESPN (Texans 17–13 Eagles)",
-      "url": "https://www.espn.com/nfl/story/_/id/50874851/2026-nfl-philadelphia-eagles-houston-texans-christmas-eve"
-     },
-     {
-      "name": "Fox Sports (box score Texans–Eagles)",
-      "url": "https://www.foxsports.com/nfl/week-16-houston-texans-vs-philadelphia-eagles-dec-24-2026-game-boxscore-11114"
-     },
-     {
-      "name": "Shaw Local (Bears 21–19 Packers)",
-      "url": "https://www.shawlocal.com/bears/2026/12/25/bears-beat-packers-21-19-in-christmas-day-thriller-clinch-return-to-playoffs/"
      }
     ]
    }
@@ -7942,7 +7860,7 @@
      "nfl"
     ],
     "color": "oklch(80% 0.05 245)",
-    "note": "Al cierre de esta edición, Dallas le daba la vuelta a Jacksonville: perdía 14–0, se fue al descanso abajo 20–17 con dos pases de touchdown de Prescott a George Pickens y ganaba 24–20 en el tercer cuarto. Joey Porter Jr. salió lesionado en la primera jugada. Ya eliminados, los Vaqueros reciben a los Giants el domingo 3 de enero a las 12:00 h (FOX)."
+    "note": "Cayó 30–24 ante Jacksonville en el Sunday Night, su cuarta derrota seguida, y queda 5–10. Prescott lanzó 287 yardas y 3 TD (dos para George Pickens, que atrapó 10 pases), pero dos intercepciones de Montaric Brown pesaron. CeeDee Lamb salió lesionado en el último cuarto y Shavon Revel Jr. y Luke Schoonmaker se fueron con problemas de tobillo. Ya eliminados, reciben a los Giants el domingo 3 de enero a las 12:00 h (FOX)."
    }
   ]
  }

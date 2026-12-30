@@ -23,17 +23,13 @@
  },
  "keyDates": [
   {
-   "date": "2026-12-29",
-   "label": "Último día para los assets gratis de Fab de la segunda quincena"
-  },
-  {
-   "date": "2026-12-29",
-   "label": "Comiket de invierno (C109) en Tokyo Big Sight, del 29 al 31"
-  },
-  {
    "date": "2026-12-30",
    "label": "Aston Villa vs Liverpool, 14:15 h (Premier, J18)",
    "approx": true
+  },
+  {
+   "date": "2026-12-30",
+   "label": "Último día para reclamar The Survivalists gratis en Epic, 10:00 h"
   },
   {
    "date": "2026-12-31",
@@ -53,7 +49,7 @@
   },
   {
    "date": "2027-01-03",
-   "label": "Bears vs Lions (NFL, Semana 18): puede definir la NFC Norte",
+   "label": "Lions en Bears (NFL, Semana 17): se define la NFC Norte",
    "approx": true
   },
   {
@@ -105,6 +101,10 @@
    "label": "Pachuca vs Rayados, 20:00 h (Liga MX, Clausura 2027 J1, Estadio Hidalgo)"
   },
   {
+   "date": "2027-01-12",
+   "label": "Último día para los assets gratis de Fab (Forest Strip PCG, animales low poly, Sandstorm FX)"
+  },
+  {
    "date": "2027-01-13",
    "label": "Temporada 2 de «Your Friendly Neighborhood Spider-Man» en Disney+"
   },
@@ -148,6 +148,10 @@
   {
    "date": "2027-01-24",
    "label": "Serie animada de Valorant «Operation Nightfall» en YouTube"
+  },
+  {
+   "date": "2027-01-24",
+   "label": "Temporada 2 de «Common Side Effects» en Adult Swim"
   },
   {
    "date": "2027-01-27",
@@ -355,6 +359,173 @@
   }
  ],
  "editions": [
+  {
+   "id": "2026-12-30",
+   "label": "Miércoles 30 dic 2026",
+   "summary": "Otro día tranquilo entre fiestas. Sony ya puede entrenar IA con datos de jugadores de PlayStation y no da opción para negarse, y siete exinvestigadores de OpenAI y Anthropic declararon bajo juramento que sus empresas relajaron estándares de seguridad. Fab regala tres assets hasta el 12 de enero. En la Premier, el City empató 0–0 en Everton y el Leeds goleó 0–5 en Hull para meterse en zona de Champions; Liverpool visita hoy al Aston Villa. En la NFL, Detroit le ganó 17–10 a los Giants y se jugará la NFC Norte en Chicago.",
+   "items": [
+    {
+     "topic": "gaming",
+     "date": "2026-12-27",
+     "tag": "Privacidad",
+     "lead": true,
+     "title": "Sony podrá entrenar IA con datos de jugadores de PlayStation",
+     "summary": "La nueva política de privacidad de PlayStation, que Sony avisó por correo alrededor de Navidad, permite usar información personal para desarrollar y entrenar modelos de IA y aprendizaje automático. No hay una opción para excluirse de ese uso; lo más cercano es el modo de «datos limitados» de la PS5, y Sony no aclara qué datos usaría.",
+     "sources": [
+      {
+       "name": "TechSpot",
+       "url": "https://www.techspot.com/news/115119-sony-new-privacy-policy-train-ai-playstation-data.html"
+      },
+      {
+       "name": "Inven Global",
+       "url": "https://www.invenglobal.com/articles/30477/ai-powered-tools-and-capabilities-playstation-privacy-policy-says-personal-data-may-train-ai"
+      },
+      {
+       "name": "PlayStation (política de privacidad)",
+       "url": "https://www.playstation.com/en-gb/legal/privacy-policy/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-29",
+     "tag": "Gratis",
+     "title": "The Survivalists, el último juego gratis de Navidad en la Epic Games Store",
+     "summary": "Epic cierra sus regalos navideños con The Survivalists, el juego de supervivencia en una isla de Team17. Se puede reclamar hasta el miércoles 30 a las 10:00 h (centro de México) y se queda para siempre en la biblioteca.",
+     "sources": [
+      {
+       "name": "Generación Xbox",
+       "url": "https://generacionxbox.com/la-epic-games-store-despide-2026-con-su-decimotercer-juego-gratis-de-navidad-durante-24-horas/"
+      },
+      {
+       "name": "La Nación",
+       "url": "https://www.lanacion.com.ar/tecnologia/estos-son-los-videojuegos-gratis-de-la-semana-del-29-de-diciembre-en-epic-games-solo-hay-que-nid29122026/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-28",
+     "tag": "Récord",
+     "title": "VRChat rompe su récord de jugadores simultáneos en Steam casi una década después",
+     "summary": "El 26 de diciembre VRChat llegó a 89,979 jugadores al mismo tiempo en Steam, su pico histórico según SteamDB. Las fiestas y los visores nuevos siguen empujando a la plataforma social de realidad virtual.",
+     "sources": [
+      {
+       "name": "PC Gamer",
+       "url": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/"
+      },
+      {
+       "name": "Gaming Route (resumen del 28 dic)",
+       "url": "https://gamingroute.com/gaming-news-today-december-28-2026"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-28",
+     "tag": "Atlus",
+     "title": "Atlus prepara un 2027 de celebración por los 35 años de Shin Megami Tensei",
+     "summary": "El productor Shinjiro Takata adelantó que 2027 será un año de festejos para la saga, que cumple 35 años en octubre, aunque no anunció un juego nuevo. Por su lado, Marvelous dijo a Famitsu que Rune Factory 6 sigue en desarrollo y pidió un poco más de paciencia.",
+     "sources": [
+      {
+       "name": "Nintendo Life (Shin Megami Tensei)",
+       "url": "https://www.nintendolife.com/news/2026/12/atlus-to-celebrate-35-years-of-shin-megami-tensei-in-2027"
+      },
+      {
+       "name": "Nintendo Life (Rune Factory 6)",
+       "url": "https://www.nintendolife.com/news/2026/12/rune-factory-dev-says-fans-will-have-to-wait-just-a-little-longer-for-rune-factory-6"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-29",
+     "tag": "Assets gratis",
+     "lead": true,
+     "title": "Fab regala tres assets hasta el 12 de enero",
+     "summary": "La nueva tanda de gratuitos de Fab trae Forest Strip PCG Biome Environment (un bioma de bosque procedural), un paquete de animales low poly animados y Sandstorm FX, con tormentas de arena y tornados. Se reclaman del 29 de diciembre al 12 de enero y quedan para siempre; casi todo es para Unreal, y uno también sirve en Godot. El resumen suma recursos de Kenney y modelos vóxel gratis.",
+     "sources": [
+      {
+       "name": "GameDev.net / GameFromScratch",
+       "url": "https://gamedev.net/news/8087-free-gamedev-asset-giveaways-dec-29-jan-12/"
+      }
+     ]
+    },
+    {
+     "topic": "dev",
+     "date": "2026-12-28",
+     "tag": "Blender",
+     "title": "Blender hace su balance de 2026: tres versiones y 24 proyectos terminados",
+     "summary": "La Blender Foundation repasó un año con las versiones 5.1, 5.2 LTS y 5.3. La 5.2 sumó simulación de tela y cabello en Geometry Nodes y bibliotecas de assets remotas; la 5.3 trajo soporte nativo para Gaussian splats y Vulkan por defecto en Windows y Linux. Quince proyectos del roadmap siguen en 2027.",
+     "sources": [
+      {
+       "name": "GameDev.net (anuncio de Blender)",
+       "url": "https://gamedev.net/news/8055-blender-in-2026-a-year-in-review/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-29",
+     "tag": "Series 2027",
+     "lead": true,
+     "title": "Cartoon Brew elige las 10 series animadas más esperadas de 2027",
+     "summary": "La lista incluye la segunda temporada de «Blue Eye Samurai» (19 de enero en Netflix), la de «Common Side Effects» (24 de enero en Adult Swim) y «Heist Brothers» de Genndy Tartakovsky. También aparecen la «Mafalda» de Juan José Campanella para Netflix, «Planeswalker» basada en Magic: The Gathering y una serie de Pokémon hecha por Aardman.",
+     "sources": [
+      {
+       "name": "Cartoon Brew",
+       "url": "https://www.cartoonbrew.com/series/most-anticipated-animated-series-2027-271212.html"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-25",
+     "tag": "México",
+     "mx": true,
+     "title": "«¡Ah su mecha!»: robots gigantes de Tijuana estrenan teaser en YouTube",
+     "summary": "El largometraje 2D de Perry Esparza Aguilar estrenó su primer teaser el 25 de diciembre, animado por el estudio independiente ¡Viva Calavera!. Cuenta la historia de dos adolescentes que pilotean un robot ancestral en una ciudad inspirada en Tijuana; participaron casi 40 artistas y el proyecto pasó por Pixelatl. El estreno de la película se proyecta para 2031.",
+     "sources": [
+      {
+       "name": "Dessignare Media",
+       "url": "https://www.dessignare.com/2026/12/ah-su-mecha-animacion-mexicana-trailer-2026.html"
+      }
+     ]
+    },
+    {
+     "topic": "ux",
+     "date": "2026-12-24",
+     "tag": "Open source",
+     "lead": true,
+     "title": "UI UX Pro Max, la skill abierta de diseño para agentes de IA, llega a la versión 2.0",
+     "summary": "El proyecto de GitHub, que da a los asistentes de código reglas de diseño de interfaces, estrenó un generador de sistemas de diseño a partir de los requisitos del proyecto. Ganó más de 1,200 estrellas en un día y ya rebasa las 168,000; es gratis y con licencia MIT.",
+     "sources": [
+      {
+       "name": "Blockchain.News",
+       "url": "https://blockchain.news/news/open-source-ai-ui-ux-design-github-trending"
+      },
+      {
+       "name": "GitHub (repositorio)",
+       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-28",
+     "tag": "Seguridad",
+     "lead": true,
+     "title": "Exinvestigadores de OpenAI y Anthropic declaran que sus empresas bajaron estándares de seguridad",
+     "summary": "Siete investigadores presentaron declaraciones juradas en la demanda de cuatro estados de EE. UU. que busca frenar el lanzamiento de modelos más avanzados sin revisión independiente. Describen presiones internas para acelerar lanzamientos; OpenAI y Anthropic rechazan los señalamientos y Reuters no pudo verificarlos de forma independiente.",
+     "sources": [
+      {
+       "name": "The Daily Record / Reuters",
+       "url": "https://thedailyrecord.com/2026/12/28/ex-openai-anthropic-researchers-allege-weakened-ai-safety-standards"
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-29",
    "label": "Martes 29 dic 2026",
@@ -2337,238 +2508,10 @@
      ]
     }
    ]
-  },
-  {
-   "id": "2026-12-16",
-   "label": "Miércoles 16 dic 2026",
-   "summary": "La Academia publicó sus listas preliminares del Oscar: «Paper Trail» de Don Hertzfeldt está entre los 15 cortos animados y «Dune: Part Three» entre los 10 de efectos visuales. Path of Exile 2 rozó el millón de jugadores simultáneos, salió la beta de Unity 7 y Google lanzó Lyria 4 para crear música editable por secciones. En deportes, Jacksonville aplastó 27–9 a Pittsburgh en el Monday Night, y los Vaqueros preparan su visita a unos Rams golpeados por lesiones.",
-   "items": [
-    {
-     "topic": "gaming",
-     "date": "2026-12-15",
-     "tag": "Récord",
-     "lead": true,
-     "title": "Path of Exile 2 roza el millón de jugadores simultáneos tras su versión 1.0",
-     "summary": "Grinding Gear Games informó que el juego superó los 958 mil jugadores al mismo tiempo sumando todas las plataformas, después de salir del acceso anticipado y volverse gratuito el 11 de diciembre. Solo en Steam marcó un récord de 682 mil el día 13.",
-     "sources": [
-      {
-       "name": "This Week in Videogames",
-       "url": "https://thisweekinvideogames.com/news/path-of-exile-2-sees-over-958000-concurrent-players-following-1-0-launch/"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-15",
-     "tag": "Nintendo",
-     "title": "Nintendo endurece las reglas de la eShop contra juegos de relleno y anuncios engañosos",
-     "summary": "Según una captura del portal de desarrolladores compartida por Simon Carless (GameDiscoverCo), Nintendo prohibirá juegos con assets repetidos o reciclados, clones de otras franquicias y marketing que no refleje el juego real. Las reglas aplican desde el 6 de enero de 2027 en Switch y Switch 2.",
-     "sources": [
-      {
-       "name": "This Week in Videogames",
-       "url": "https://thisweekinvideogames.com/news/nintendo-appears-to-issue-new-eshop-guidelines-banning-low-effort-misleading-titles/"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-15",
-     "tag": "Direct",
-     "title": "Metroid Ravenous tendrá su propio Nintendo Direct el 7 de enero",
-     "summary": "Será una transmisión de unos 15 minutos en YouTube, a las 8:00 h del centro de México. El nuevo Metroid en 2D de MercurySteam sale el 28 de enero de 2027, exclusivo de Switch 2.",
-     "sources": [
-      {
-       "name": "Instant Gaming News",
-       "url": "https://news.instant-gaming.com/en/articles/23593-metroid-ravenous-will-have-its-own-direct-on-january-7-2027"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-14",
-     "tag": "Larian",
-     "title": "Larian mostrará más de una hora de Divinity en vivo en PAX East 2027",
-     "summary": "Swen Vincke confirmó que el primer gameplay de Divinity, ausente en The Game Awards de este año, se verá en PAX East (Boston, 22 al 25 de abril). Será una sesión sin editar en la que el público decidirá qué hacen los personajes, transmitida también en YouTube y Twitch.",
-     "sources": [
-      {
-       "name": "Instant Gaming News",
-       "url": "https://news.instant-gaming.com/en/articles/23572-larian-studios-will-show-a-first-gameplay-from-divinity-at-pax-east-2027-taking-place-april-22-25"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-12-14",
-     "tag": "Unity",
-     "lead": true,
-     "title": "Llega la beta de Unity 7: el editor ya corre sobre CoreCLR",
-     "summary": "Dos meses después de la alfa, Unity publicó la versión preliminar de Unity 7 (aparece como Beta en Unity Hub). Es la primera en la que el editor usa CoreCLR y admite C# 14, lo que promete mejoras de rendimiento generales; también trae ajustes en URP, nuevas APIs de componentes y actualiza el SDK de DirectX 12.",
-     "sources": [
-      {
-       "name": "GameFromScratch",
-       "url": "https://gamefromscratch.com/unity-7-beta-preview-is-here/"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-12-15",
-     "tag": "Animación 3D",
-     "title": "ML Motion Inbetweener genera caminados entre poses clave en Blender y Maya",
-     "summary": "La herramienta de código abierto de Mauro Lopez usa un modelo de aprendizaje automático local para crear locomoción humanoide entre keyposes, y entrega llaves editables. Funciona en Blender 3.6 a 5.0 y Maya 2022 a 2026; el código es GPLv3, pero los pesos entrenados son solo para uso no comercial.",
-     "sources": [
-      {
-       "name": "Digital Production",
-       "url": "https://digitalproduction.com/2026/12/15/ml-motion-inbetweener-maya-blender/"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-12-15",
-     "tag": "Assets gratis",
-     "title": "Nueva tanda de assets gratis: Fab, Unity, Kenney y Godot",
-     "summary": "El regalo quincenal de Fab trae tres paquetes para Unreal: Frostscape, Inspection System Pro y un framework de plataformas 2D. La recopilación también incluye efectos de sonido de terror para Unity, el Road Block Kit de Kenney, 50 personajes anime en VRM/GLB/FBX y tilesets pixel art para Godot.",
-     "sources": [
-      {
-       "name": "GameFromScratch",
-       "url": "https://gamefromscratch.com/december-free-gamedev-assets-round-up-2/"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-15",
-     "tag": "Oscar",
-     "lead": true,
-     "title": "La Academia publica sus listas preliminares: 15 cortos animados y 10 películas de efectos visuales",
-     "summary": "En corto animado avanzan, entre otros, «Paper Trail» de Don Hertzfeldt, «The End» de Niki Lindroth von Bahr y «Danse Macabre» de Hisko Hulsing; no hay títulos mexicanos ni latinoamericanos. En efectos visuales siguen «Dune: Part Three», «Godzilla Minus Zero», «Project Hail Mary» y «Wildwood», entre otras. Las nominaciones se anuncian el 21 de enero.",
-     "sources": [
-      {
-       "name": "Animation Magazine",
-       "url": "https://www.animationmagazine.net/2026/12/99th-oscars-shortlists-animated-shorts-vfx-achievements-that-made-the-cut/"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-14",
-     "tag": "Series",
-     "title": "Tráiler de la temporada 2 de «Your Friendly Neighborhood Spider-Man»",
-     "summary": "Marvel Animation mostró los diez episodios nuevos, que introducen la amenaza de un simbionte alienígena. La temporada llega a Disney+ el 13 de enero de 2027.",
-     "sources": [
-      {
-       "name": "AWN",
-       "url": "https://www.awn.com/news/marvel-drops-your-friendly-neighborhood-spider-man-season-2-trailer"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-15",
-     "tag": "Industria VFX",
-     "title": "VFX Voice: la industria de efectos busca equilibrio entre IA, presupuestos y cierres",
-     "summary": "El reportaje de invierno reúne a ILM, BOT VFX, Milk y Crafty Apes, entre otros: la IA aún no ahorra lo suficiente como para bajar cotizaciones y vuelven los presupuestos cerrados. Más de 20 casas de efectos han cerrado desde 2022, y hoy se buscan artistas que dominen IA, tiempo real, OpenUSD y producción virtual.",
-     "sources": [
-      {
-       "name": "VFX Voice",
-       "url": "https://vfxvoice.com/the-state-of-the-vfx-industry-2027-in-search-of-a-new-balance/"
-      }
-     ]
-    },
-    {
-     "topic": "ux",
-     "date": "2026-12-15",
-     "tag": "Figma",
-     "lead": true,
-     "title": "FigJam, Figma Specs y Slides ya funcionan dentro de ChatGPT",
-     "summary": "Figma amplió su integración con ChatGPT para que los equipos puedan trabajar pizarrones, especificaciones y presentaciones desde el chat. El mismo día anunció nuevos flujos de trabajo para el agente de Figma.",
-     "sources": [
-      {
-       "name": "releases.sh (notas de Figma)",
-       "url": "https://releases.sh/figma/releases"
-      },
-      {
-       "name": "Figma Release Notes",
-       "url": "https://figma.com/release-notes"
-      }
-     ]
-    },
-    {
-     "topic": "ux",
-     "date": "2026-12-14",
-     "tag": "Figma",
-     "title": "Los conectores del agente de Figma ya se pueden buscar en la Comunidad",
-     "summary": "Los conectores destacados, que traen contexto de herramientas externas como investigación, tickets o pull requests, ahora aparecen en Figma Community y se agregan desde ahí o desde el chat del agente. Además, Figma publicó sus rangos de IP de salida para que empresas con accesos restringidos permitan sus conexiones a GitHub Enterprise o servidores MCP propios.",
-     "sources": [
-      {
-       "name": "Releasebot (notas de Figma)",
-       "url": "https://releasebot.io/updates/figma"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-15",
-     "tag": "Música",
-     "lead": true,
-     "title": "Google lanza Lyria 4: música con IA que se puede editar por secciones",
-     "summary": "El modelo planea primero la estructura de la canción (tempo, instrumentos, letra por sección) y luego genera el audio, así que se puede cambiar una parte sin rehacer todo. Crea pistas de 45 segundos a cinco minutos y ya está en Flow Music, la API de Gemini y AI Studio; en la API cuesta 10 centavos de dólar por canción y todo lleva marca de agua SynthID.",
-     "sources": [
-      {
-       "name": "SiliconANGLE",
-       "url": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-14",
-     "tag": "Agentes",
-     "title": "OpenAI presenta Skydive: ChatGPT controla tu Mac viendo la pantalla en video",
-     "summary": "La nueva interfaz de ChatGPT para macOS ejecuta tareas en el escritorio por voz o texto a partir de un video en vivo de la pantalla, no de capturas sueltas. También puede señalar en pantalla dónde dar clic, útil para tutoriales, y el usuario puede retomar el control en cualquier momento; por ahora es para planes Pro y Business Premium.",
-     "sources": [
-      {
-       "name": "The Neuron",
-       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-14",
-     "tag": "Gemini",
-     "title": "Google estrena un agente de Gemini que trabaja en segundo plano",
-     "summary": "El agente se conecta a las apps de Google, realiza tareas mientras haces otra cosa y envía resúmenes proactivos por la mañana; empieza gratis en Estados Unidos, Canadá, Australia y Corea del Sur. Gemini Live también recibió mejoras en más de 190 países y 70 idiomas.",
-     "sources": [
-      {
-       "name": "The Neuron",
-       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/"
-      },
-      {
-       "name": "AI News Digest",
-       "url": "https://aienews.org/digest/2026-12-15/"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-15",
-     "tag": "Doblaje",
-     "title": "ElevenLabs Dubbing v2.5 ya dobla canciones",
-     "summary": "ElevenLabs presentó la versión 2.5 de su modelo de doblaje, que traduce videos y también canciones a más de 90 idiomas conservando la voz y la interpretación originales. Puede servir para localizar material de clase o proyectos creativos.",
-     "sources": [
-      {
-       "name": "AI News Digest",
-       "url": "https://aienews.org/digest/2026-12-15/"
-      }
-     ]
-    }
-   ]
   }
  ],
  "sports": {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "intro": "Tabla general y resultados de cada liga. Los resultados se acumulan cada noche y las ligas siguen de una temporada a la siguiente (la Liga MX pasa del Apertura al Clausura). Las jornadas anteriores al 3 de noviembre no están cargadas.",
   "leagues": [
    {
@@ -3110,7 +3053,7 @@
     "sport": "soccer",
     "name": "Premier League",
     "season": "2026/27",
-    "phase": "Jornada 17 de 38 (completa)",
+    "phase": "Jornada 18 de 38 (en curso)",
     "zones": [
      {
       "from": 1,
@@ -3138,23 +3081,32 @@
      {
       "pos": 2,
       "team": "Manchester City",
-      "pj": 17,
+      "pj": 18,
       "g": 10,
-      "e": 4,
+      "e": 5,
       "p": 3,
-      "pts": 34
+      "pts": 35
      },
      {
       "pos": 3,
       "team": "Brighton",
-      "pj": 17,
+      "pj": 18,
       "g": 10,
-      "e": 3,
+      "e": 4,
       "p": 4,
-      "pts": 33
+      "pts": 34
      },
      {
       "pos": 4,
+      "team": "Leeds United",
+      "pj": 18,
+      "g": 8,
+      "e": 6,
+      "p": 4,
+      "pts": 30
+     },
+     {
+      "pos": 5,
       "team": "Liverpool",
       "pj": 17,
       "g": 8,
@@ -3163,22 +3115,13 @@
       "pts": 30
      },
      {
-      "pos": 5,
+      "pos": 6,
       "team": "Aston Villa",
       "pj": 17,
       "g": 7,
       "e": 7,
       "p": 3,
       "pts": 28
-     },
-     {
-      "pos": 6,
-      "team": "Leeds United",
-      "pj": 17,
-      "g": 7,
-      "e": 6,
-      "p": 4,
-      "pts": 27
      },
      {
       "pos": 7,
@@ -3210,20 +3153,20 @@
      {
       "pos": 10,
       "team": "Hull City",
-      "pj": 17,
+      "pj": 18,
       "g": 6,
       "e": 7,
-      "p": 4,
+      "p": 5,
       "pts": 25
      },
      {
       "pos": 11,
       "team": "Tottenham Hotspur",
-      "pj": 17,
+      "pj": 18,
       "g": 6,
-      "e": 5,
+      "e": 6,
       "p": 6,
-      "pts": 23
+      "pts": 24
      },
      {
       "pos": 12,
@@ -3237,11 +3180,11 @@
      {
       "pos": 13,
       "team": "Everton",
-      "pj": 17,
+      "pj": 18,
       "g": 4,
-      "e": 6,
+      "e": 7,
       "p": 7,
-      "pts": 18
+      "pts": 19
      },
      {
       "pos": 14,
@@ -3308,6 +3251,36 @@
      }
     ],
     "rounds": [
+     {
+      "label": "Jornada 18",
+      "dates": "29–30 dic",
+      "games": [
+       {
+        "date": "2026-12-29",
+        "home": "Everton",
+        "hs": 0,
+        "away": "Manchester City",
+        "as": 0,
+        "note": "Rulli debutó en la Premier con portería en cero; Everton suma 8 sin ganar"
+       },
+       {
+        "date": "2026-12-29",
+        "home": "Tottenham Hotspur",
+        "hs": 1,
+        "away": "Brighton",
+        "as": 1,
+        "note": "Marmoush al 4'; Kostoulas antes del descanso, a pase de tiro libre de Gross"
+       },
+       {
+        "date": "2026-12-29",
+        "home": "Hull City",
+        "hs": 0,
+        "away": "Leeds United",
+        "as": 5,
+        "note": "Calvert-Lewin (pen.), Justin, Elvedi y doblete de Stach en los últimos 10 minutos"
+       }
+      ]
+     },
      {
       "label": "Jornada 17",
       "dates": "26–27 dic",
@@ -3987,6 +3960,18 @@
     },
     "sources": [
      {
+      "name": "theScore / AFP (resultados del 29 dic)",
+      "url": "https://www.thescore.com/epl/news/3695577/man-city-stumble-in-everton-stalemate-brighton-held-to-draw-with-spurs"
+     },
+     {
+      "name": "Football Web Pages (partidos del 29 dic)",
+      "url": "https://www.footballwebpages.co.uk/premier-league/20261229"
+     },
+     {
+      "name": "ANI (Everton 0–0 City, Hull 0–5 Leeds)",
+      "url": "https://www.aninews.in/news/sports/football/premier-league-everton-hold-manchester-city-to-goalless-draw-leeds-thrash-hull-5-0-brighton-share-spoils-with-tottenham20261230075217/"
+     },
+     {
       "name": "ESPN (Palace 1–1 Arsenal)",
       "url": "https://www.espn.com/soccer/report/_/gameId/401878735"
      },
@@ -4021,21 +4006,9 @@
      {
       "name": "Sky Sports (Newcastle 1–2 City)",
       "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612"
-     },
-     {
-      "name": "Jamaica Observer / AFP (resultados del sábado)",
-      "url": "https://www.jamaicaobserver.com/2026/12/26/brighton-hit-fulham-four-form-aston-villa-beat-leeds/"
-     },
-     {
-      "name": "Naija News (Boxing Day)",
-      "url": "https://www.naijanews.com/2026/12/26/premier-league-boxing-day-results-villa-brighton-spurs-win-aluko-makes-history/"
-     },
-     {
-      "name": "Sports Illustrated (calendario navideño)",
-      "url": "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule/app/"
      }
     ],
-    "note": "Se completó la Jornada 17: el Arsenal empató 1–1 en Selhurst Park (Havertz; Disasi al 80') y su ventaja sobre el City baja a cuatro puntos. Joao Pedro hizo un triplete en el 1–3 del Chelsea en Coventry y el Manchester United le ganó 2–0 al Forest para salir del descenso. Liverpool sigue cuarto con 30. Tabla calculada a partir de los resultados."
+    "note": "Arrancó la Jornada 18: el City no pasó del 0–0 en Everton y queda a tres puntos del Arsenal, que recibe al Fulham el miércoles. El Leeds goleó 0–5 en Hull y se mete en zona de Champions, igualado en puntos con Liverpool, que tiene un partido menos y visita al Aston Villa. Tottenham y Brighton empataron 1–1. Tabla calculada a partir de los resultados."
    },
    {
     "id": "laliga",
@@ -6524,16 +6497,16 @@
     "sport": "nfl",
     "name": "NFL",
     "season": "Temporada 2026",
-    "phase": "Semana 16 de 18 (en curso)",
+    "phase": "Semana 16 de 18 (completa)",
     "standings": [
      {
       "conf": "NFC",
       "div": "NFC East",
       "team": "New York Giants",
       "w": 8,
-      "l": 5,
+      "l": 6,
       "t": 1,
-      "pct": 0.607,
+      "pct": 0.567,
       "seed": 3
      },
      {
@@ -6580,10 +6553,10 @@
       "conf": "NFC",
       "div": "NFC North",
       "team": "Detroit Lions",
-      "w": 11,
+      "w": 12,
       "l": 3,
       "t": 0,
-      "pct": 0.786,
+      "pct": 0.8,
       "seed": 5
      },
      {
@@ -6970,6 +6943,14 @@
         "away": "Jacksonville Jaguars",
         "as": 30,
         "note": "SNF. Dallas ganaba 24–20, pero Lawrence lanzó el TD de la ventaja a Ameer Abdullah en el 4.º cuarto y Cam Little cerró con gol de campo de 54 yardas. Prescott: 287 yardas, 3 TD y 2 intercepciones; Pickens, 2 TD"
+       },
+       {
+        "date": "2026-12-28",
+        "home": "Detroit Lions",
+        "hs": 17,
+        "away": "New York Giants",
+        "as": 10,
+        "note": "MNF: Gibbs 94 yardas y 2 TD (uno por tierra, uno por aire); Goff 275 yardas. Brian Branch salió con conmoción"
        }
       ]
      },
@@ -7758,27 +7739,28 @@
      }
     ],
     "next": {
-     "label": "Semana 16 (cierre) y Semana 17",
-     "dates": "27 dic – 4 ene",
+     "label": "Semana 17",
+     "dates": "1–4 ene",
      "games": [
-      {
-       "date": "2026-12-28",
-       "time": "19:15",
-       "home": "Detroit Lions",
-       "away": "New York Giants",
-       "note": "MNF, ABC · se jugaba al cierre (Lions 14–0 al medio tiempo)"
-      },
       {
        "date": "2027-01-03",
        "time": "12:00",
        "home": "Dallas Cowboys",
        "away": "New York Giants",
-       "note": "Semana 17, FOX"
+       "note": "FOX"
       }
      ]
     },
-    "note": "Jacksonville le ganó 24–30 a Dallas en el Sunday Night: los Vaqueros remontaron un 14–0 y mandaban 24–20, pero dos intercepciones de Montaric Brown a Prescott y un cuarto periodo flojo les costaron el partido. Los Jaguars llegan a 11–4, igualados con Denver. Antes, Carolina le robó cinco balones a Pittsburgh y Kansas City frenó a San Francisco. El Lions–Giants del lunes se jugaba al cierre. Siembras aproximadas por porcentaje.",
+    "note": "Se completó la Semana 16: Detroit le ganó 17–10 a los Giants el lunes con dos touchdowns de Jahmyr Gibbs, llega a 12–3 y el domingo visita a Chicago (también 12–3) con la NFC Norte en juego. Los Giants (8–6–1) suman tres derrotas en cuatro partidos y Washington queda a un juego en la NFC Este. Antes, Jacksonville le ganó 30–24 a Dallas. Siembras aproximadas por porcentaje.",
     "sources": [
+     {
+      "name": "Sky Sports (Lions 17–10 Giants)",
+      "url": "https://www.skysports.com/nfl/news/13628245/nfl-jahmyr-gibbs-stars-as-detroit-lions-beat-new-york-giants-17-10-to-set-up-nfc-north-showdown-against-chicago-bears"
+     },
+     {
+      "name": "NBC New York (ganadores y perdedores del MNF)",
+      "url": "https://www.nbcnewyork.com/news/sports/nfl/lions-giants-score-goff-gibbs-mccarthy/6589422/"
+     },
      {
       "name": "Athlon Sports (Jaguars 30–24 Cowboys)",
       "url": "https://athlonsports.com/nfl/dallas-cowboys/cowboys-blow-fourth-quarter-lead-in-30-24-loss-to-jaguars-3-main-takeaways"
@@ -7786,10 +7768,6 @@
      {
       "name": "CBS Sports (minuto a minuto Cowboys–Jaguars)",
       "url": "https://www.cbssports.com/nfl/news/cowboys-vs-jaguars-live-updates-score-highlights/live/"
-     },
-     {
-      "name": "NBC Sports (Lions 14–0 Giants al medio)",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jahmyr-gibbs-lions-lead-giants-14-0-at-halftime"
      },
      {
       "name": "NFL.com (lo que aprendimos el domingo)",
@@ -7822,10 +7800,6 @@
      {
       "name": "Bengals.com (Bengals 41–23 Colts)",
       "url": "https://www.bengals.com/news/bengals-colts-recap-postgame-notes-quotes-stats-week-16-2026"
-     },
-     {
-      "name": "ESPN (recap Bengals–Colts)",
-      "url": "https://www.espn.com/nfl/recap?gameId=401873145"
      }
     ]
    }
@@ -7850,7 +7824,7 @@
      "champions"
     ],
     "color": "oklch(65% 0.19 25)",
-    "note": "Empató 1–1 en Hull en el Boxing Day: Mac Allister abrió de cabeza en el añadido del primer tiempo, pero John Egan igualó al 61' justo cuando el árbitro había mandado a Joe Gomez fuera del campo tras una entrada, y Liverpool jugó ese minuto con diez. Sin Van Dijk, Gakpo ni Barcola, sigue cuarto con 30 puntos; visita al Aston Villa el miércoles 30 (14:15 h, por confirmar)."
+    "note": "Llega a Villa Park quinto con 30 puntos, igualado con el Leeds, que lo rebasó con su goleada en Hull, y con un partido menos. Viene de empatar 1–1 en Hull en el Boxing Day y sigue sin Van Dijk, Gakpo ni Barcola. Juega este miércoles 30 ante un Aston Villa que suma 13 partidos de liga sin perder (14:15 h, por confirmar)."
    },
    {
     "team": "Dallas Cowboys",

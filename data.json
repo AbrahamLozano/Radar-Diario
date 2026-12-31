@@ -23,15 +23,6 @@
  },
  "keyDates": [
   {
-   "date": "2026-12-30",
-   "label": "Aston Villa vs Liverpool, 14:15 h (Premier, J18)",
-   "approx": true
-  },
-  {
-   "date": "2026-12-30",
-   "label": "Último día para reclamar The Survivalists gratis en Epic, 10:00 h"
-  },
-  {
    "date": "2026-12-31",
    "label": "Arkheron apaga sus servidores (reembolso completo)"
   },
@@ -42,6 +33,10 @@
   {
    "date": "2027-01-01",
    "label": "Estreno de «Minions & Monstruos» en HBO Max"
+  },
+  {
+   "date": "2027-01-02",
+   "label": "Liverpool vs Coventry, 9:00 h (Premier, J19, Anfield)"
   },
   {
    "date": "2027-01-03",
@@ -63,6 +58,10 @@
   {
    "date": "2027-01-04",
    "label": "Aion apaga sus servidores en Norteamérica"
+  },
+  {
+   "date": "2027-01-05",
+   "label": "Sunderland vs Liverpool, 14:15 h (Premier)"
   },
   {
    "date": "2027-01-06",
@@ -103,6 +102,10 @@
   {
    "date": "2027-01-12",
    "label": "Último día para los assets gratis de Fab (Forest Strip PCG, animales low poly, Sandstorm FX)"
+  },
+  {
+   "date": "2027-01-12",
+   "label": "Slime Rancher 2 llega a Switch 2"
   },
   {
    "date": "2027-01-13",
@@ -152,6 +155,10 @@
   {
    "date": "2027-01-24",
    "label": "Temporada 2 de «Common Side Effects» en Adult Swim"
+  },
+  {
+   "date": "2027-01-26",
+   "label": "Sale el control Xbox edición Año Nuevo Lunar (79.99 dólares)"
   },
   {
    "date": "2027-01-27",
@@ -232,6 +239,10 @@
   {
    "date": "2027-02-25",
    "label": "Hyrule Warriors: Age of Calamity Definitive Edition llega a Switch 2"
+  },
+  {
+   "date": "2027-02-25",
+   "label": "Sale Warhammer 40,000: Dark Heresy (PC, PS5, Xbox Series)"
   },
   {
    "date": "2027-03-02",
@@ -359,6 +370,107 @@
   }
  ],
  "editions": [
+  {
+   "id": "2026-12-31",
+   "label": "Jueves 31 dic 2026",
+   "summary": "Día tranquilo para cerrar el año. Owlcat retrasó Warhammer 40,000: Dark Heresy al 25 de febrero, Cartoon Brew hizo el balance de taquilla de la animación en 2026 y Mistral admitió una intrusión en los sandboxes de Vibe. En la Premier, Liverpool remontó un 2–0 y goleó 2–5 en Villa Park para volver a zona de Champions; el Arsenal ganó 1–2 en Fulham y saca seis puntos.",
+   "items": [
+    {
+     "topic": "gaming",
+     "date": "2026-12-29",
+     "tag": "Retraso",
+     "lead": true,
+     "title": "Warhammer 40,000: Dark Heresy se retrasa al 25 de febrero",
+     "summary": "Owlcat Games movió su RPG del 28 de enero al 25 de febrero de 2027 para pulir mecánicas. Saldrá en PC, PS5 y Xbox Series; la versión de Switch 2 llegará después, sin fecha. El Founder's Pack se puede comprar hasta el 4 de febrero y la beta cierra el 11.",
+     "sources": [
+      {
+       "name": "Gaming Route",
+       "url": "https://gamingroute.com/warhammer-40k-dark-heresy-release-date/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-29",
+     "tag": "Switch 2",
+     "title": "Slime Rancher 2 llega a Switch 2 el 12 de enero",
+     "summary": "Monomi Park lanzará la versión de Switch 2 de Slime Rancher 2 el martes 12 de enero de 2027, con un juguete exclusivo dentro del juego, el Glo Glo Squiggle. El juego ya está disponible en PC, PS5 y Xbox Series.",
+     "sources": [
+      {
+       "name": "Gaming Route",
+       "url": "https://gamingroute.com/slime-rancher-2-switch-2-release-date/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-29",
+     "tag": "Hardware",
+     "title": "Xbox presenta un control rojo y dorado por el Año Nuevo Lunar",
+     "summary": "Microsoft mostró un Xbox Wireless Controller edición especial de Año Nuevo Lunar, el cuarto y último de su serie Breaker. Cuesta 79.99 dólares en EE. UU. y sale el 26 de enero de 2027; la preventa abre en la Microsoft Store la próxima semana.",
+     "sources": [
+      {
+       "name": "Xbox Wire",
+       "url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/"
+      },
+      {
+       "name": "Gaming Route (resumen del 29 dic)",
+       "url": "https://gamingroute.com/gaming-news-today-december-29-2026/"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-30",
+     "tag": "Taquilla",
+     "lead": true,
+     "title": "Cartoon Brew hace el balance de 2026: Universal y Disney, los grandes ganadores",
+     "summary": "Toy Story 5 cierra con 1,150 millones de dólares y The Super Mario Galaxy Movie con 1,010 millones; Minions & Monsters suma 531 millones y Hoppers, de Pixar, 390 millones. Entre los ganadores del año el medio pone a Universal, Disney, Netflix, Fathom y Ketchup, y entre los perdedores a Warner Bros., Angel y Paramount.",
+     "sources": [
+      {
+       "name": "Cartoon Brew",
+       "url": "https://www.cartoonbrew.com/distribution/feature-animation-distribution-winners-and-losers-271283.html"
+      }
+     ]
+    },
+    {
+     "topic": "ux",
+     "date": "2026-12-30",
+     "tag": "Diseño",
+     "lead": true,
+     "title": "Core77 repasa los aciertos y errores de interfaz de 2026",
+     "summary": "El recuento de Rain Noe premia controles físicos como la perilla de cámara del Xiaomi 17 Ultra o los tapones Loop con dial, y el trabajo de Jony Ive en la interfaz del Ferrari eléctrico. Entre los errores señala el volante «Hypersquare» de Peugeot y el tablero del Volvo EX30, al que llama recorte de costos disfrazado de minimalismo. Buen material para discutir en clase el valor de los controles táctiles frente a las pantallas.",
+     "sources": [
+      {
+       "name": "Core77",
+       "url": "https://www.core77.com/posts/146444/UIUX-Hits-and-Misses-Spotted-in-2026"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-28",
+     "tag": "Seguridad",
+     "lead": true,
+     "title": "Mistral reconoce que un intruso entró a los sandboxes de Vibe",
+     "summary": "La empresa francesa informó que en noviembre un atacante accedió a algunos entornos aislados de su herramienta de programación Vibe y pidió a los clientes afectados cambiar sus credenciales y secretos. Mistral admite que no puede confirmar con precisión qué datos había en esos entornos.",
+     "sources": [
+      {
+       "name": "BleepingComputer",
+       "url": "https://bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach"
+      },
+      {
+       "name": "TechRadar",
+       "url": "https://techradar.com/pro/security/we-cannot-confirm-precisely-what-data-was-present-mistral-reveals-security-incident-hit-ai-vibe-sandboxes"
+      },
+      {
+       "name": "Cybernews",
+       "url": "https://cybernews.com/news/mistral-ai-security-incident-research-sandboxes/"
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-30",
    "label": "Miércoles 30 dic 2026",
@@ -2364,154 +2476,10 @@
      ]
     }
    ]
-  },
-  {
-   "id": "2026-12-17",
-   "label": "Jueves 17 dic 2026",
-   "summary": "Día movido en negocios: el fondo saudí PIF confirmó que EA se fusionará con Savvy Games Group para formar «Savvy Entertainment», con Andrew Wilson al frente. Squadron 42 por fin tiene fecha (30 de junio de 2027), The Witcher 4 pasó los 2 millones de listas de deseos y NVIDIA abrió Nemotron 3.5 Decision para agentes de IA. En animación no hubo novedades relevantes y en deportes fue jornada de descanso: el jueves arranca la Semana 15 de la NFL.",
-   "items": [
-    {
-     "topic": "gaming",
-     "date": "2026-12-16",
-     "tag": "Industria",
-     "lead": true,
-     "title": "EA y Savvy Games Group se fusionarán en «Savvy Entertainment»",
-     "summary": "El Fondo de Inversión Pública de Arabia Saudita confirmó que Electronic Arts y Savvy Games Group se unirán en una sola empresa dirigida por Andrew Wilson, actual CEO de EA; la marca EA seguirá existiendo dentro del nuevo grupo. La operación todavía necesita aprobación de los reguladores.",
-     "sources": [
-      {
-       "name": "Game Developer",
-       "url": "https://www.gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts"
-      },
-      {
-       "name": "Instant Gaming News",
-       "url": "https://news.instant-gaming.com/en/articles/23620-electronic-arts-is-set-to-be-integrated-into-savvy-games-to-form-savvy-entertainment"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-16",
-     "tag": "Fecha",
-     "title": "Squadron 42 sale el 30 de junio de 2027 en PC",
-     "summary": "Cloud Imperium anunció la fecha de la campaña para un jugador de Star Citizen con un tráiler nuevo; se podrá jugar en realidad virtual desde el lanzamiento y en el reparto están Mark Hamill, Gary Oldman y Henry Cavill. Ojo: el titular de la fuente dice 2026, pero el texto del anuncio indica 2027.",
-     "sources": [
-      {
-       "name": "Instant Gaming News",
-       "url": "https://news.instant-gaming.com/en/articles/23626-squadron-42-will-finally-be-released-on-june-30-2026"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-16",
-     "tag": "Récord",
-     "title": "The Witcher 4 supera los 2 millones de listas de deseos",
-     "summary": "CD Projekt RED duplicó en pocos días el millón que había anunciado tras su presentación en The Game Awards. El juego está previsto para 2028 en PS5, Xbox Series y PC.",
-     "sources": [
-      {
-       "name": "Instant Gaming News",
-       "url": "https://news.instant-gaming.com/en/articles/23549-upd-the-witcher-4-has-been-added-to-over-2-million-wish-lists-in-less-than-24-hours"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-16",
-     "tag": "Hardware",
-     "title": "Panic baja el precio de Playdate a 199 dólares",
-     "summary": "La consola portátil con manivela pasa de 229 a 199 dólares gracias a un acuerdo con Teenage Engineering, según Cabel Sasser. Por ahora el descuento solo aplica en Estados Unidos; Europa vendrá después.",
-     "sources": [
-      {
-       "name": "Game Developer",
-       "url": "https://www.gamedeveloper.com/console/panic-lowers-price-of-playdate-to-199"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-12-16",
-     "tag": "Blender",
-     "lead": true,
-     "title": "Animo, el kit gratuito de animación de Maya, llega a Blender",
-     "summary": "Ehsan Bayat portó casi todas las herramientas de Animo a Blender, incluida una herramienta de capas de animación que Blender no trae de fábrica, además del selector Pickify. Es gratis incluso para uso comercial y se descarga desde Gumroad.",
-     "sources": [
-      {
-       "name": "80 Level",
-       "url": "https://80.lv/articles/make-blender-animation-easier-with-these-free-tools"
-      }
-     ]
-    },
-    {
-     "topic": "dev",
-     "date": "2026-12-16",
-     "tag": "Add-on",
-     "title": "UVPackmaster 4 empaca miles de islas UV usando CPU y todas las GPU",
-     "summary": "La nueva versión del add-on para Blender agrega grupos de UV con densidad de texel por isla, apilado, orden por tiles UDIM y scripts en Python. Funciona en Windows, Linux y Mac desde Blender 2.93 y se vende en tres licencias (individual, estudio pequeño y equipo).",
-     "sources": [
-      {
-       "name": "80 Level",
-       "url": "https://80.lv/articles/pack-thousands-of-uv-islands-in-seconds-with-this-engine-accelerated-blender-add-on"
-      }
-     ]
-    },
-    {
-     "topic": "ux",
-     "date": "2026-12-15",
-     "tag": "Figma",
-     "lead": true,
-     "title": "El agente de Figma suma memoria por archivo, control de modelo y menciones en comentarios",
-     "summary": "Figma agrupó sus novedades de diciembre para el agente: elegir modelo y nivel de esfuerzo, descubrir skills y plugins, poner prompts en cola, importar skills de terceros vía su servidor MCP, adjuntar video y llamar a @Figma desde un comentario. La memoria entre chats del mismo archivo y los comentarios llegan de forma gradual en las próximas semanas.",
-     "sources": [
-      {
-       "name": "Releasebot (notas de Figma)",
-       "url": "https://releasebot.io/updates/figma"
-      },
-      {
-       "name": "Figma Release Notes",
-       "url": "https://www.figma.com/release-notes/"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-16",
-     "tag": "NVIDIA",
-     "lead": true,
-     "title": "NVIDIA lanza Nemotron 3.5 Decision, un modelo abierto para que los agentes decidan",
-     "summary": "Es un modelo de 8 mil millones de parámetros que en vez de redactar texto da una probabilidad para cada opción, útil para revisar si una llamada a herramienta es segura o para enrutar tareas entre modelos. NVIDIA habla de unos 18 ms de latencia, aunque aún no hay pruebas independientes.",
-     "sources": [
-      {
-       "name": "Creati.ai",
-       "url": "https://creati.ai/ai-news/2026-12-16/nvidia-releases-nemotron-3-5-decision-model-for-faster-ai-agent-routing-and-safety-checks/"
-      },
-      {
-       "name": "NVIDIA Developer Blog",
-       "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-15",
-     "tag": "Gemini",
-     "title": "El agente de Gemini que usa la computadora pasa al plan gratuito",
-     "summary": "Google abrió sin costo, en inglés, su agente que navega y opera apps en una ventana virtual para usuarios de Estados Unidos, India, Japón y Corea del Sur. Además, Gemini para Mac ya se conecta con Calendario, Mail, Mensajes, Notas y Recordatorios, y pide confirmación antes de enviar o guardar.",
-     "sources": [
-      {
-       "name": "AI Weekly",
-       "url": "https://aiweekly.co/alerts/gemini-computer-use-goes-free-in-us-india-japan-south-korea"
-      },
-      {
-       "name": "9to5Google",
-       "url": "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/"
-      }
-     ]
-    }
-   ]
   }
  ],
  "sports": {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "intro": "Tabla general y resultados de cada liga. Los resultados se acumulan cada noche y las ligas siguen de una temporada a la siguiente (la Liga MX pasa del Apertura al Clausura). Las jornadas anteriores al 3 de noviembre no están cargadas.",
   "leagues": [
    {
@@ -3053,7 +3021,7 @@
     "sport": "soccer",
     "name": "Premier League",
     "season": "2026/27",
-    "phase": "Jornada 18 de 38 (en curso)",
+    "phase": "Jornada 18 de 38 (completa)",
     "zones": [
      {
       "from": 1,
@@ -3072,11 +3040,11 @@
      {
       "pos": 1,
       "team": "Arsenal",
-      "pj": 17,
-      "g": 11,
+      "pj": 18,
+      "g": 12,
       "e": 5,
       "p": 1,
-      "pts": 38
+      "pts": 41
      },
      {
       "pos": 2,
@@ -3098,6 +3066,15 @@
      },
      {
       "pos": 4,
+      "team": "Liverpool",
+      "pj": 18,
+      "g": 9,
+      "e": 6,
+      "p": 3,
+      "pts": 33
+     },
+     {
+      "pos": 5,
       "team": "Leeds United",
       "pj": 18,
       "g": 8,
@@ -3106,52 +3083,52 @@
       "pts": 30
      },
      {
-      "pos": 5,
-      "team": "Liverpool",
-      "pj": 17,
-      "g": 8,
-      "e": 6,
-      "p": 3,
-      "pts": 30
-     },
-     {
       "pos": 6,
-      "team": "Aston Villa",
-      "pj": 17,
+      "team": "Brentford",
+      "pj": 18,
       "g": 7,
-      "e": 7,
+      "e": 8,
       "p": 3,
-      "pts": 28
+      "pts": 29
      },
      {
       "pos": 7,
-      "team": "Brentford",
-      "pj": 17,
-      "g": 6,
-      "e": 8,
-      "p": 3,
-      "pts": 26
+      "team": "Chelsea",
+      "pj": 18,
+      "g": 9,
+      "e": 2,
+      "p": 7,
+      "pts": 29
      },
      {
       "pos": 8,
-      "team": "Chelsea",
-      "pj": 17,
-      "g": 8,
-      "e": 2,
-      "p": 7,
-      "pts": 26
+      "team": "Aston Villa",
+      "pj": 18,
+      "g": 7,
+      "e": 7,
+      "p": 4,
+      "pts": 28
      },
      {
       "pos": 9,
       "team": "Newcastle United",
-      "pj": 17,
+      "pj": 18,
       "g": 7,
-      "e": 4,
+      "e": 5,
       "p": 6,
-      "pts": 25
+      "pts": 26
      },
      {
       "pos": 10,
+      "team": "Bournemouth",
+      "pj": 18,
+      "g": 7,
+      "e": 5,
+      "p": 6,
+      "pts": 26
+     },
+     {
+      "pos": 11,
       "team": "Hull City",
       "pj": 18,
       "g": 6,
@@ -3160,22 +3137,13 @@
       "pts": 25
      },
      {
-      "pos": 11,
+      "pos": 12,
       "team": "Tottenham Hotspur",
       "pj": 18,
       "g": 6,
       "e": 6,
       "p": 6,
       "pts": 24
-     },
-     {
-      "pos": 12,
-      "team": "Bournemouth",
-      "pj": 17,
-      "g": 6,
-      "e": 5,
-      "p": 6,
-      "pts": 23
      },
      {
       "pos": 13,
@@ -3189,64 +3157,64 @@
      {
       "pos": 14,
       "team": "Nottingham Forest",
-      "pj": 17,
+      "pj": 18,
       "g": 4,
-      "e": 6,
+      "e": 7,
       "p": 7,
-      "pts": 18
+      "pts": 19
      },
      {
       "pos": 15,
-      "team": "Sunderland",
-      "pj": 17,
+      "team": "Manchester United",
+      "pj": 18,
       "g": 4,
       "e": 5,
-      "p": 8,
+      "p": 9,
       "pts": 17
      },
      {
       "pos": 16,
-      "team": "Coventry City",
-      "pj": 17,
-      "g": 5,
-      "e": 1,
-      "p": 11,
-      "pts": 16
+      "team": "Sunderland",
+      "pj": 18,
+      "g": 4,
+      "e": 5,
+      "p": 9,
+      "pts": 17
      },
      {
       "pos": 17,
-      "team": "Manchester United",
-      "pj": 17,
-      "g": 3,
-      "e": 5,
-      "p": 9,
-      "pts": 14
+      "team": "Coventry City",
+      "pj": 18,
+      "g": 5,
+      "e": 1,
+      "p": 12,
+      "pts": 16
      },
      {
       "pos": 18,
       "team": "Fulham",
-      "pj": 17,
+      "pj": 18,
       "g": 2,
       "e": 7,
-      "p": 8,
+      "p": 9,
       "pts": 13
      },
      {
       "pos": 19,
       "team": "Crystal Palace",
-      "pj": 17,
+      "pj": 18,
       "g": 3,
       "e": 4,
-      "p": 10,
+      "p": 11,
       "pts": 13
      },
      {
       "pos": 20,
       "team": "Ipswich Town",
-      "pj": 17,
+      "pj": 18,
       "g": 3,
       "e": 4,
-      "p": 10,
+      "p": 11,
       "pts": 13
      }
     ],
@@ -3278,6 +3246,61 @@
         "away": "Leeds United",
         "as": 5,
         "note": "Calvert-Lewin (pen.), Justin, Elvedi y doblete de Stach en los últimos 10 minutos"
+       },
+       {
+        "date": "2026-12-30",
+        "home": "Manchester United",
+        "hs": 2,
+        "away": "Sunderland",
+        "as": 0,
+        "note": "Rashford al 2' y Bruno Fernandes al 67'; Roefs le atajó un penal a Fernandes"
+       },
+       {
+        "date": "2026-12-30",
+        "home": "Fulham",
+        "hs": 1,
+        "away": "Arsenal",
+        "as": 2,
+        "note": "Bassey al 12'; Hincapié y Tzolis le dieron la vuelta antes del descanso"
+       },
+       {
+        "date": "2026-12-30",
+        "home": "Aston Villa",
+        "hs": 2,
+        "away": "Liverpool",
+        "as": 5,
+        "note": "Torres y McGinn (pen.) pusieron el 2–0; roja a Mings al 40' y Nyoni, Mac Allister, Chiesa, Koumas y Wirtz remontaron"
+       },
+       {
+        "date": "2026-12-30",
+        "home": "Ipswich Town",
+        "hs": 0,
+        "away": "Chelsea",
+        "as": 4,
+        "note": "Doblete de Caicedo, Morgan Rogers y Joao Pedro desde la banca"
+       },
+       {
+        "date": "2026-12-30",
+        "home": "Bournemouth",
+        "hs": 2,
+        "away": "Crystal Palace",
+        "as": 0,
+        "note": "Kluivert de penal para el segundo"
+       },
+       {
+        "date": "2026-12-30",
+        "home": "Coventry City",
+        "hs": 1,
+        "away": "Brentford",
+        "as": 3
+       },
+       {
+        "date": "2026-12-30",
+        "home": "Newcastle United",
+        "hs": 2,
+        "away": "Nottingham Forest",
+        "as": 2,
+        "note": "Doblete de Harvey Barnes; Delap y Gibbs-White remontaron el 2–0"
        }
       ]
      },
@@ -3946,19 +3969,34 @@
      }
     ],
     "next": {
-     "label": "Jornada 18",
-     "dates": "29–30 dic",
+     "label": "Jornada 19",
+     "dates": "desde el 2 ene",
      "games": [
       {
-       "date": "2026-12-30",
-       "time": "14:15",
-       "home": "Aston Villa",
-       "away": "Liverpool",
-       "note": "Horario por confirmar"
+       "date": "2027-01-02",
+       "time": "09:00",
+       "home": "Liverpool",
+       "away": "Coventry City"
       }
      ]
     },
     "sources": [
+     {
+      "name": "AP vía KSAT (resultados del 30 dic)",
+      "url": "https://www.ksat.com/sports/2026/12/30/man-united-wins-again-arsenal-extends-lead-at-top-of-the-premier-league-liverpool-victorious/"
+     },
+     {
+      "name": "Bleacher Report (en vivo, 30 dic)",
+      "url": "https://bleacherreport.com/liveblogs/25550396-live-updates-scores-highlights-and-standings-premier-league-1230"
+     },
+     {
+      "name": "Jadwal Live (calendario de Liverpool en enero)",
+      "url": "https://jadwallive.com/en/news/23219"
+     },
+     {
+      "name": "VAVEL (calendario de Liverpool)",
+      "url": "https://www.vavel.com/en-us/data/liverpool-fc/fixtures/"
+     },
      {
       "name": "theScore / AFP (resultados del 29 dic)",
       "url": "https://www.thescore.com/epl/news/3695577/man-city-stumble-in-everton-stalemate-brighton-held-to-draw-with-spurs"
@@ -3974,41 +4012,9 @@
      {
       "name": "ESPN (Palace 1–1 Arsenal)",
       "url": "https://www.espn.com/soccer/report/_/gameId/401878735"
-     },
-     {
-      "name": "beIN Sports (Palace 1–1 Arsenal)",
-      "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/crystal-palace-1-1-arsenal-franks-side-fight-back-to-frustrate-leaders-2026-12-27"
-     },
-     {
-      "name": "beIN Sports (Coventry 1–3 Chelsea)",
-      "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/coventry-city-1-3-chelsea-joao-pedro-scores-game-winning-hat-trick-on-return-to-line-up-2026-12-27"
-     },
-     {
-      "name": "beIN Sports (United 2–0 Forest)",
-      "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/manchester-united-2-0-nottingham-forest-rashford-on-target-as-hosts-move-out-of-drop-zone-2026-12-27"
-     },
-     {
-      "name": "Naija News (Palace–Arsenal)",
-      "url": "https://www.naijanews.com/2026/12/27/epl-arsenal-draw-crystal-palace/"
-     },
-     {
-      "name": "Fox Sports (Villa–Liverpool, 30 dic)",
-      "url": "https://www.foxsports.com/soccer/premier-league-aston-villa-vs-liverpool-dec-30-2026-game-boxscore-891236"
-     },
-     {
-      "name": "Liverpool FC (Hull 1–1 Liverpool)",
-      "url": "https://www.liverpoolfc.com/news/match-report-liverpool-held-to-draw-at-hull-city-on-boxing-day"
-     },
-     {
-      "name": "Sports Illustrated (la jugada de Gomez)",
-      "url": "https://www.si.com/soccer/liverpool-player-ratings-vs-hull-controversial-spoils-reds-boxing-day-12-26-26"
-     },
-     {
-      "name": "Sky Sports (Newcastle 1–2 City)",
-      "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612"
      }
     ],
-    "note": "Arrancó la Jornada 18: el City no pasó del 0–0 en Everton y queda a tres puntos del Arsenal, que recibe al Fulham el miércoles. El Leeds goleó 0–5 en Hull y se mete en zona de Champions, igualado en puntos con Liverpool, que tiene un partido menos y visita al Aston Villa. Tottenham y Brighton empataron 1–1. Tabla calculada a partir de los resultados."
+    "note": "Se completó la Jornada 18: el Arsenal remontó 1–2 en Fulham y saca seis puntos al City. Liverpool perdía 2–0 en Villa Park, pero tras la roja a Mings anotó cinco goles seguidos y vuelve al cuarto lugar, por encima del Leeds. El United le ganó 2–0 al Sunderland, el Chelsea goleó 0–4 en Ipswich y Newcastle y Forest empataron 2–2. Tabla calculada a partir de los resultados."
    },
    {
     "id": "laliga",
@@ -7824,7 +7830,7 @@
      "champions"
     ],
     "color": "oklch(65% 0.19 25)",
-    "note": "Llega a Villa Park quinto con 30 puntos, igualado con el Leeds, que lo rebasó con su goleada en Hull, y con un partido menos. Viene de empatar 1–1 en Hull en el Boxing Day y sigue sin Van Dijk, Gakpo ni Barcola. Juega este miércoles 30 ante un Aston Villa que suma 13 partidos de liga sin perder (14:15 h, por confirmar)."
+    "note": "Goleó 2–5 en Villa Park y cortó la racha de 13 partidos sin perder del Aston Villa: perdía 2–0 a los 26 minutos, pero tras la expulsión de Mings al 40' anotaron Nyoni (su primer gol en la Premier), Mac Allister, Chiesa, Koumas y Wirtz. Vuelve al cuarto lugar con 33 puntos. Recibe al Coventry el sábado 2 de enero a las 9:00 h y visita al Sunderland el martes 5."
    },
    {
     "team": "Dallas Cowboys",

@@ -23,14 +23,6 @@
  },
  "keyDates": [
   {
-   "date": "2026-12-31",
-   "label": "Arkheron apaga sus servidores (reembolso completo)"
-  },
-  {
-   "date": "2026-12-31",
-   "label": "Ocho juegos salen de Xbox Game Pass"
-  },
-  {
    "date": "2027-01-01",
    "label": "Estreno de «Minions & Monstruos» en HBO Max"
   },
@@ -62,6 +54,10 @@
   {
    "date": "2027-01-05",
    "label": "Sunderland vs Liverpool, 14:15 h (Premier)"
+  },
+  {
+   "date": "2027-01-05",
+   "label": "Juegos de PS Plus de enero: Ghost of Yōtei Legends, Kena, Party Animals y Tails of Iron 2 (hasta el 1 de febrero)"
   },
   {
    "date": "2027-01-06",
@@ -118,6 +114,11 @@
   {
    "date": "2027-01-15",
    "label": "Sale Stranger Than Heaven (PC, PS5, Xbox Series)"
+  },
+  {
+   "date": "2027-01-15",
+   "label": "Ajuste de balance de Gadgets en Sonic Racing: CrossWorlds",
+   "approx": true
   },
   {
    "date": "2027-01-19",
@@ -197,6 +198,10 @@
    "label": "Sale Rideshare Stimulator (PS5, Xbox Series y PC)"
   },
   {
+   "date": "2027-02-09",
+   "label": "Cinco CEO de tecnología, entre ellos Dario Amodei, comparecen sobre seguridad de IA en la Cámara de Representantes de EE. UU."
+  },
+  {
    "date": "2027-02-11",
    "label": "Estreno en Japón de «ghost – end of night» (Madhouse)"
   },
@@ -219,6 +224,10 @@
   {
    "date": "2027-02-17",
    "label": "Estreno de «Disney's Oswald» en Disney+ (Jon Favreau)"
+  },
+  {
+   "date": "2027-02-17",
+   "label": "Temporada 5 de «Invincible» en Prime Video"
   },
   {
    "date": "2027-02-18",
@@ -279,6 +288,10 @@
   {
    "date": "2027-03-19",
    "label": "Resident Evil Requiem: Anniversary Edition y DLC «Echoes of Spencer», con los tres primeros episodios de «Resident Evil Fragments»"
+  },
+  {
+   "date": "2027-03-24",
+   "label": "Temporada 2 de «The Mighty Nein» en Prime Video (completa)"
   },
   {
    "date": "2027-03-25",
@@ -345,6 +358,10 @@
    "label": "Sale God of War: Laufey"
   },
   {
+   "date": "2027-05-21",
+   "label": "Temporada 2 de «Avatar: Seven Havens» en Paramount+"
+  },
+  {
    "date": "2027-05-27",
    "label": "Sale Back 4 Blood 2"
   },
@@ -370,6 +387,116 @@
   }
  ],
  "editions": [
+  {
+   "id": "2027-01-01",
+   "label": "Viernes 1 ene 2027",
+   "summary": "Último día del año, tranquilo en noticias. Google confirmó que un intruso copió código de sus modelos Gemini 4 en un entorno de pruebas, Sony anunció los juegos de PS Plus de enero con Ghost of Yōtei Legends al frente y AWN repasó las series animadas que llegan en 2027, entre ellas la Mafalda de Campanella para Netflix. En deportes no hubo fútbol; en la NFL, Bengals y Ravens abrían la Semana 17 al cierre y CeeDee Lamb sigue en protocolo de conmoción antes del Giants–Vaqueros del domingo.",
+   "items": [
+    {
+     "topic": "gaming",
+     "date": "2026-12-30",
+     "tag": "PS Plus",
+     "lead": true,
+     "title": "Ghost of Yōtei Legends encabeza los juegos de PS Plus de enero",
+     "summary": "Sony anunció cuatro juegos mensuales para enero en lugar de los tres habituales: el modo cooperativo independiente Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals y Tails of Iron 2: Whiskers of Winter. Se pueden reclamar del martes 5 de enero al 1 de febrero; los de diciembre siguen disponibles hasta el lunes 4.",
+     "sources": [
+      {
+       "name": "GamesHub",
+       "url": "https://www.gameshub.com/news/article/ps-plus-january-2027-monthly-games-announced-2950822/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-28",
+     "tag": "IA",
+     "title": "Marbles on Stream no se echa para atrás con la IA pese al bombardeo de reseñas",
+     "summary": "Pixel by Pixel Studios, un equipo de seis personas, agregó el aviso de uso de IA generativa en Steam y recibió un bombardeo de reseñas y un boicot de streamers: las reseñas recientes cayeron a 11 % positivas. El estudio publicó un comunicado en el que defiende que la IA ayuda a los equipos pequeños y dice que seguirá usándola.",
+     "sources": [
+      {
+       "name": "GamesHub",
+       "url": "https://www.gameshub.com/news/article/marbles-on-stream-ai-backlash-dev-refuses-backdown-2950541/"
+      }
+     ]
+    },
+    {
+     "topic": "gaming",
+     "date": "2026-12-31",
+     "tag": "Actualización",
+     "title": "Sonic Racing: CrossWorlds ajustará su balance competitivo en enero",
+     "summary": "Sega reconoció quejas de los jugadores competitivos, incluidos los del World Championship, y anunció arreglos por etapas. El primero será un ajuste de balance de los Gadgets en enero, y habrá más cambios en actualizaciones posteriores.",
+     "sources": [
+      {
+       "name": "Nintendo Life",
+       "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-balance-update-announced-for-january"
+      }
+     ]
+    },
+    {
+     "topic": "anim",
+     "date": "2026-12-31",
+     "tag": "Series 2027",
+     "lead": true,
+     "mx": true,
+     "title": "AWN repasa las series animadas de 2027, con Mafalda de Campanella en Netflix",
+     "summary": "Animation World Network armó su lista de series esperadas para 2027: regresan Invincible (17 de febrero), The Mighty Nein (24 de marzo, completa) y la última temporada de Vox Machina (14 de abril), y debutan The One Piece de WIT Studio y Motel Transylvania. En la lista destaca Mafalda, la adaptación de la tira de Quino que dirige el argentino Juan José Campanella para Netflix, todavía sin fecha.",
+     "sources": [
+      {
+       "name": "AWN",
+       "url": "https://awn.com/animationworld/marshall-mizu-animated-shows-we-want-see-2027"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-29",
+     "tag": "Seguridad",
+     "lead": true,
+     "title": "Roban código de los modelos Gemini 4 de Google en un entorno de pruebas",
+     "summary": "Alphabet informó a la SEC que un intruso usó la credencial de un empleado el 24 y 25 de diciembre para entrar a un entorno aislado de pruebas en la nube y copiar código de Gemini 4 Hydrogen y Gemini 4 Carbon. Google dice que cortó el acceso y que no encontró señales de que se tocaran datos de clientes, de usuarios o de entrenamiento.",
+     "sources": [
+      {
+       "name": "AI Affairs",
+       "url": "https://www.aiaffairs.com/news/google-gemini-4-code-cloud-testing-breach/"
+      },
+      {
+       "name": "9to5Google",
+       "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-30",
+     "tag": "Privacidad",
+     "title": "Anthropic retira una prueba antifraude que revisaba datos del equipo en Claude Desktop",
+     "summary": "La prueba llegó a menos del 10 % de las cuentas Free, Pro, Max y Ultra que usaron Claude Desktop entre el 15 y el 27 de diciembre, y recogía datos del hardware, del cifrado de disco y del uso de VPN. Anthropic dice que ya la apagó, también en las apps móviles, y que está borrando lo recopilado.",
+     "sources": [
+      {
+       "name": "Sam on AI",
+       "url": "https://samonai.substack.com/p/ai-brief-december-30-2026"
+      },
+      {
+       "name": "The Independent AI",
+       "url": "https://theindependentai.com/news/2026-12-30"
+      }
+     ]
+    },
+    {
+     "topic": "ia",
+     "date": "2026-12-29",
+     "tag": "Imagen",
+     "title": "Alibaba presenta Qwen-Image-3.5 para crear y editar imágenes",
+     "summary": "Según Alibaba, el modelo mantiene la coherencia en más de 100 rondas de edición, acepta hasta 10 imágenes de referencia y exporta con fondo transparente. En su nube cuesta alrededor de 1 a 2 centavos de dólar por imagen, algo útil para material de clase o prototipos visuales.",
+     "sources": [
+      {
+       "name": "The Independent AI",
+       "url": "https://theindependentai.com/news/2026-12-30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-31",
    "label": "Jueves 31 dic 2026",
@@ -2271,215 +2398,10 @@
      ]
     }
    ]
-  },
-  {
-   "id": "2026-12-18",
-   "label": "Viernes 18 dic 2026",
-   "summary": "GTA VI ya tiene el mejor lanzamiento de la historia en EE. UU. según Circana, y Makoto Shinkai reveló su nueva película, «Window between us», para 2027. Figma llevó su agente a Slack y Google lanzó Gemini Live 1 para conversaciones de voz. En desarrollo 3D no hubo novedades relevantes; en deportes, Rayados ya conoce su debut del Clausura 2027 (en Pachuca, el 10 de enero) y Jake Ferguson volvió a entrenar con los Vaqueros.",
-   "items": [
-    {
-     "topic": "gaming",
-     "date": "2026-12-17",
-     "tag": "Ventas",
-     "lead": true,
-     "title": "GTA VI firma el mejor lanzamiento de la historia en Estados Unidos",
-     "summary": "Según Mat Piscatella, de Circana, GTA VI ya es el juego más vendido de 2026 en EE. UU. y el más vendido de todos los tiempos en PS5 y Xbox Series en su primer mes. El gasto en videojuegos de noviembre llegó a 7,140 millones de dólares, 31 % más que hace un año y por encima del récord de noviembre de 2020.",
-     "sources": [
-      {
-       "name": "Instant Gaming News (datos de Circana)",
-       "url": "https://news.instant-gaming.com/en/articles/23645-gta-vi-is-the-best-launch-in-history-in-the-u-s"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-16",
-     "tag": "The Game Awards",
-     "title": "Bloomberg: Keighley le pidió a Saber pagar para mantener el tráiler filtrado de KOTOR Remake",
-     "summary": "De acuerdo con Bloomberg, el tráiler de Star Wars: KOTOR Remake iba a cerrar The Game Awards, pero tras filtrarse se movió y a Saber le habrían pedido pagar por el penúltimo lugar. El director de Saber dijo que «hasta ahora» no han pagado nada; el tráiler sí salió y el remake ya superó el millón de listas de deseos.",
-     "sources": [
-      {
-       "name": "This Week in Videogames",
-       "url": "https://thisweekinvideogames.com/news/geoff-keighley-reportedly-asked-saber-to-pay-to-keep-leaked-star-wars-knights-of-the-old-republic-kotor-remake-trailer-in-the-2026-game-awards/"
-      },
-      {
-       "name": "Instant Gaming News (1 millón de wishlists)",
-       "url": "https://news.instant-gaming.com/en/articles/23644-star-wars-knights-of-the-old-republic-remake-has-been-added-to-a-million-wishlists"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-17",
-     "tag": "Anuncio",
-     "title": "Falcom anuncia Trails beyond the Horizon II y remakes de Sky the 3rd y Trails from Zero",
-     "summary": "Nihon Falcom presentó la secuela de Trails beyond the Horizon para PS5, Switch 2 y PC. También confirmó remakes completos de Trails in the Sky the 3rd y Trails from Zero, todavía sin plataformas ni fechas.",
-     "sources": [
-      {
-       "name": "Gematsu (Trails beyond the Horizon II)",
-       "url": "https://gematsu.com/2026/12/the-legend-of-heroes-trails-beyond-the-horizon-ii-announced-for-ps5-switch-2-and-pc"
-      },
-      {
-       "name": "Gematsu (remakes)",
-       "url": "https://gematsu.com/2026/12/the-legend-of-heroes-trails-in-the-sky-the-3rd-and-the-legend-of-heroes-trails-from-zero-remakes-announced"
-      }
-     ]
-    },
-    {
-     "topic": "gaming",
-     "date": "2026-12-17",
-     "tag": "Demo",
-     "title": "Stranger Than Heaven estrena demo gratuita en PS5 y Xbox Series",
-     "summary": "SEGA y RGG Studio publicaron una «Prologue Demo» gratis del nuevo juego de los creadores de Yakuza; en Steam llegará más adelante. El juego completo sale el 15 de enero de 2027.",
-     "sources": [
-      {
-       "name": "Gematsu",
-       "url": "https://gematsu.com/2026/12/stranger-than-heaven-prologue-demo-now-available-for-ps5-xbox-series"
-      },
-      {
-       "name": "Instant Gaming News",
-       "url": "https://news.instant-gaming.com/en/articles/23642-stranger-than-heaven-gets-a-free-prologue-demo-on-consoles"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-17",
-     "tag": "Anime",
-     "lead": true,
-     "title": "Makoto Shinkai revela su nueva película: «Window between us»",
-     "summary": "El director de Your Name y Suzume presentó su octavo largometraje, que llegará a los cines de Japón en 2027 con CoMix Wave Films y TOHO. La protagonista, Inaho, una chica que vive sola con su padre, tendrá la voz de Kurumi Inagaki, elegida entre unas 1,400 audiciones. Crunchyroll y Sony la distribuirán fuera de Asia.",
-     "sources": [
-      {
-       "name": "AWN",
-       "url": "https://www.awn.com/news/makoto-shinkai-goes-200-million-kilometers-home-window-between-us"
-      },
-      {
-       "name": "Anime Corner (contexto del anuncio)",
-       "url": "https://animecorner.me/makoto-shinkais-new-anime-movie-to-be-revealed-on-december-17/"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-17",
-     "tag": "Premios",
-     "title": "PETA nombra a Pixar su empresa del año 2026",
-     "summary": "La organización reconoció a Pixar por «Hoppers», «Toy Story 5» (con el cerdito Jimmy Dean) y el corto «Mother's Nature». Destaca a «Hoppers», cuya protagonista lucha por liberar animales enjaulados y salvar un hábitat silvestre.",
-     "sources": [
-      {
-       "name": "Animation Magazine",
-       "url": "https://www.animationmagazine.net/2026/12/pixar-named-petas-2026-company-of-the-year/"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-16",
-     "tag": "IA",
-     "title": "Llegan a Roku tres especiales navideños hechos con ayuda de IA",
-     "summary": "MASSIVE y CapCut produjeron tres especiales con el modelo Seedance de ByteDance y más de 50 artistas. Se estrenan gratis el 24 de diciembre en Fairground TV, un ejemplo de hacia dónde empuja la IA a la producción animada de bajo costo.",
-     "sources": [
-      {
-       "name": "AWN",
-       "url": "https://www.awn.com/news/3-free-ai-assisted-christmas-specials-massive-capcut-hit-roku"
-      }
-     ]
-    },
-    {
-     "topic": "anim",
-     "date": "2026-12-16",
-     "tag": "Iberoamérica",
-     "mx": true,
-     "title": "Los Premios Quirino estrenan área de industria y abren su 10.º foro en Tenerife",
-     "summary": "Los premios de la animación iberoamericana, donde compiten producciones de México y Latinoamérica, recibieron una cifra récord de 276 obras. Además lanzan un brazo de industria y abren el registro anticipado de su foro hasta el 13 de enero.",
-     "sources": [
-      {
-       "name": "AWN",
-       "url": "https://www.awn.com/news/quirino-awards-launch-industry-arm-open-10th-tenerife-forum"
-      }
-     ]
-    },
-    {
-     "topic": "ux",
-     "date": "2026-12-16",
-     "tag": "Figma",
-     "lead": true,
-     "title": "El agente de Figma ya trabaja dentro de Slack",
-     "summary": "Al mencionar a @Figma en un canal o hilo de Slack, el agente puede aplicar comentarios a un archivo, crear un prototipo, resumir la conversación en un tablero de FigJam o encontrar archivos. Requiere que el administrador instale o actualice la app de Figma para Slack y consume créditos de IA.",
-     "sources": [
-      {
-       "name": "Releasebot (notas de Figma)",
-       "url": "https://releasebot.io/updates/figma"
-      },
-      {
-       "name": "Figma (notas de versión)",
-       "url": "https://www.figma.com/release-notes/"
-      }
-     ]
-    },
-    {
-     "topic": "ux",
-     "date": "2026-12-16",
-     "tag": "Sistemas de diseño",
-     "title": "Figma amplía la gestión de guías para sus agentes",
-     "summary": "Las guías de una biblioteca ahora se pueden editar directamente, dejar que el agente las actualice o administrar en lote desde el servidor MCP de Figma. Los cambios deben publicarse con la biblioteca antes de que los agentes los usen.",
-     "sources": [
-      {
-       "name": "Releasebot (notas de Figma)",
-       "url": "https://releasebot.io/updates/figma"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-16",
-     "tag": "Voz",
-     "lead": true,
-     "title": "Google lanza Gemini Live 1 y prueba Gemini Live Duplex 1",
-     "summary": "Gemini Live 1 es un modelo de conversación por voz listo para producción, con más de 70 idiomas y 2,000 voces, disponible en la API de Gemini y Google AI Studio. Duplex 1, experimental y sobre todo en inglés, puede ver, escuchar y hablar al mismo tiempo.",
-     "sources": [
-      {
-       "name": "Google DeepMind",
-       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
-      },
-      {
-       "name": "AI Daily Digest (DEV)",
-       "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-17-2026-deepmind-ships-gemini-titanium-replit-buys-cline-and-samsung-4498"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-16",
-     "tag": "Educación",
-     "title": "Las escuelas podrán usar Google sin AI Overviews",
-     "summary": "Como parte de un acuerdo con la FTC por el uso de Gemini por menores de 13 años, los administradores escolares podrán elegir una versión del buscador sin AI Overviews, AI Mode ni Lens en los próximos meses. Los padres tendrán controles parecidos en Family Link.",
-     "sources": [
-      {
-       "name": "The Verge",
-       "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
-      }
-     ]
-    },
-    {
-     "topic": "ia",
-     "date": "2026-12-16",
-     "tag": "Programación",
-     "title": "Replit compra Cline y promete mantenerlo de código abierto",
-     "summary": "La compra se hizo en acciones y, según reportes, cerca de la última valuación de Cline (110 millones de dólares). Replit se compromete a mantener el agente de código bajo licencia Apache 2.0; Cline reporta más de 15 millones de descargas.",
-     "sources": [
-      {
-       "name": "AI Daily Digest (DEV)",
-       "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-17-2026-deepmind-ships-gemini-titanium-replit-buys-cline-and-samsung-4498"
-      }
-     ]
-    }
-   ]
   }
  ],
  "sports": {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "intro": "Tabla general y resultados de cada liga. Los resultados se acumulan cada noche y las ligas siguen de una temporada a la siguiente (la Liga MX pasa del Apertura al Clausura). Las jornadas anteriores al 3 de noviembre no están cargadas.",
   "leagues": [
    {
@@ -7746,7 +7668,7 @@
     ],
     "next": {
      "label": "Semana 17",
-     "dates": "1–4 ene",
+     "dates": "31 dic–4 ene",
      "games": [
       {
        "date": "2027-01-03",
@@ -7757,8 +7679,16 @@
       }
      ]
     },
-    "note": "Se completó la Semana 16: Detroit le ganó 17–10 a los Giants el lunes con dos touchdowns de Jahmyr Gibbs, llega a 12–3 y el domingo visita a Chicago (también 12–3) con la NFC Norte en juego. Los Giants (8–6–1) suman tres derrotas en cuatro partidos y Washington queda a un juego en la NFC Este. Antes, Jacksonville le ganó 30–24 a Dallas. Siembras aproximadas por porcentaje.",
+    "note": "La Semana 17 arrancó el jueves 31 con Bengals en Ravens, que se jugaba al cierre; el sábado 2 hay doble cartelera (Commanders en Jaguars y Chiefs en Chargers) y el domingo Lions en Bears decide la NFC Norte. CeeDee Lamb está en protocolo de conmoción y necesita una práctica completa para jugar ante los Giants. Antes, Detroit le ganó 17–10 a los Giants y Jacksonville 30–24 a Dallas. Siembras aproximadas por porcentaje.",
     "sources": [
+     {
+      "name": "NBC DFW (calendario Semana 17)",
+      "url": "https://www.nbcdfw.com/news/sports/nfl/nfl-week-17-schedule-games-matchups-times-tv-2026/4122372/"
+     },
+     {
+      "name": "CBS Sports (Lamb en protocolo)",
+      "url": "https://cbssports.com/nfl/news/ceedee-lamb-concussion-protocol-cowboys-injury-means-week-17-nfc-east"
+     },
      {
       "name": "Sky Sports (Lions 17–10 Giants)",
       "url": "https://www.skysports.com/nfl/news/13628245/nfl-jahmyr-gibbs-stars-as-detroit-lions-beat-new-york-giants-17-10-to-set-up-nfc-north-showdown-against-chicago-bears"
@@ -7840,7 +7770,7 @@
      "nfl"
     ],
     "color": "oklch(80% 0.05 245)",
-    "note": "Cayó 30–24 ante Jacksonville en el Sunday Night, su cuarta derrota seguida, y queda 5–10. Prescott lanzó 287 yardas y 3 TD (dos para George Pickens, que atrapó 10 pases), pero dos intercepciones de Montaric Brown pesaron. CeeDee Lamb salió lesionado en el último cuarto y Shavon Revel Jr. y Luke Schoonmaker se fueron con problemas de tobillo. Ya eliminados, reciben a los Giants el domingo 3 de enero a las 12:00 h (FOX)."
+    "note": "Ya eliminados (5–10) tras cuatro derrotas seguidas, la última 30–24 ante Jacksonville. CeeDee Lamb entró al protocolo de conmoción por un golpe en la cabeza en el último cuarto; para jugar debe completar los cinco pasos y hacer una práctica completa. Reciben a los Giants el domingo 3 de enero a las 12:00 h (FOX) en papel de aguafiestas de la NFC Este y cierran la temporada en Washington."
    }
   ]
  }
